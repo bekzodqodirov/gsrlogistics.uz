@@ -1,6 +1,6 @@
 ---
 title: "Avia, avto yoki temir yoʻl: Xitoydan yukni qaysi yoʻl bilan olib kelgan maʼqul?"
-description: "Xitoydan Toshkentga avia kargo taxminan 5–10 kun va 9 $/kg dan, avto (yigʻma yuk) 15–25 kun va 130 $/m³ dan (narx yuk zichligiga qarab), temir yoʻl konteyneri 20–35 kun va 20 futlik uchun 2 800–5 500 $. Qaysi yoʻl qaysi yukka mos — jadval, hisoblangan misollar va taqiqlar bilan. 2026-yil dekabr holatiga."
+description: "Xitoydan Toshkentga avia kargo taxminan 5–10 kun va 9 $/kg dan, avto (yigʻma yuk) 15–25 kun va 130 $/m³ dan (narx yuk zichligiga qarab), temir yoʻl konteyneri 20–35 kun va 20 futlik uchun 7 000 $. Qaysi yoʻl qaysi yukka mos — jadval, hisoblangan misollar va taqiqlar bilan. 2026-yil dekabr holatiga."
 lang: uz
 translationKey: air-vs-truck-vs-rail
 slug: avia-avto-temir-yol-taqqoslash
@@ -9,7 +9,7 @@ updatedDate: 2026-12-10
 tags: [truck, air, rail, taqqoslash]
 faq:
   - q: "Xitoydan Toshkentga eng arzon yoʻl qaysi?"
-    a: "Ogʻir va hajmli yuk uchun — avto (yigʻma yuk): hisob hajm boʻyicha, 130 $/m³ dan. 1 m³ tarifi yukning zichligidan (kg ÷ m³) kelib chiqadi: 100 kg/m³ gacha 130 $, 151–200 kg/m³ — 180 $, 251–300 kg/m³ — 220 $, 701–1 000 kg/m³ — 340 $; 1 000 kg/m³ dan zich yuk esa 0,55 $/kg. Yigʻma yuk kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz; 1 m³ — bitta partiyaning umumiy hajmi. 1 m³ dan kichik yukni avia bilan joʻnatish mumkin — 0,5 kg dan. 25 m³ dan katta bir xil partiya uchun 20 futlik konteyner (2 800–5 500 $) yigʻma yukdan arzonroq chiqishi mumkin. Narxlar taxminiy, 2026-yil 10-dekabr holatiga."
+    a: "Ogʻir va hajmli yuk uchun — avto (yigʻma yuk): hisob hajm boʻyicha, 130 $/m³ dan. 1 m³ tarifi yukning zichligidan (kg ÷ m³) kelib chiqadi: 100 kg/m³ gacha 130 $, 151–200 kg/m³ — 180 $, 251–300 kg/m³ — 220 $, 701–1 000 kg/m³ — 340 $; 1 000 kg/m³ dan zich yuk esa 0,55 $/kg. Yigʻma yuk kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz; 1 m³ — bitta partiyaning umumiy hajmi. 1 m³ dan kichik yukni avia bilan joʻnatish mumkin — 0,5 kg dan. 13 t va undan ogʻir bir xil partiya uchun 20 futlik konteyner (7 000 $) yigʻma yukdan arzonroq chiqishi mumkin. Narxlar taxminiy, 2026-yil 10-dekabr holatiga."
   - q: "Avia kargo avtodan necha kun tez?"
     a: "Avia taxminan 5–10 kun, avto 15–25 kun — farq oʻrtacha 10–15 kun. Muddat yuk Xitoy omboridan joʻnatilgandan keyin hisoblanadi; ombordagi qabul va konsolidatsiya kunlari bunga kirmaydi."
   - q: "Litiy batareyali tovarni avia bilan olib kelsa boʻladimi?"
@@ -34,13 +34,13 @@ sources:
     date: "2025-11-12"
 ---
 
-Xitoydan Oʻzbekistonga yukni uch yoʻl bilan olib kelish mumkin: **avia** (taxminan 5–10 kun, 9 $/kg dan), **avto — yigʻma yuk** (15–25 kun, 130 $/m³ dan — narx yuk zichligiga qarab) va **temir yoʻl** (20–35 kun, 20 futlik konteyner 2 800–5 500 $). Qoida oddiy: yengil, qimmat va shoshilinch — aviaga; ogʻir, hajmli va oddiy tovar — avtoga; 25 m³ dan katta bir xil partiya — konteynerga. Yigʻma yuk kamida 1 m³ dan qabul qilinadi — undan kichik yukni faqat avia bilan joʻnatish mumkin. Narxlar taxminiy, 2026-yil 10-dekabr holatiga.
+Xitoydan Oʻzbekistonga yukni uch yoʻl bilan olib kelish mumkin: **avia** (taxminan 5–10 kun, 9 $/kg dan), **avto — yigʻma yuk** (15–25 kun, 130 $/m³ dan — narx yuk zichligiga qarab) va **temir yoʻl** (20–35 kun, 20 futlik konteyner 7 000 $). Qoida oddiy: yengil, qimmat va shoshilinch — aviaga; ogʻir, hajmli va oddiy tovar — avtoga; 13 t va undan ogʻir bir xil partiya — konteynerga. Yigʻma yuk kamida 1 m³ dan qabul qilinadi — undan kichik yukni faqat avia bilan joʻnatish mumkin. Narxlar taxminiy, 2026-yil 10-dekabr holatiga.
 
 ## Uch yoʻl bir jadvalda
 
 | Mezon | Avia kargo | Avto kargo (yigʻma yuk) | Temir yoʻl (konteyner) |
 |---|---|---|---|
-| Narx | 9 $/kg oddiy · 12 $/kg brend · 11,5 $/kg tijorat | 130 $/m³ dan · zichlikka qarab 130 → 340 $/m³ · 1 000 kg/m³ dan zich yuk 0,55 $/kg | 20 fut 2 800–5 500 $ · 40 fut 5 200–6 800 $ |
+| Narx | 9 $/kg oddiy · 12 $/kg brend · 11,5 $/kg tijorat | 130 $/m³ dan · zichlikka qarab 130 → 340 $/m³ · 1 000 kg/m³ dan zich yuk 0,55 $/kg | 20 fut 7 000 $ |
 | Muddat (ombordan joʻnatilgach) | 5–10 kun | 15–25 kun (ekspress 13–18) | 20–35 kun |
 | Qaysi yuk uchun | Elektronika aksessuarlari, namunalar, brend kiyim, ehtiyot qismlar, shoshilinch partiya | Kiyim, poyabzal, oʻyinchoq, maishiy tovarlar, uskunalar, qurilish mollari | Bitta mijozning katta partiyasi: mebel, xomashyo, dastgohlar |
 | Taqiqlar | Litiy batareya, suyuqlik, atir, magnit, dori, dron — olinmaydi | Umumiy roʻyxat: portlovchi va yonuvchi moddalar, tez buziladigan mahsulot, pul va qimmatbaho metall, hujjatlar | Avto bilan bir xil; xavfli yuk alohida kelishuv bilan |
@@ -48,7 +48,7 @@ Xitoydan Oʻzbekistonga yukni uch yoʻl bilan olib kelish mumkin: **avia** (taxm
 | Narx nimadan hisoblanadi | Hajmiy vazn: uzunlik × en × balandlik (sm) ÷ 5 000 | Zichlik: kg ÷ m³ → shu zichlikdagi 1 m³ narxi | Konteyner sigʻimi: ≈ 33 m³ (20 fut) / ≈ 76 m³ (40HQ) |
 | Chegara | Toshkent aeroporti | Xorgos (Qozogʻiston) → Shimkent → Toshkent | Doʻstiq yoki Oltinkoʻl → Saryagash → Toshkent |
 
-*Taxminiy narx · Yangilangan: 2026-yil 8-sentabr. Yakuniy narx yuk Ivu omborida tortilib, oʻlchangandan keyin aniqlanadi.* Barcha tariflar — [Narxlar](/narxlar/) sahifasida, tezkor hisob — [Kalkulyator](/kalkulyator/)da.
+*Taxminiy narx · Yangilangan: 2026-yil 10-dekabr. Yakuniy narx yuk Ivu omborida tortilib, oʻlchangandan keyin aniqlanadi.* Barcha tariflar — [Narxlar](/narxlar/) sahifasida, tezkor hisob — [Kalkulyator](/kalkulyator/)da.
 
 ## Avto kargo qachon toʻgʻri tanlov?
 
@@ -94,12 +94,12 @@ Avia mos kelmaydi: litiy batareyali tovar (power bank, elektr skuter, SIM-li soa
 
 ## Temir yoʻl va konteyner kimga kerak?
 
-Temir yoʻl — bu poyezdda faqat butun konteynerni (FCL) olib kelish: 20GP, 40GP, 40HQ va boshqa turlar. Temir yoʻlda yigʻma yuk qilinmaydi: butun konteyner kerak boʻlmagan kichikroq partiya avto bilan yigʻma yuk sifatida keladi — kamida 1 m³ dan. Konteyner Xitoy temir yoʻlida Doʻstiq yoki Oltinkoʻl chegarasiga keladi, u yerda vagon oʻzgartiriladi (Xitoy va MDH izlari kengligi har xil), soʻng Qozogʻiston orqali Saryagash — Toshkentga yetadi. Muddat taxminan 20–35 kun, narx konteyner uchun: 20 fut 2 800–5 500 $, 40 fut 5 200–6 800 $.
+Temir yoʻl — bu poyezdda faqat butun konteynerni (FCL) olib kelish: 20GP, 40GP, 40HQ va boshqa turlar. Temir yoʻlda yigʻma yuk qilinmaydi: butun konteyner kerak boʻlmagan kichikroq partiya avto bilan yigʻma yuk sifatida keladi — kamida 1 m³ dan. Konteyner Xitoy temir yoʻlida Doʻstiq yoki Oltinkoʻl chegarasiga keladi, u yerda vagon oʻzgartiriladi (Xitoy va MDH izlari kengligi har xil), soʻng Qozogʻiston orqali Saryagash — Toshkentga yetadi. Muddat taxminan 20–35 kun, narx konteyner uchun: 20 fut 7 000 $.
 
 Temir yoʻl mos keladi, agar:
 
-- partiya 25 m³ dan katta va bitta mijozniki — konteyner plombalanadi va yoʻlda ochilmaydi;
-- yuk ogʻir: dastgoh, xomashyo, mebel, qurilish materiali — 1 m³ narxi 100–200 $ ga tushadi;
+- partiya 13 t va undan ogʻir hamda bitta mijozniki — konteyner plombalanadi va yoʻlda ochilmaydi;
+- yuk ogʻir: dastgoh, xomashyo, qurilish materiali — 13–20 t yukli 20 futlik konteynerda 1 kg 0,35–0,54 $ ga tushadi, avtoning 0,55 $/kg idan arzon;
 - muddat 1 oy atrofida boʻlsa ham boʻladi.
 
 Eslatma: Xitoy–Qirgʻiziston–Oʻzbekiston temir yoʻli hali qurilmoqda; bugungi barcha temir yoʻl yuklari Qozogʻiston orqali keladi. Batafsil — [Temir yoʻl va konteyner](/xizmatlar/temir-yol-konteyner/).
@@ -111,7 +111,8 @@ Eslatma: Xitoy–Qirgʻiziston–Oʻzbekiston temir yoʻli hali qurilmoqda; bugu
 | 20 kg telefon aksessuari, bitta quti 50 × 40 × 50 sm (1 m³ dan kichik) | 20 × 9 = 180 $ | olinmaydi | — | Faqat **avia**; avto uchun partiya kamida 1 m³ boʻlishi kerak |
 | 300 kg kiyim, 1,5 m³ (200 kg/m³) | 300 × 9 = 2 700 $ | 1,5 × 180 = 270 $ | — | 2 430 $ tejaladi → **avto** |
 | 240 kg oʻyinchoq, 3 m³ (80 kg/m³) | hajmiy vazn 600 kg × 9 = 5 400 $ | 3 × 130 = 390 $ | — | Yengil yuk faqat **avto**, m³ boʻyicha |
-| 4 t mebel, 28 m³ (143 kg/m³) | — | 28 × 150 = 4 200 $ | 20 fut 2 800–5 500 $ | Narx yaqin, konteyner plombali → **temir yoʻl** yoki avto |
+| 4 t mebel, 28 m³ (143 kg/m³) | — | 28 × 150 = 4 200 $ | 20 fut 7 000 $ | Avto 2 800 $ arzon → **avto** |
+| 18 t kafel, 15 m³ (1 200 kg/m³) | — | 18 000 × 0,55 = 9 900 $ | 20 fut 7 000 $ | 2 900 $ tejaladi, konteyner plombali → **temir yoʻl** |
 
 Barcha raqamlar tariflar jadvalidan olingan va taxminiy; sugʻurta (eʼlon qilingan qiymatning 1%), bojxona toʻlovlari va viloyatga yetkazish alohida. Hajmiy vazn va zichlik qanday hisoblanishi — [Kargo narxlari qanday hisoblanadi](/qollanma/kargo-narxlari-qanday-hisoblanadi/) qoʻllanmasida.
 

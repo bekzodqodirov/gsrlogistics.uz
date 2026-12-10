@@ -71,7 +71,7 @@ Toshkent uchun bu yoʻl odatda foyda bermaydi: Andijondan Toshkentgacha yana 350
 
 ## Temir yoʻl qaysi stansiyalar orqali keladi?
 
-Temir yoʻl yuki Xitoy stansiyasidan (Sian, Chengdu, Lyanyungan, Ivu) **Alashankou → Doʻstiq** yoki **Xorgos → Oltinkoʻl** chegara stansiyasiga keladi. Xitoy izi 1 435 mm, MDH izi 1 520 mm — konteyner boshqa platformaga qayta yuklanadi. Keyin Qozogʻiston temir yoʻli boʻylab **Saryagash** orqali Toshkentga, konteyner terminaliga yoki Chirchiq va Sergeli stansiyalariga yetadi. Muddat taxminan 20–35 kun; narx konteyner uchun: 20 fut 2 800–5 500 $, 40 fut 5 200–6 800 $ (taxminiy, 2026-yil 8-sentabr holatiga).
+Temir yoʻl yuki Xitoy stansiyasidan (Sian, Chengdu, Lyanyungan, Ivu) **Alashankou → Doʻstiq** yoki **Xorgos → Oltinkoʻl** chegara stansiyasiga keladi. Xitoy izi 1 435 mm, MDH izi 1 520 mm — konteyner boshqa platformaga qayta yuklanadi. Keyin Qozogʻiston temir yoʻli boʻylab **Saryagash** orqali Toshkentga, konteyner terminaliga yoki Chirchiq va Sergeli stansiyalariga yetadi. Muddat taxminan 20–35 kun; narx konteyner uchun: 20 fut 7 000 $ (taxminiy, 2026-yil 10-dekabr holatiga).
 
 Nima sekinlashtiradi:
 
@@ -91,7 +91,7 @@ Avia kargo Guanchjou (Baiyun) yoki Urumchi aeroportidan Toshkentga uchadi. Yuk X
 |---|---|---|---|---|
 | Avto, Xorgos yoki Doʻstiq orqali (Qozogʻiston) | ≈ 5 000 km Ivudan | 15–25 kun (ekspress 13–18) | $$ — 130 $/m³ dan (zichlik boʻyicha, 340 $/m³ gacha) | Xorgos va Yallamada navbat (bayram oldi 3–7 kun), qishda qor |
 | Avto, Irkeshtam yoki Torugart orqali (Qirgʻiziston) | Andijonga 300–1 000 km qisqa | 9–15 kun (Andijon) | $$ — Xorgos bilan teng; Toshkent +350 km | Qishda dovon yopilishi, bayramda post yopiq, qoʻshimcha tranzit |
-| Temir yoʻl, Doʻstiq yoki Oltinkoʻl → Saryagash | ≈ 4 500–6 000 km stansiyaga qarab | 20–35 kun | $ — 20 fut 2 800–5 500 $ | Chegarada iz almashtirish, platforma yetishmasligi, terminal navbati |
+| Temir yoʻl, Doʻstiq yoki Oltinkoʻl → Saryagash | ≈ 4 500–6 000 km stansiyaga qarab | 20–35 kun | $ — 20 fut 7 000 $ | Chegarada iz almashtirish, platforma yetishmasligi, terminal navbati |
 | Avia, Guanchjou yoki Urumchi → Toshkent | ≈ 5 000 km / ≈ 1 300 km | 3–10 kun | $$$ — 9–12 $/kg | Taqiqlangan tovarlar, reys jadvali, bayramda joy tanqisligi |
 
 Avto kargo narxi kilogramm boʻyicha emas, **zichlik boʻyicha** hisoblanadi: umumiy vaznni (kg) umumiy hajmga (m³) boʻlasiz va chiqqan zichlik m³ narxini beradi — 100 kg/m³ gacha yuk uchun 130 $/m³, 701–1 000 kg/m³ uchun 340 $/m³; 1 000 kg/m³ va undan zich yuk 0,55 $/kg boʻyicha hisoblanadi. Masalan, 1,2 m³ da 300 kg — zichlik 250 kg/m³, bu 201–250 oraligʻi, yaʼni 200 $/m³: 1,2 × 200 = **240 $**; 2 m³ da 180 kg — zichlik 90 kg/m³, yaʼni 130 $/m³: 2 × 130 = **260 $**. Shuning uchun yengilroq, lekin katta hajmli yuk qimmatroq tushishi mumkin. Yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz. 1 m³ — bitta partiyaning umumiy hajmi: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi. 1 m³ dan kichik yukni avia bilan joʻnatish mumkin — 0,5 kg dan. Narxlar taxminiy, boj va QQS alohida hisoblanadi.
@@ -105,7 +105,7 @@ Yigʻma yuk uchun asosiy yoʻlimiz — **Ivu → Urumchi → Xorgos → Olmaota 
 Muqobil yoʻl mantiqli boʻladi, agar:
 
 - yuk **Andijon, Fargʻona yoki Namanganga** ketsa — Irkeshtam yoki Torugart orqali 3–6 kun tejaladi;
-- partiya **bitta mijozning 25 m³ dan katta** yuki boʻlsa — konteyner temir yoʻl bilan arzonroq;
+- partiya **bitta mijozning 13 t va undan ogʻir** yuki boʻlsa — konteyner temir yoʻl bilan arzonroq;
 - tovar **yengil, qimmat va shoshilinch** boʻlsa — avia;
 - Xorgosda **bayram navbati** boshlansa — menejer Doʻstiq orqali yoki Qirgʻiziston yoʻlini taklif qiladi.
 

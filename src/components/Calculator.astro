@@ -140,7 +140,7 @@ const uid = (s: string) => `${id}-${s}`;
       <label for={uid('container')}>{t.calc.container}</label>
       <select class="select" id={uid('container')} name="container" data-el="container">
         <option value="20ft">{b.containers['20ft']}</option>
-        <option value="40ft">{b.containers['40ft']}</option>
+        {tariffs.rail.container40ft && <option value="40ft">{b.containers['40ft']}</option>}
       </select>
     </div>
 

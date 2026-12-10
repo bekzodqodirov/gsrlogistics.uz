@@ -71,7 +71,7 @@ For Tashkent this route usually brings no gain: from Andijan there are another 3
 
 ## Which stations does rail cargo pass through?
 
-Rail cargo leaves a Chinese station (Xiʼan, Chengdu, Lianyungang, Yiwu) and reaches the border station at **Alashankou → Dostyk** or **Khorgos → Altynkol**. The Chinese gauge is 1,435 mm and the CIS gauge 1,520 mm, so the container is transferred to another platform. It then travels on the Kazakh railway through **Saryagash** to Tashkent — to the container terminal or to the Chirchik and Sergeli stations. Transit is roughly 20–35 days; the price is per container: 20 ft $2,800–5,500, 40 ft $5,200–6,800 (estimate as of September 8, 2026).
+Rail cargo leaves a Chinese station (Xiʼan, Chengdu, Lianyungang, Yiwu) and reaches the border station at **Alashankou → Dostyk** or **Khorgos → Altynkol**. The Chinese gauge is 1,435 mm and the CIS gauge 1,520 mm, so the container is transferred to another platform. It then travels on the Kazakh railway through **Saryagash** to Tashkent — to the container terminal or to the Chirchik and Sergeli stations. Transit is roughly 20–35 days; the price is per container: 20 ft $7,000 (estimate as of December 10, 2026).
 
 What slows it down:
 
@@ -91,7 +91,7 @@ Air cargo flies from Guangzhou (Baiyun) or Urumqi to Tashkent. The cargo is rece
 |---|---|---|---|---|
 | Road via Khorgos or Dostyk (Kazakhstan) | ≈ 5,000 km from Yiwu | 15–25 days (express 13–18) | $$ — from $130/m³ (by density, up to $340/m³) | Queues at Khorgos and Yallama (3–7 days before holidays), winter snow |
 | Road via Irkeshtam or Torugart (Kyrgyzstan) | 300–1,000 km shorter to Andijan | 9–15 days (Andijan) | $$ — same tier as Khorgos; Tashkent +350 km | Pass closures in winter, posts closed on holidays, extra transit paperwork |
-| Rail via Dostyk or Altynkol → Saryagash | ≈ 4,500–6,000 km depending on the station | 20–35 days | $ — 20 ft $2,800–5,500 | Gauge change at the border, platform shortages, terminal queues |
+| Rail via Dostyk or Altynkol → Saryagash | ≈ 4,500–6,000 km depending on the station | 20–35 days | $ — 20 ft $7,000 | Gauge change at the border, platform shortages, terminal queues |
 | Air Guangzhou or Urumqi → Tashkent | ≈ 5,000 km / ≈ 1,300 km | 3–10 days | $$$ — $9–12/kg | Restricted goods, flight schedules, capacity shortages around holidays |
 
 Truck cargo is priced not per kilogram but **by density**: divide the total weight (kg) by the total volume (m³), and the resulting density sets the price per m³ — $130/m³ for cargo up to 100 kg/m³, rising to $340/m³ for 701–1,000 kg/m³; cargo at 1,000 kg/m³ and above is charged at $0.55/kg. For example, 300 kg in 1.2 m³ is 250 kg/m³ — the 201–250 band, $200/m³ — so 1.2 × 200 = **$240**; 180 kg in 2 m³ is 90 kg/m³, that is $130/m³, so 2 × 130 = **$260**. That is why lighter but bulkier cargo can cost more. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller. The 1 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code. Cargo under 1 m³ can go by air, from 0.5 kg. Prices are indicative, and duty and VAT are calculated separately.
@@ -105,7 +105,7 @@ For consolidated freight our default route is **Yiwu → Urumqi → Khorgos → 
 An alternative makes sense if:
 
 - the cargo is going **to Andijan, Fergana or Namangan** — Irkeshtam or Torugart saves 3–6 days;
-- the lot is **one client’s shipment above 25 m³** — a rail container comes out cheaper;
+- the lot is **one client’s heavy shipment of 13 t or more** — a rail container comes out cheaper;
 - the goods are **light, valuable and urgent** — air;
 - a **holiday queue has formed at Khorgos** — your manager proposes Dostyk or the Kyrgyz route.
 

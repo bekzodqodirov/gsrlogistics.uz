@@ -5,7 +5,7 @@ import type { ServiceContentSource } from './types';
  * Owner, 2026-11-09: rail takes whole containers only (FCL: 20GP, 40GP, 40HQ and other types); there is no
  * consolidated cargo (LCL) by rail. A smaller lot that does not need a whole container goes by truck as consolidated cargo,
  * accepted from 1 m³ (owner, 2026-11-08) and priced on the truck page and in the calculator, not here.
- * Figures mirror src/data/tariffs.json (updated 2026-09-08): 20ft 2 800–5 500 $, 40ft 5 200–6 800 $,
+ * Figures mirror src/data/tariffs.json (updated 2026-12-10): 20ft ≈ 7 000 $; 40ft has no published price (owner, 2026-12-10), so it reads "on request";
  * 20–35 days; extras 1 $/kg inspection, 1% insurance. Container capacities (20ft ≈ 33 m³, 40HQ ≈ 76 m³) are
  * ISO standard values. Keep in sync when tariffs change.
  */
@@ -13,19 +13,19 @@ const content: ServiceContentSource = {
   uz: {
     key: 'rail',
     seo: {
-      title: 'Xitoydan Toshkentga temir yoʻl va konteyner tashish — 20 va 40 fut narxi',
+      title: 'Xitoydan Toshkentga temir yoʻl va konteyner tashish — konteyner narxi',
       description:
-        'Xitoydan Toshkentga temir yoʻl orqali konteyner: 20 fut 2 800 $ dan, 40 fut 5 200 $ dan, taxminan 20–35 kun. Faqat butun konteyner (FCL), temir yoʻlda yigʻma yuk yoʻq. Doʻstiq va Oltinkoʻl orqali, hujjatlar va bojxona bilan.',
+        'Xitoydan Toshkentga temir yoʻl orqali konteyner: 20 fut taxminan 7 000 $, 40 fut narxi soʻrov boʻyicha, 20–35 kun. Faqat butun konteyner (FCL), temir yoʻlda yigʻma yuk yoʻq. Doʻstiq va Oltinkoʻl orqali, hujjatlar va bojxona bilan.',
     },
     hero: {
       eyebrow: 'Xizmat 03 — Temir yoʻl va konteyner',
       h1: 'Xitoydan Toshkentga temir yoʻl va konteyner tashish',
       intro:
-        'Temir yoʻl — katta va ogʻir partiyalar uchun eng tejamli yoʻl. 20 futlik konteyner Xitoydan Toshkentgacha taxminan 2 800–5 500 $, 40 futlik — 5 200–6 800 $; yuk stansiyadan joʻnatilgach, taxminan 20–35 kunda keladi. Faqat butun konteynerni (FCL: 20GP, 40GP, 40HQ va boshqa turlar) Doʻstiq (Dostiq) yoki Oltinkoʻl (Altinkoʻl) orqali Qozogʻiston temir yoʻli bilan Toshkentga olib kelamiz; kichikroq partiya avto bilan yigʻma yuk sifatida, 1 m³ dan ketadi.',
+        'Temir yoʻl — katta va ogʻir partiyalar uchun eng tejamli yoʻl. 20 futlik konteyner Xitoydan Toshkentgacha taxminan 7 000 $, 40 futlik narxi soʻrov boʻyicha; yuk stansiyadan joʻnatilgach, taxminan 20–35 kunda keladi. Faqat butun konteynerni (FCL: 20GP, 40GP, 40HQ va boshqa turlar) Doʻstiq (Dostiq) yoki Oltinkoʻl (Altinkoʻl) orqali Qozogʻiston temir yoʻli bilan Toshkentga olib kelamiz; kichikroq partiya avto bilan yigʻma yuk sifatida, 1 m³ dan ketadi.',
       facts: [
         { label: 'Muddat, stansiyadan', value: '20–35 kun' },
-        { label: '20 futlik konteyner', value: '2 800 $ dan' },
-        { label: '40 futlik konteyner', value: '5 200 $ dan' },
+        { label: '20 futlik konteyner', value: '7 000 $ dan' },
+        { label: '40 futlik konteyner', value: 'soʻrov boʻyicha' },
         { label: 'Faqat butun konteyner', value: '20GP, 40HQ va boshqalar' },
       ],
     },
@@ -33,14 +33,14 @@ const content: ServiceContentSource = {
       {
         heading: 'Temir yoʻl kimga toʻgʻri keladi?',
         body: [
-          'Temir yoʻl fura bilan raqobat qilmaydi — uni toʻldiradi. U butun konteyner oladigan katta partiyalar uchun: yuk 10 m³ dan oshsa, shoshilinch boʻlmasa va ogʻir boʻlsa, konteyner 1 kg yoki 1 m³ hisobida avtodan arzon chiqadi. Kichikroq partiya avto bilan yigʻma yuk sifatida, 1 m³ dan ketadi. Temir yoʻl ob-havoga bogʻliq emas, Xorgosdagi fura navbatlaridan oʻtib ketadi va bitta konteynerga 20 tonnagacha yuk sigʻadi.',
+          'Temir yoʻl fura bilan raqobat qilmaydi — uni toʻldiradi. U butun konteyner oladigan katta partiyalar uchun: yuk 13 tonnadan ogʻir, zich va shoshilinch boʻlmasa, konteyner 1 kg hisobida avtodan arzon chiqadi. Kichikroq partiya avto bilan yigʻma yuk sifatida, 1 m³ dan ketadi. Temir yoʻl ob-havoga bogʻliq emas, Xorgosdagi fura navbatlaridan oʻtib ketadi va bitta konteynerga 20 tonnagacha yuk sigʻadi.',
           'Odatda temir yoʻl orqali quyidagilar keladi:',
         ],
         bullets: [
           'Ishlab chiqarish uchun uskunalar, dastgohlar va ularning butlovchi qismlari — ogʻir, shoshilinch emas.',
           'Xomashyo va materiallar: gazlama, plastmassa granulalar, qogʻoz, kimyoviy mahsulotlar (ruxsat etilgan), metall buyumlar.',
           'Qurilish mollari: kafel, santexnika, eshik-derazalar, LED yoritgichlar, kabel.',
-          'Mebel va uy-roʻzgʻor texnikasi — hajmli yuk, konteynerda m³ hisobida arzon.',
+          'Mebel va uy-roʻzgʻor texnikasi — hajmli yuk, butun konteynerda plombalangan holda keladi.',
           'Muntazam import qiluvchi ulgurjichilar: oyiga bir konteyner — narx va muddat oldindan maʼlum.',
         ],
         callout: {
@@ -59,14 +59,14 @@ const content: ServiceContentSource = {
           caption: 'Temir yoʻl tariflari, Xitoy → Toshkent',
           head: ['Variant', 'Sigʻimi', 'Taxminiy narx'],
           rows: [
-            ['20 futlik konteyner, 20GP (FCL)', '≈ 33 m³, 20 t gacha', '2 800–5 500 $'],
-            ['40 futlik konteyner, 40GP yoki 40HQ (FCL)', '≈ 67–76 m³, 26 t gacha', '5 200–6 800 $'],
+            ['20 futlik konteyner, 20GP (FCL)', '≈ 33 m³, 20 t gacha', '7 000 $'],
+            ['40 futlik konteyner, 40GP yoki 40HQ (FCL)', '≈ 67–76 m³, 26 t gacha', 'soʻrov boʻyicha'],
           ],
-          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 8-sentabr. FCL narxi stansiyadan Toshkent terminaligacha; bojxona toʻlovlari, terminaldan omborgacha avto va sugʻurta alohida.',
+          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 10-dekabr. FCL narxi stansiyadan Toshkent terminaligacha; bojxona toʻlovlari, terminaldan omborgacha avto va sugʻurta alohida.',
         },
         callout: {
-          title: 'Misol: 40HQ konteyner mebel',
-          text: '70 m³ mebel, 9 tonna. FCL: taxminan 5 200–6 800 $ — 1 m³ uchun 75–97 $. Xuddi shu yukni avto yigʻma yuk bilan yuborsangiz, 150 $/m³ dan 10 500 $ chiqadi. Farq 3 500 $ dan ortiq; evaziga 1–2 hafta koʻproq kutasiz.',
+          title: 'Misol: 20GP konteyner kafel',
+          text: '18 tonna kafel, 15 m³. FCL: taxminan 7 000 $ — 1 kg uchun 0,39 $. Xuddi shu yukni avto bilan yuborsangiz, zichligi 1 000 kg/m³ dan yuqori, shuning uchun 0,55 $/kg dan 9 900 $ chiqadi. Farq taxminan 2 900 $; evaziga 1–2 hafta koʻproq kutasiz.',
           tone: 'info',
         },
       },
@@ -174,7 +174,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'Xitoydan Toshkentga 20 futlik konteyner necha pul?',
-        a: 'Taxminan 2 800–5 500 $, 40 futlik — 5 200–6 800 $, stansiya va mavsumga qarab. Narxlar 2026-yil 8-sentabrda yangilangan va taxminiy; aniq narxni soʻrov boʻyicha 1–2 kunda aytamiz.',
+        a: 'Taxminan 7 000 $, stansiya va mavsumga qarab; 40 futlik narxi soʻrov boʻyicha. Narxlar 2026-yil 10-dekabrda yangilangan va taxminiy; aniq narxni soʻrov boʻyicha 1–2 kunda aytamiz.',
       },
       {
         q: 'Temir yoʻl orqali yuk necha kunda keladi?',
@@ -198,7 +198,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Temir yoʻl avtodan arzonmi?',
-        a: 'Katta partiyada — ha: 40HQ konteyner mebel uchun 1 m³ taxminan 75–97 $ chiqadi, avto yigʻma yukda esa 150 $/m³ dan. Kichik partiya (1–10 m³) avto bilan yigʻma yuk sifatida ketadi — temir yoʻlda faqat butun konteyner olinadi, avto esa 1–2 hafta tezroq.',
+        a: 'Ogʻir va zich partiyada — ha: 18 t kafel 20 futlik konteynerda taxminan 7 000 $ (1 kg ≈ 0,39 $), avtoda esa 0,55 $/kg dan 9 900 $. Yengil, hajmli yuk avto bilan arzonroq. Kichik partiya (1–10 m³) avto bilan yigʻma yuk sifatida ketadi — temir yoʻlda faqat butun konteyner olinadi, avto esa 1–2 hafta tezroq.',
       },
       {
         q: 'Bojxona toʻlovlari narxga kiradimi?',
@@ -218,19 +218,19 @@ const content: ServiceContentSource = {
   ru: {
     key: 'rail',
     seo: {
-      title: 'Ж/д и контейнерные перевозки из Китая в Ташкент — цена 20 и 40 футов',
+      title: 'Ж/д и контейнерные перевозки из Китая в Ташкент — цена контейнера',
       description:
-        'Контейнер из Китая в Ташкент по железной дороге: 20 футов от 2 800 $, 40 футов от 5 200 $, ориентировочно 20–35 дней. Только целый контейнер (FCL), без сборного груза по ж/д. Через Достык и Алтынколь, с документами и таможней.',
+        'Контейнер из Китая в Ташкент по железной дороге: 20 футов ориентировочно 7 000 $, 40 футов по запросу, 20–35 дней. Только целый контейнер (FCL), без сборного груза по ж/д. Через Достык и Алтынколь, с документами и таможней.',
     },
     hero: {
       eyebrow: 'Услуга 03 — Ж/д и контейнеры',
       h1: 'Ж/д и контейнерные перевозки из Китая в Ташкент',
       intro:
-        'Железная дорога — самый экономичный путь для крупных и тяжёлых партий. 20-футовый контейнер из Китая до Ташкента стоит ориентировочно 2 800–5 500 $, 40-футовый — 5 200–6 800 $; после отправки со станции груз идёт ориентировочно 20–35 дней. Возим только целые контейнеры (FCL: 20GP, 40GP, 40HQ и другие типы) через Достык или Алтынколь по казахстанской железной дороге в Ташкент; партия поменьше едет авто сборным грузом, от 1 м³.',
+        'Железная дорога — самый экономичный путь для крупных и тяжёлых партий. 20-футовый контейнер из Китая до Ташкента стоит ориентировочно 7 000 $, 40-футовый — по запросу; после отправки со станции груз идёт ориентировочно 20–35 дней. Возим только целые контейнеры (FCL: 20GP, 40GP, 40HQ и другие типы) через Достык или Алтынколь по казахстанской железной дороге в Ташкент; партия поменьше едет авто сборным грузом, от 1 м³.',
       facts: [
         { label: 'Срок от станции', value: '20–35 дней' },
-        { label: 'Контейнер 20 футов', value: 'от 2 800 $' },
-        { label: 'Контейнер 40 футов', value: 'от 5 200 $' },
+        { label: 'Контейнер 20 футов', value: 'от 7 000 $' },
+        { label: 'Контейнер 40 футов', value: 'по запросу' },
         { label: 'Только целый контейнер', value: '20GP, 40HQ и другие' },
       ],
     },
@@ -238,14 +238,14 @@ const content: ServiceContentSource = {
       {
         heading: 'Кому подходит железная дорога?',
         body: [
-          'Железная дорога не конкурирует с фурой — она её дополняет. Она — для крупных партий на целый контейнер: если груза больше 10 м³, он тяжёлый и не срочный, контейнер выходит дешевле авто в расчёте на килограмм или кубометр. Партия поменьше едет авто сборным грузом, от 1 м³. Ж/д не зависит от погоды, обходит очереди фур на Хоргосе, а в один контейнер помещается до 20 тонн.',
+          'Железная дорога не конкурирует с фурой — она её дополняет. Она — для крупных партий на целый контейнер: если груз тяжелее 13 тонн, плотный и не срочный, контейнер выходит дешевле авто в расчёте на килограмм. Партия поменьше едет авто сборным грузом, от 1 м³. Ж/д не зависит от погоды, обходит очереди фур на Хоргосе, а в один контейнер помещается до 20 тонн.',
           'По железной дороге обычно везут:',
         ],
         bullets: [
           'Оборудование, станки и комплектующие для производства — тяжёлые и не срочные.',
           'Сырьё и материалы: ткани, пластиковые гранулы, бумагу, разрешённую химию, металлоизделия.',
           'Стройматериалы: плитку, сантехнику, двери и окна, LED-светильники, кабель.',
-          'Мебель и бытовую технику — объёмный груз, в контейнере по кубометрам дешевле.',
+          'Мебель и бытовую технику — объёмный груз, который едет целым контейнером под пломбой.',
           'Регулярный опт: контейнер в месяц — цена и срок известны заранее.',
         ],
         callout: {
@@ -264,14 +264,14 @@ const content: ServiceContentSource = {
           caption: 'Тарифы ж/д, Китай → Ташкент',
           head: ['Вариант', 'Вместимость', 'Ориентировочная цена'],
           rows: [
-            ['Контейнер 20 футов, 20GP (FCL)', '≈ 33 м³, до 20 т', '2 800–5 500 $'],
-            ['Контейнер 40 футов, 40GP или 40HQ (FCL)', '≈ 67–76 м³, до 26 т', '5 200–6 800 $'],
+            ['Контейнер 20 футов, 20GP (FCL)', '≈ 33 м³, до 20 т', '7 000 $'],
+            ['Контейнер 40 футов, 40GP или 40HQ (FCL)', '≈ 67–76 м³, до 26 т', 'по запросу'],
           ],
-          note: 'Ориентировочные цены · Обновлено: 8 сентября 2026 г. Цена FCL — от станции до терминала в Ташкенте; таможенные платежи, автодоставка с терминала и страховка отдельно.',
+          note: 'Ориентировочные цены · Обновлено: 10 декабря 2026 г. Цена FCL — от станции до терминала в Ташкенте; таможенные платежи, автодоставка с терминала и страховка отдельно.',
         },
         callout: {
-          title: 'Пример: 40HQ с мебелью',
-          text: '70 м³ мебели, 9 тонн. FCL: ориентировочно 5 200–6 800 $ — 75–97 $ за кубометр. Тот же груз авто сборным грузом от 150 $/м³ обойдётся в 10 500 $. Разница больше 3 500 $; взамен ждёте на 1–2 недели дольше.',
+          title: 'Пример: 20GP с плиткой',
+          text: '18 тонн плитки, 15 м³. FCL: ориентировочно 7 000 $ — 0,39 $ за килограмм. Тот же груз авто плотнее 1 000 кг/м³, поэтому считается по 0,55 $/кг и обойдётся в 9 900 $. Разница около 2 900 $; взамен ждёте на 1–2 недели дольше.',
           tone: 'info',
         },
       },
@@ -379,7 +379,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'Сколько стоит 20-футовый контейнер из Китая в Ташкент?',
-        a: 'Ориентировочно 2 800–5 500 $, 40-футовый — 5 200–6 800 $, в зависимости от станции и сезона. Цены обновлены 8 сентября 2026 г. и являются ориентировочными; точную цену называем по запросу за 1–2 дня.',
+        a: 'Ориентировочно 7 000 $, в зависимости от станции и сезона; 40-футовый — по запросу. Цены обновлены 10 декабря 2026 г. и являются ориентировочными; точную цену называем по запросу за 1–2 дня.',
       },
       {
         q: 'Сколько дней идёт груз по железной дороге?',
@@ -403,7 +403,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Железная дорога дешевле авто?',
-        a: 'На крупной партии — да: 40HQ с мебелью обходится ориентировочно в 75–97 $ за кубометр, сборный авто груз — от 150 $/м³. Небольшая партия (1–10 м³) едет авто сборным грузом — по ж/д берём только целые контейнеры, а авто ещё и на 1–2 недели быстрее.',
+        a: 'На тяжёлой и плотной партии — да: 18 т плитки в 20-футовом контейнере стоят ориентировочно 7 000 $ (≈ 0,39 $/кг), авто — 0,55 $/кг, то есть 9 900 $. Лёгкий объёмный груз дешевле везти авто. Небольшая партия (1–10 м³) едет авто сборным грузом — по ж/д берём только целые контейнеры, а авто ещё и на 1–2 недели быстрее.',
       },
       {
         q: 'Таможенные платежи входят в цену?',
@@ -423,19 +423,19 @@ const content: ServiceContentSource = {
   en: {
     key: 'rail',
     seo: {
-      title: 'Rail and container shipping from China to Tashkent — 20ft and 40ft prices',
+      title: 'Rail and container shipping from China to Tashkent — container prices',
       description:
-        'Containers from China to Tashkent by rail: 20ft from $2,800, 40ft from $5,200, roughly 20–35 days. Full containers only (FCL); there is no consolidated cargo by rail. Via Dostyk and Altynkol, with documents and customs handled.',
+        'Containers from China to Tashkent by rail: 20ft roughly $7,000, 40ft on request, 20–35 days. Full containers only (FCL); there is no consolidated cargo by rail. Via Dostyk and Altynkol, with documents and customs handled.',
     },
     hero: {
       eyebrow: 'Service 03 — Rail & containers',
       h1: 'Rail and container shipping from China to Tashkent',
       intro:
-        'Rail is the most economical route for large, heavy consignments. A 20ft container from China to Tashkent costs roughly $2,800–5,500 and a 40ft roughly $5,200–6,800; once dispatched from the station, it arrives in roughly 20–35 days. We ship whole containers only (FCL: 20GP, 40GP, 40HQ and other types) through Dostyk or Altynkol on the Kazakh railway to Tashkent; smaller lots go by truck as consolidated cargo, from 1 m³.',
+        'Rail is the most economical route for large, heavy consignments. A 20ft container from China to Tashkent costs roughly $7,000 and a 40ft is priced on request; once dispatched from the station, it arrives in roughly 20–35 days. We ship whole containers only (FCL: 20GP, 40GP, 40HQ and other types) through Dostyk or Altynkol on the Kazakh railway to Tashkent; smaller lots go by truck as consolidated cargo, from 1 m³.',
       facts: [
         { label: 'Transit from the station', value: '20–35 days' },
-        { label: '20ft container', value: 'from $2,800' },
-        { label: '40ft container', value: 'from $5,200' },
+        { label: '20ft container', value: 'from $7,000' },
+        { label: '40ft container', value: 'on request' },
         { label: 'Full containers only', value: '20GP, 40HQ and others' },
       ],
     },
@@ -443,14 +443,14 @@ const content: ServiceContentSource = {
       {
         heading: 'Who is rail for?',
         body: [
-          'Rail does not compete with the truck — it complements it. It is for large lots that take a whole container: when the consignment exceeds 10 m³, is heavy and not urgent, a container beats road per kilogram or per cubic metre. A smaller lot goes by truck as consolidated cargo, from 1 m³. Rail is independent of the weather, bypasses the truck queues at Khorgos, and one container carries up to 20 tonnes.',
+          'Rail does not compete with the truck — it complements it. It is for large lots that take a whole container: when the consignment weighs over 13 tonnes, is dense and not urgent, a container beats road per kilogram. A smaller lot goes by truck as consolidated cargo, from 1 m³. Rail is independent of the weather, bypasses the truck queues at Khorgos, and one container carries up to 20 tonnes.',
           'Typical rail shipments:',
         ],
         bullets: [
           'Machinery, machine tools and components for production — heavy and not urgent.',
           'Raw materials: fabrics, plastic granules, paper, permitted chemicals, metal products.',
           'Building materials: tiles, sanitary ware, doors and windows, LED lighting, cable.',
-          'Furniture and home appliances — bulky cargo that is cheaper per cubic metre in a container.',
+          'Furniture and home appliances — bulky cargo that travels as a whole sealed container.',
           'Regular wholesale importers: one container a month, with price and timing known in advance.',
         ],
         callout: {
@@ -469,14 +469,14 @@ const content: ServiceContentSource = {
           caption: 'Rail rates, China → Tashkent',
           head: ['Option', 'Capacity', 'Estimated price'],
           rows: [
-            ['20ft container, 20GP (FCL)', '≈ 33 m³, up to 20 t', '$2,800–5,500'],
-            ['40ft container, 40GP or 40HQ (FCL)', '≈ 67–76 m³, up to 26 t', '$5,200–6,800'],
+            ['20ft container, 20GP (FCL)', '≈ 33 m³, up to 20 t', '$7,000'],
+            ['40ft container, 40GP or 40HQ (FCL)', '≈ 67–76 m³, up to 26 t', 'on request'],
           ],
-          note: 'Estimates · Updated September 8, 2026. The FCL price covers station to Tashkent terminal; customs payments, trucking from the terminal and insurance are extra.',
+          note: 'Estimates · Updated December 10, 2026. The FCL price covers station to Tashkent terminal; customs payments, trucking from the terminal and insurance are extra.',
         },
         callout: {
-          title: 'Example: a 40HQ of furniture',
-          text: '70 m³ of furniture, 9 tonnes. FCL: roughly $5,200–6,800, or $75–97 per cubic metre. The same load as consolidated truck cargo from $150/m³ comes to $10,500. That is a difference of over $3,500, in exchange for waiting 1–2 weeks longer.',
+          title: 'Example: a 20GP of tiles',
+          text: '18 tonnes of tiles, 15 m³. FCL: roughly $7,000, or $0.39 per kilogram. By truck the same load is denser than 1,000 kg/m³, so it is billed at $0.55/kg and comes to $9,900. That is a difference of about $2,900, in exchange for waiting 1–2 weeks longer.',
           tone: 'info',
         },
       },
@@ -584,7 +584,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'How much is a 20ft container from China to Tashkent?',
-        a: 'Roughly $2,800–5,500; a 40ft is $5,200–6,800, depending on the station and season. Prices were updated on September 8, 2026 and are estimates; we confirm the exact price on request within 1–2 days.',
+        a: 'Roughly $7,000, depending on the station and season; a 40ft is priced on request. Prices were updated on December 10, 2026 and are estimates; we confirm the exact price on request within 1–2 days.',
       },
       {
         q: 'How many days does rail freight take?',
@@ -608,7 +608,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Is rail cheaper than truck?',
-        a: 'For large consignments, yes: a 40HQ of furniture comes to roughly $75–97 per cubic metre, versus consolidated truck cargo from $150/m³. Small lots (1–10 m³) go by truck as consolidated cargo — rail takes whole containers only, and the truck is 1–2 weeks faster.',
+        a: 'For heavy, dense consignments, yes: 18 t of tiles in a 20ft container comes to roughly $7,000 (≈ $0.39/kg), versus $0.55/kg by truck, or $9,900. Light, bulky cargo is cheaper by truck. Small lots (1–10 m³) go by truck as consolidated cargo — rail takes whole containers only, and the truck is 1–2 weeks faster.',
       },
       {
         q: 'Are customs payments included in the price?',

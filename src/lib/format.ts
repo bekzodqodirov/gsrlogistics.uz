@@ -251,6 +251,8 @@ export function fmtUsd(value: number, lang: Locale, maxFraction = 2): string {
  */
 export function fmtUsdRange(lo: number, hi: number, lang: Locale, opts: { each?: boolean } = {}): string {
   const f = FORMATS[lang];
+  // One price, not a range (owner quotes a single figure, e.g. a 20 ft container at 7 000 $): print it once.
+  if (lo === hi) return fmtUsd(lo, lang);
   if (opts.each && f.usdSign) return `${fmtUsd(lo, lang)}–${fmtUsd(hi, lang)}`;
   return f.usdRange(fmtUsdNumber(lo, lang), fmtUsdNumber(hi, lang));
 }

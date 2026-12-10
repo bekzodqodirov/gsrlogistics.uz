@@ -2,7 +2,7 @@ import type { ServiceContentSource } from './types';
 
 /**
  * Uskunalar importi «kalit topshirish» (turnkey equipment import) — long-form page content.
- * Figures: rail 20ft 2 800–5 500 $, 40ft 5 200–6 800 $, 20–35 days; truck 15–25 days; insurance 1% — tariffs.json (2026-09-08).
+ * Figures: rail 20ft ≈ 7 000 $, 40ft on request (owner, 2026-12-10), 20–35 days; truck 15–25 days; insurance 1% — tariffs.json (2026-09-08).
  * Customs: PQ-3818 Annex 1 as amended by PQ-58 of 11.02.2026 (lex.uz/docs/3802366) — machinery HS 8479/8467/8443 0%, motors 8501 5%;
  * VAT 12%; clearance fee ladder in BRV per VMQ-55/2025; PF-250 of 17.12.2025 (preliminary declaration −20% fee, instalments). Research wf/12 §2.
  * "30% oldindan, qolgani kelganda" is the company's historical practice from its Telegram posts — presented as such, owner to confirm.
@@ -98,11 +98,11 @@ const content: ServiceContentSource = {
           rows: [
             ['Yigʻma yuk (fura ichida joy)', 'kichik dastgoh, ehtiyot qismlar', 'kamida 1 m³; 2 t va 2,3 m balandlikkacha bir joy', 'm³ hisobida, zichlikka qarab', '15–25 kun'],
             ['Alohida fura', 'liniya 10–20 t, tez kerak', '20–22 t, 13,6 m uzunlik', 'yoʻnalishga qarab kelishiladi', '15–25 kun'],
-            ['20 ft konteyner, temir yoʻl', 'zich va ogʻir uskuna', '20 t gacha, 33 m³', '2 800–5 500 $', '20–35 kun'],
-            ['40 ft konteyner, temir yoʻl', 'butun liniya, hajmli', '26 t gacha, 67 m³', '5 200–6 800 $', '20–35 kun'],
+            ['20 ft konteyner, temir yoʻl', 'zich va ogʻir uskuna', '20 t gacha, 33 m³', '7 000 $', '20–35 kun'],
+            ['40 ft konteyner, temir yoʻl', 'butun liniya, hajmli', '26 t gacha, 67 m³', 'soʻrov boʻyicha', '20–35 kun'],
             ['Ochiq platforma / flat rack', 'gabaritdan katta agregat', 'alohida ruxsatnoma bilan', 'loyiha boʻyicha', '25–40 kun'],
           ],
-          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 8-sentabr. Yogʻoch yashik (fumigatsiya belgisi bilan), moy va suvni oqizish, yuklash-tushirish uchun kran alohida hisoblanadi.',
+          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 10-dekabr. Yogʻoch yashik (fumigatsiya belgisi bilan), moy va suvni oqizish, yuklash-tushirish uchun kran alohida hisoblanadi.',
         },
       },
       {
@@ -166,7 +166,7 @@ const content: ServiceContentSource = {
       text: 'Nima ishlab chiqarmoqchi ekaningizni, kerakli quvvatni va byudjetni yozing. Bir necha zavoddan taklif, boj va QQS hisobi bilan taqqoslash jadvalini tayyorlaymiz.',
       draft: 'Assalomu alaykum! Xitoydan uskuna kerak. Uskuna turi: … Quvvat: … Byudjet: … Sex qayerda: …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   ru: {
@@ -259,11 +259,11 @@ const content: ServiceContentSource = {
           rows: [
             ['Сборный груз (место в фуре)', 'небольшой станок, запчасти', 'от 1 м³; до 2 т и 2,3 м высоты на место', 'по м³, по плотности', '15–25 дней'],
             ['Отдельная фура', 'линия 10–20 т, нужно быстро', '20–22 т, длина 13,6 м', 'договорная по маршруту', '15–25 дней'],
-            ['Контейнер 20 футов, ж/д', 'плотное и тяжёлое оборудование', 'до 20 т, 33 м³', '2 800–5 500 $', '20–35 дней'],
-            ['Контейнер 40 футов, ж/д', 'целая линия, объёмная', 'до 26 т, 67 м³', '5 200–6 800 $', '20–35 дней'],
+            ['Контейнер 20 футов, ж/д', 'плотное и тяжёлое оборудование', 'до 20 т, 33 м³', '7 000 $', '20–35 дней'],
+            ['Контейнер 40 футов, ж/д', 'целая линия, объёмная', 'до 26 т, 67 м³', 'по запросу', '20–35 дней'],
             ['Открытая платформа / flat rack', 'негабаритный агрегат', 'по отдельному разрешению', 'по проекту', '25–40 дней'],
           ],
-          note: 'Ориентировочные цены · Обновлено: 8 сентября 2026 г. Деревянный ящик (с отметкой о фумигации), слив масла и воды, кран для погрузки-разгрузки считаются отдельно.',
+          note: 'Ориентировочные цены · Обновлено: 10 декабря 2026 г. Деревянный ящик (с отметкой о фумигации), слив масла и воды, кран для погрузки-разгрузки считаются отдельно.',
         },
       },
       {
@@ -327,7 +327,7 @@ const content: ServiceContentSource = {
       text: 'Напишите, что вы будете производить, какая нужна мощность и бюджет. Подготовим предложения от нескольких заводов и сравнительную таблицу с расчётом пошлины и НДС.',
       draft: 'Здравствуйте! Нужно оборудование из Китая. Тип оборудования: … Мощность: … Бюджет: … Где цех: …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   en: {
@@ -420,11 +420,11 @@ const content: ServiceContentSource = {
           rows: [
             ['Consolidated cargo (space in a truck)', 'small machine, spare parts', 'from 1 m³; up to 2 t and 2.3 m height per piece', 'per m³, by density', '15–25 days'],
             ['Dedicated truck', 'a 10–20 t line, needed fast', '20–22 t, 13.6 m length', 'quoted per route', '15–25 days'],
-            ['20 ft container, rail', 'dense, heavy equipment', 'up to 20 t, 33 m³', '$2,800–5,500', '20–35 days'],
-            ['40 ft container, rail', 'a complete, bulky line', 'up to 26 t, 67 m³', '$5,200–6,800', '20–35 days'],
+            ['20 ft container, rail', 'dense, heavy equipment', 'up to 20 t, 33 m³', '$7,000', '20–35 days'],
+            ['40 ft container, rail', 'a complete, bulky line', 'up to 26 t, 67 m³', 'on request', '20–35 days'],
             ['Flat rack / open platform', 'oversized unit', 'with a special permit', 'project-based', '25–40 days'],
           ],
-          note: 'Estimates · Updated September 8, 2026. Wooden crate (with fumigation mark), draining of oil and water, and crane loading are charged separately.',
+          note: 'Estimates · Updated December 10, 2026. Wooden crate (with fumigation mark), draining of oil and water, and crane loading are charged separately.',
         },
       },
       {
@@ -488,7 +488,7 @@ const content: ServiceContentSource = {
       text: 'Tell us what you will produce, the capacity you need and your budget. We come back with offers from several factories and a comparison table with duty and VAT worked out.',
       draft: 'Hello! I need equipment from China. Type of equipment: … Capacity: … Budget: … Workshop location: …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 };
 

@@ -109,7 +109,7 @@ The figures below are September medians for the Tashkent market; they come from 
 | Air, standard goods | $9/kg | from 0.5 kg |
 | Air, serial / commercial | $11.50/kg | 3 or more identical units |
 | Air, branded | $12/kg | in original packaging |
-| Rail, 20 ft / 40 ft | $2,800–5,500 / $5,200–6,800 | per container |
+| Rail, 20 ft | $7,000 | per container |
 
 For comparison: iCargo prices consolidated cargo on the same model — a per-m³ rate by density, in a $100–190/m³ range; Transasia describes the ÷ 5 000 and ÷ 6 000 volumetric rules (June 23, 2026); and our air rates sit at the market level MK Express publishes (March 27, 2025). Prices are fixed in dollars and paid in Tashkent in soums: on September 8, 2026 the Central Bank rate was UZS 11,789.33.
 
