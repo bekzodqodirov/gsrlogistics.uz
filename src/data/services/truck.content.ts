@@ -2,8 +2,8 @@ import type { ServiceContentSource } from './types';
 
 /**
  * Avto kargo (yigʻma yuk) — long-form page content.
- * Figures mirror src/data/tariffs.json (updated 2026-09-08): truck cargo is priced by volume from the
- * cargo's density — 110 $/m³ up to 100 kg/m³, rising to 320 $/m³ at 701–1 000 kg/m³, and 0,55 $/kg
+ * Figures mirror src/data/tariffs.json (updated 2026-12-10): truck cargo is priced by volume from the
+ * cargo's density — 130 $/m³ up to 100 kg/m³, rising to 340 $/m³ at 701–1 000 kg/m³, and 0,55 $/kg
  * from 1 000 kg/m³. Truck cargo is accepted only from 1 m³ per shipment (tariffs.json minM3; owner,
  * 2026-11-08) — anything smaller is refused, not billed up. There is no per-kilogram ladder for truck cargo.
  * Extras 1 $ photo, 0,4 $/kg repack, 1 $/kg inspection, 1% insurance, 14/3 free storage days,
@@ -15,16 +15,16 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Xitoydan Toshkentga avto kargo (yigʻma yuk) — narxi va muddati',
       description:
-        'Xitoydan Toshkentga yigʻma yuk: taxminan 15–25 kun, narx zichlik boʻyicha 110 $/m³ dan. Ivu omborida qabul, konsolidatsiya, bojxona rasmiylashtiruvi va Toshkent omborigacha yetkazib berish narxga kiradi.',
+        'Xitoydan Toshkentga yigʻma yuk: taxminan 15–25 kun, narx zichlik boʻyicha 130 $/m³ dan. Ivu omborida qabul, konsolidatsiya, bojxona rasmiylashtiruvi va Toshkent omborigacha yetkazib berish narxga kiradi.',
     },
     hero: {
       eyebrow: 'Xizmat 01 — Yigʻma yuk',
       h1: 'Xitoydan Toshkentga avto kargo (yigʻma yuk)',
       intro:
-        'Yigʻma yuk — bu bir necha mijozning yukini Ivu omborida bitta furaga jamlab, Xorgos orqali Toshkentga olib kelish. Xitoy omboridan joʻnatilgach, yuk taxminan 15–25 kunda keladi. Narx kub metr hisobida: yukning zichligi (kg ÷ m³) tarifni tanlaydi — 110 $/m³ dan boshlanadi; yuk kamida 1 m³ dan qabul qilinadi. Butun konteynerni ijaraga olish shart emas.',
+        'Yigʻma yuk — bu bir necha mijozning yukini Ivu omborida bitta furaga jamlab, Xorgos orqali Toshkentga olib kelish. Xitoy omboridan joʻnatilgach, yuk taxminan 15–25 kunda keladi. Narx kub metr hisobida: yukning zichligi (kg ÷ m³) tarifni tanlaydi — 130 $/m³ dan boshlanadi; yuk kamida 1 m³ dan qabul qilinadi. Butun konteynerni ijaraga olish shart emas.',
       facts: [
         { label: 'Muddat, Xitoy omboridan', value: '15–25 kun' },
-        { label: 'Narx, m³ hisobida', value: '110 $/m³ dan' },
+        { label: 'Narx, m³ hisobida', value: '130 $/m³ dan' },
         { label: 'Hisob asosi', value: 'zichlik, kg/m³' },
         { label: 'Minimal hajm', value: '1 m³' },
       ],
@@ -37,10 +37,10 @@ const content: ServiceContentSource = {
           'Bu usul quyidagi holatlarda oʻzini oqlaydi:',
         ],
         bullets: [
-          'Ulgurji savdo (Abu Sahiy, Chorsu, Bek Baraka): kiyim-kechak, poyabzal, gazlama — zich yuk, odatda 200–350 kg/m³, yaʼni 160–230 $/m³ oraligʻidagi tarif.',
+          'Ulgurji savdo (Abu Sahiy, Chorsu, Bek Baraka): kiyim-kechak, poyabzal, gazlama — zich yuk, odatda 200–350 kg/m³, yaʼni 180–250 $/m³ oraligʻidagi tarif.',
           'Uzum, Yandex Market va Instagram sotuvchilari: hajmi kamida 1 m³ boʻlgan partiyalar har 1–2 haftada; turli yetkazib beruvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi va birga hisoblanadi.',
-          'Ishlab chiqaruvchilar: ehtiyot qismlar, xomashyo, mayda uskunalar — zichligi 501–700 kg/m³ boʻlgan yuk 300 $/m³, 1 000 kg/m³ va undan zich metall va furnitura esa 0,55 $/kg boʻyicha hisoblanadi.',
-          'Yengil va hajmli tovarlar (oʻyinchoq, plastmassa buyumlar, mebel, uy-roʻzgʻor mollari): zichlik 100 kg/m³ gacha — eng past tarif, 110 $/m³.',
+          'Ishlab chiqaruvchilar: ehtiyot qismlar, xomashyo, mayda uskunalar — zichligi 501–700 kg/m³ boʻlgan yuk 320 $/m³, 1 000 kg/m³ va undan zich metall va furnitura esa 0,55 $/kg boʻyicha hisoblanadi.',
+          'Yengil va hajmli tovarlar (oʻyinchoq, plastmassa buyumlar, mebel, uy-roʻzgʻor mollari): zichlik 100 kg/m³ gacha — eng past tarif, 130 $/m³.',
         ],
       },
       {
@@ -53,24 +53,24 @@ const content: ServiceContentSource = {
           caption: 'Avto kargo tariflari, Ivu → Toshkent',
           head: ['Zichlik, kg/m³', 'Taxminiy narx'],
           rows: [
-            ['100 gacha', '110 $/m³'],
-            ['101–150', '130 $/m³'],
-            ['151–200', '160 $/m³'],
-            ['201–250', '180 $/m³'],
-            ['251–300', '200 $/m³'],
-            ['301–350', '230 $/m³'],
-            ['351–400', '260 $/m³'],
-            ['401–450', '280 $/m³'],
-            ['451–500', '290 $/m³'],
-            ['501–700', '300 $/m³'],
-            ['701–1 000', '320 $/m³'],
+            ['100 gacha', '130 $/m³'],
+            ['101–150', '150 $/m³'],
+            ['151–200', '180 $/m³'],
+            ['201–250', '200 $/m³'],
+            ['251–300', '220 $/m³'],
+            ['301–350', '250 $/m³'],
+            ['351–400', '280 $/m³'],
+            ['401–450', '300 $/m³'],
+            ['451–500', '310 $/m³'],
+            ['501–700', '320 $/m³'],
+            ['701–1 000', '340 $/m³'],
             ['1 000 va undan yuqori', '0,55 $/kg'],
           ],
-          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 8-sentabr. Zichlik = ogʻirlik (kg) ÷ hajm (m³); minimal hajm — 1 m³, undan kichik yuk qabul qilinmaydi. Yakuniy summa yuk Ivu omborida tortilib oʻlchangandan keyin aniqlanadi; brend va seriyali tovarlar uchun tarif alohida kelishiladi.',
+          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 10-dekabr. Zichlik = ogʻirlik (kg) ÷ hajm (m³); minimal hajm — 1 m³, undan kichik yuk qabul qilinmaydi. Yakuniy summa yuk Ivu omborida tortilib oʻlchangandan keyin aniqlanadi; brend va seriyali tovarlar uchun tarif alohida kelishiladi.',
         },
         callout: {
           title: 'Misol: narx qanday chiqadi',
-          text: '240 kg yuk 1 m³ ni egallasa, zichlik 240 kg/m³ — jadvaldan 180 $/m³, hisob 1 × 180 = 180 $. Oʻsha 240 kg yengil qadoqda 2,5 m³ ni egallasa, zichlik 240 ÷ 2,5 = 96 kg/m³ — 110 $/m³, hisob 2,5 × 110 = 275 $. Shuning uchun omborda har bir joyni oʻlchaymiz.',
+          text: '240 kg yuk 1 m³ ni egallasa, zichlik 240 kg/m³ — jadvaldan 200 $/m³, hisob 1 × 200 = 200 $. Oʻsha 240 kg yengil qadoqda 2,5 m³ ni egallasa, zichlik 240 ÷ 2,5 = 96 kg/m³ — 130 $/m³, hisob 2,5 × 130 = 325 $. Shuning uchun omborda har bir joyni oʻlchaymiz.',
           tone: 'info',
         },
       },
@@ -133,7 +133,7 @@ const content: ServiceContentSource = {
             ['Sugʻurta', 'eʼlon qilingan qiymatning 1%'],
             ['Toshkentda eshikkacha yetkazib berish', '20 000–30 000 soʻm, 5 kg dan bepul'],
           ],
-          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 8-sentabr. Oʻz firmangiz nomiga import qilsangiz, boj va 12% QQS TN VED kodi boʻyicha alohida hisoblanadi.',
+          note: 'Taxminiy narxlar · Yangilangan: 2026-yil 10-dekabr. Oʻz firmangiz nomiga import qilsangiz, boj va 12% QQS TN VED kodi boʻyicha alohida hisoblanadi.',
         },
       },
       {
@@ -170,7 +170,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Menejer maslahati',
-          text: 'Yetkazib beruvchi yukni joʻnatishdan oldin har bir qutiga GS kodingizni va tovar nomini yozishi shart — omborda yuk tez topiladi va aralashib ketmaydi. Yukni zich qadoqlang: boʻsh joy kamaysa, umumiy hajm kichrayadi va hisob arzonlashadi — 300 kg yuk 3 m³ da 3 × 110 = 330 $, oʻsha yuk 1,2 m³ gacha qayta qadoqlansa 1,2 × 180 = 216 $.',
+          text: 'Yetkazib beruvchi yukni joʻnatishdan oldin har bir qutiga GS kodingizni va tovar nomini yozishi shart — omborda yuk tez topiladi va aralashib ketmaydi. Yukni zich qadoqlang: boʻsh joy kamaysa, umumiy hajm kichrayadi va hisob arzonlashadi — 300 kg yuk 3 m³ da 3 × 130 = 390 $, oʻsha yuk 1,2 m³ gacha qayta qadoqlansa 1,2 × 200 = 240 $.',
           tone: 'success',
         },
       },
@@ -178,7 +178,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'Xitoydan avto kargo 1 kg necha pul?',
-        a: 'Avto kargoda narx kilogramm boʻyicha emas — yukning zichligiga qarab kub metr hisobida chiqadi, 110 $/m³ dan. Zichlik = ogʻirlik ÷ hajm: masalan, 240 kg yuk 1 m³ da — 240 kg/m³, tarif 180 $/m³, hisob 1 × 180 = 180 $ (1 m³ — qabul qilinadigan eng kichik hajm). Faqat 1 000 kg/m³ va undan zich yuk kilogramm boʻyicha — 0,55 $/kg — hisoblanadi. Narxlar 2026-yil 8-sentabrda yangilangan va taxminiy: yakuniy summa yuk Ivu omborida tortilib oʻlchangandan keyin aniqlanadi.',
+        a: 'Avto kargoda narx kilogramm boʻyicha emas — yukning zichligiga qarab kub metr hisobida chiqadi, 130 $/m³ dan. Zichlik = ogʻirlik ÷ hajm: masalan, 240 kg yuk 1 m³ da — 240 kg/m³, tarif 200 $/m³, hisob 1 × 200 = 200 $ (1 m³ — qabul qilinadigan eng kichik hajm). Faqat 1 000 kg/m³ va undan zich yuk kilogramm boʻyicha — 0,55 $/kg — hisoblanadi. Narxlar 2026-yil 10-dekabrda yangilangan va taxminiy: yakuniy summa yuk Ivu omborida tortilib oʻlchangandan keyin aniqlanadi.',
       },
       {
         q: 'Yigʻma yuk necha kunda keladi?',
@@ -190,7 +190,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Zichlik nima va u narxga qanday taʼsir qiladi?',
-        a: 'Zichlik — umumiy ogʻirlik (kg) boʻlingan umumiy hajm (m³); u jadvaldan kub metr narxini tanlaydi. 180 kg yuk 2 m³ da — 90 kg/m³, yaʼni 110 $/m³, hisob 2 × 110 = 220 $. 1 200 kg yuk 1 m³ da — 1 200 kg/m³, bu 1 000 dan yuqori, shuning uchun kilogramm boʻyicha: 1 200 × 0,55 = 660 $.',
+        a: 'Zichlik — umumiy ogʻirlik (kg) boʻlingan umumiy hajm (m³); u jadvaldan kub metr narxini tanlaydi. 180 kg yuk 2 m³ da — 90 kg/m³, yaʼni 130 $/m³, hisob 2 × 130 = 260 $. 1 200 kg yuk 1 m³ da — 1 200 kg/m³, bu 1 000 dan yuqori, shuning uchun kilogramm boʻyicha: 1 200 × 0,55 = 660 $.',
       },
       {
         q: 'Yukim Guanchjou yoki boshqa shaharda boʻlsa-chi?',
@@ -216,7 +216,7 @@ const content: ServiceContentSource = {
       text: 'Tovar nomi, taxminiy ogʻirlik va hajmni yozing — zichlikni hisoblab, qaysi tarif tushishini va taxminiy summani aytamiz.',
       draft: 'Assalomu alaykum! Avto kargo (yigʻma yuk) boʻyicha narx kerak. Tovar: … Ogʻirlik: … kg. Hajm: … m³. Yuk qayerda: Ivu / …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   ru: {
@@ -224,16 +224,16 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Авто карго из Китая в Ташкент (сборный груз) — цена и сроки',
       description:
-        'Сборный груз из Китая в Ташкент: ориентировочно 15–25 дней, цена по плотности — от 110 $/м³. В цену входят приёмка на складе в Иу, консолидация, таможенное оформление и доставка до склада в Ташкенте.',
+        'Сборный груз из Китая в Ташкент: ориентировочно 15–25 дней, цена по плотности — от 130 $/м³. В цену входят приёмка на складе в Иу, консолидация, таможенное оформление и доставка до склада в Ташкенте.',
     },
     hero: {
       eyebrow: 'Услуга 01 — Сборный груз',
       h1: 'Авто карго из Китая в Ташкент (сборный груз)',
       intro:
-        'Сборный груз — это когда грузы нескольких клиентов собирают на складе в Иу в одну фуру и везут через Хоргос в Ташкент. После отправки со склада в Китае груз идёт ориентировочно 15–25 дней. Цена считается за кубометры: плотность груза (кг ÷ м³) выбирает ставку — от 110 $/м³; груз принимаем только от 1 м³. Арендовать целый контейнер не нужно.',
+        'Сборный груз — это когда грузы нескольких клиентов собирают на складе в Иу в одну фуру и везут через Хоргос в Ташкент. После отправки со склада в Китае груз идёт ориентировочно 15–25 дней. Цена считается за кубометры: плотность груза (кг ÷ м³) выбирает ставку — от 130 $/м³; груз принимаем только от 1 м³. Арендовать целый контейнер не нужно.',
       facts: [
         { label: 'Срок от склада в Китае', value: '15–25 дней' },
-        { label: 'Цена по кубометрам', value: 'от 110 $/м³' },
+        { label: 'Цена по кубометрам', value: 'от 130 $/м³' },
         { label: 'Основа расчёта', value: 'плотность, кг/м³' },
         { label: 'Минимальный объём', value: '1 м³' },
       ],
@@ -246,10 +246,10 @@ const content: ServiceContentSource = {
           'Такой формат выгоден в следующих случаях:',
         ],
         bullets: [
-          'Оптовая торговля (Абу Сахий, Чорсу, Бек Барака): одежда, обувь, ткани — плотный груз, обычно 200–350 кг/м³, то есть ставка 160–230 $/м³.',
+          'Оптовая торговля (Абу Сахий, Чорсу, Бек Барака): одежда, обувь, ткани — плотный груз, обычно 200–350 кг/м³, то есть ставка 180–250 $/м³.',
           'Продавцы Uzum, Яндекс Маркета и Instagram: партии от 1 м³ раз в одну–две недели; места от разных поставщиков собираются в пункте приёма в Иу под одним GS-кодом и считаются вместе.',
-          'Производители: запчасти, сырьё, мелкое оборудование — груз плотностью 501–700 кг/м³ считается по 300 $/м³, а металл и фурнитура плотностью от 1 000 кг/м³ — по 0,55 $/кг.',
-          'Лёгкие и объёмные товары (игрушки, пластик, мебель, хозтовары): плотность до 100 кг/м³ — самая низкая ставка, 110 $/м³.',
+          'Производители: запчасти, сырьё, мелкое оборудование — груз плотностью 501–700 кг/м³ считается по 320 $/м³, а металл и фурнитура плотностью от 1 000 кг/м³ — по 0,55 $/кг.',
+          'Лёгкие и объёмные товары (игрушки, пластик, мебель, хозтовары): плотность до 100 кг/м³ — самая низкая ставка, 130 $/м³.',
         ],
       },
       {
@@ -262,24 +262,24 @@ const content: ServiceContentSource = {
           caption: 'Тарифы авто карго, Иу → Ташкент',
           head: ['Плотность, кг/м³', 'Ориентировочная цена'],
           rows: [
-            ['до 100', '110 $/м³'],
-            ['101–150', '130 $/м³'],
-            ['151–200', '160 $/м³'],
-            ['201–250', '180 $/м³'],
-            ['251–300', '200 $/м³'],
-            ['301–350', '230 $/м³'],
-            ['351–400', '260 $/м³'],
-            ['401–450', '280 $/м³'],
-            ['451–500', '290 $/м³'],
-            ['501–700', '300 $/м³'],
-            ['701–1 000', '320 $/м³'],
+            ['до 100', '130 $/м³'],
+            ['101–150', '150 $/м³'],
+            ['151–200', '180 $/м³'],
+            ['201–250', '200 $/м³'],
+            ['251–300', '220 $/м³'],
+            ['301–350', '250 $/м³'],
+            ['351–400', '280 $/м³'],
+            ['401–450', '300 $/м³'],
+            ['451–500', '310 $/м³'],
+            ['501–700', '320 $/м³'],
+            ['701–1 000', '340 $/м³'],
             ['1 000 и выше', '0,55 $/кг'],
           ],
-          note: 'Ориентировочные цены · Обновлено: 8 сентября 2026 г. Плотность = вес (кг) ÷ объём (м³); минимальный объём — 1 м³, груз меньшего объёма не принимаем. Итоговая сумма определяется после взвешивания и обмера на складе в Иу; для брендовых и серийных товаров тариф согласуется отдельно.',
+          note: 'Ориентировочные цены · Обновлено: 10 декабря 2026 г. Плотность = вес (кг) ÷ объём (м³); минимальный объём — 1 м³, груз меньшего объёма не принимаем. Итоговая сумма определяется после взвешивания и обмера на складе в Иу; для брендовых и серийных товаров тариф согласуется отдельно.',
         },
         callout: {
           title: 'Пример: как считается цена',
-          text: '240 кг занимают 1 м³ — плотность 240 кг/м³, по таблице 180 $/м³, счёт 1 × 180 = 180 $. Те же 240 кг в объёмной упаковке на 2,5 м³ — это 240 ÷ 2,5 = 96 кг/м³, ставка 110 $/м³, счёт 2,5 × 110 = 275 $. Поэтому на складе мы обмеряем каждое место.',
+          text: '240 кг занимают 1 м³ — плотность 240 кг/м³, по таблице 200 $/м³, счёт 1 × 200 = 200 $. Те же 240 кг в объёмной упаковке на 2,5 м³ — это 240 ÷ 2,5 = 96 кг/м³, ставка 130 $/м³, счёт 2,5 × 130 = 325 $. Поэтому на складе мы обмеряем каждое место.',
           tone: 'info',
         },
       },
@@ -342,7 +342,7 @@ const content: ServiceContentSource = {
             ['Страхование', '1% от заявленной стоимости'],
             ['Доставка до двери по Ташкенту', '20 000–30 000 сум, от 5 кг бесплатно'],
           ],
-          note: 'Ориентировочные цены · Обновлено: 8 сентября 2026 г. При импорте на вашу фирму пошлина и НДС 12% считаются отдельно по коду ТН ВЭД.',
+          note: 'Ориентировочные цены · Обновлено: 10 декабря 2026 г. При импорте на вашу фирму пошлина и НДС 12% считаются отдельно по коду ТН ВЭД.',
         },
       },
       {
@@ -379,7 +379,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Совет менеджера',
-          text: 'Поставщик обязан написать на каждой коробке ваш GS-код и название товара до отправки — на складе груз найдут быстро и ничего не перепутают. Упаковывайте плотно: меньше пустоты — меньше объём и меньше счёт: 300 кг в 3 м³ — это 3 × 110 = 330 $, а те же 300 кг, переупакованные в 1,2 м³, — 1,2 × 180 = 216 $.',
+          text: 'Поставщик обязан написать на каждой коробке ваш GS-код и название товара до отправки — на складе груз найдут быстро и ничего не перепутают. Упаковывайте плотно: меньше пустоты — меньше объём и меньше счёт: 300 кг в 3 м³ — это 3 × 130 = 390 $, а те же 300 кг, переупакованные в 1,2 м³, — 1,2 × 200 = 240 $.',
           tone: 'success',
         },
       },
@@ -387,7 +387,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'Сколько стоит 1 кг авто карго из Китая?',
-        a: 'В авто карго цена считается не за килограмм, а за кубометр — по плотности груза, от 110 $/м³. Плотность = вес ÷ объём: например, 240 кг в 1 м³ — это 240 кг/м³, ставка 180 $/м³, счёт 1 × 180 = 180 $ (1 м³ — минимальный объём, который мы принимаем). По килограммам считается только очень плотный груз — от 1 000 кг/м³, по 0,55 $/кг. Цены обновлены 8 сентября 2026 г. и являются ориентировочными: итоговая сумма определяется после взвешивания и обмера на складе в Иу.',
+        a: 'В авто карго цена считается не за килограмм, а за кубометр — по плотности груза, от 130 $/м³. Плотность = вес ÷ объём: например, 240 кг в 1 м³ — это 240 кг/м³, ставка 200 $/м³, счёт 1 × 200 = 200 $ (1 м³ — минимальный объём, который мы принимаем). По килограммам считается только очень плотный груз — от 1 000 кг/м³, по 0,55 $/кг. Цены обновлены 10 декабря 2026 г. и являются ориентировочными: итоговая сумма определяется после взвешивания и обмера на складе в Иу.',
       },
       {
         q: 'Сколько дней идёт сборный груз?',
@@ -399,7 +399,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Что такое плотность и как она влияет на цену?',
-        a: 'Плотность — это общий вес (кг), делённый на общий объём (м³); она выбирает цену кубометра по таблице. 180 кг в 2 м³ — это 90 кг/м³, то есть 110 $/м³, счёт 2 × 110 = 220 $. А 1 200 кг в 1 м³ — это 1 200 кг/м³, выше 1 000, поэтому счёт идёт по килограммам: 1 200 × 0,55 = 660 $.',
+        a: 'Плотность — это общий вес (кг), делённый на общий объём (м³); она выбирает цену кубометра по таблице. 180 кг в 2 м³ — это 90 кг/м³, то есть 130 $/м³, счёт 2 × 130 = 260 $. А 1 200 кг в 1 м³ — это 1 200 кг/м³, выше 1 000, поэтому счёт идёт по килограммам: 1 200 × 0,55 = 660 $.',
       },
       {
         q: 'А если мой товар в Гуанчжоу или другом городе?',
@@ -425,7 +425,7 @@ const content: ServiceContentSource = {
       text: 'Напишите название товара, примерный вес и объём — посчитаем плотность, назовём ставку и ориентировочную сумму.',
       draft: 'Здравствуйте! Нужна цена на авто карго (сборный груз). Товар: … Вес: … кг. Объём: … м³. Где груз: Иу / …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   en: {
@@ -433,16 +433,16 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Truck cargo from China to Tashkent (consolidated) — price and transit time',
       description:
-        'Consolidated truck cargo from China to Tashkent: roughly 15–25 days, priced by density from $110 per m³. Receiving at the Yiwu warehouse, consolidation, customs clearance and delivery to the Tashkent warehouse are included.',
+        'Consolidated truck cargo from China to Tashkent: roughly 15–25 days, priced by density from $130 per m³. Receiving at the Yiwu warehouse, consolidation, customs clearance and delivery to the Tashkent warehouse are included.',
     },
     hero: {
       eyebrow: 'Service 01 — Consolidated cargo',
       h1: 'Truck cargo from China to Tashkent (consolidated)',
       intro:
-        'Consolidated cargo means we group several clients’ goods at the Yiwu warehouse into one truck and drive it through Khorgos to Tashkent. Once dispatched from the warehouse in China, it arrives in roughly 15–25 days. The price is charged per cubic metre: the density of your cargo (kg ÷ m³) picks the rate, which starts at $110/m³; cargo is accepted only from 1 m³. No need to rent a whole container.',
+        'Consolidated cargo means we group several clients’ goods at the Yiwu warehouse into one truck and drive it through Khorgos to Tashkent. Once dispatched from the warehouse in China, it arrives in roughly 15–25 days. The price is charged per cubic metre: the density of your cargo (kg ÷ m³) picks the rate, which starts at $130/m³; cargo is accepted only from 1 m³. No need to rent a whole container.',
       facts: [
         { label: 'Transit from the China warehouse', value: '15–25 days' },
-        { label: 'Price per cubic metre', value: 'from $110/m³' },
+        { label: 'Price per cubic metre', value: 'from $130/m³' },
         { label: 'Billing basis', value: 'density, kg/m³' },
         { label: 'Minimum volume', value: '1 m³' },
       ],
@@ -455,10 +455,10 @@ const content: ServiceContentSource = {
           'It pays off in these cases:',
         ],
         bullets: [
-          'Wholesalers (Abu Sahiy, Chorsu, Bek Baraka markets): clothing, footwear, fabrics — dense cargo, usually 200–350 kg/m³, which puts it in the $160–230 per m³ range.',
+          'Wholesalers (Abu Sahiy, Chorsu, Bek Baraka markets): clothing, footwear, fabrics — dense cargo, usually 200–350 kg/m³, which puts it in the $180–250 per m³ range.',
           'Uzum, Yandex Market and Instagram sellers: lots of 1 m³ or more every one or two weeks; pieces from different suppliers are gathered at the Yiwu receiving point under one GS code and counted together.',
-          'Manufacturers: spare parts, raw materials, small machinery — cargo at 501–700 kg/m³ is billed at $300 per m³, while metal and fittings at 1,000 kg/m³ and above go at $0.55/kg.',
-          'Light, bulky goods (toys, plastics, furniture, household items): density up to 100 kg/m³ — the lowest rate, $110 per m³.',
+          'Manufacturers: spare parts, raw materials, small machinery — cargo at 501–700 kg/m³ is billed at $320 per m³, while metal and fittings at 1,000 kg/m³ and above go at $0.55/kg.',
+          'Light, bulky goods (toys, plastics, furniture, household items): density up to 100 kg/m³ — the lowest rate, $130 per m³.',
         ],
       },
       {
@@ -471,24 +471,24 @@ const content: ServiceContentSource = {
           caption: 'Truck cargo rates, Yiwu → Tashkent',
           head: ['Density, kg/m³', 'Estimated price'],
           rows: [
-            ['up to 100', '$110/m³'],
-            ['101–150', '$130/m³'],
-            ['151–200', '$160/m³'],
-            ['201–250', '$180/m³'],
-            ['251–300', '$200/m³'],
-            ['301–350', '$230/m³'],
-            ['351–400', '$260/m³'],
-            ['401–450', '$280/m³'],
-            ['451–500', '$290/m³'],
-            ['501–700', '$300/m³'],
-            ['701–1,000', '$320/m³'],
+            ['up to 100', '$130/m³'],
+            ['101–150', '$150/m³'],
+            ['151–200', '$180/m³'],
+            ['201–250', '$200/m³'],
+            ['251–300', '$220/m³'],
+            ['301–350', '$250/m³'],
+            ['351–400', '$280/m³'],
+            ['401–450', '$300/m³'],
+            ['451–500', '$310/m³'],
+            ['501–700', '$320/m³'],
+            ['701–1,000', '$340/m³'],
             ['1,000 and above', '$0.55/kg'],
           ],
-          note: 'Estimates · Updated September 8, 2026. Density = weight (kg) ÷ volume (m³); the minimum volume is 1 m³, and smaller cargo is not accepted. The final amount is fixed after weighing and measuring at the Yiwu warehouse; branded and serial goods are quoted separately.',
+          note: 'Estimates · Updated December 10, 2026. Density = weight (kg) ÷ volume (m³); the minimum volume is 1 m³, and smaller cargo is not accepted. The final amount is fixed after weighing and measuring at the Yiwu warehouse; branded and serial goods are quoted separately.',
         },
         callout: {
           title: 'Example: how the price comes out',
-          text: '240 kg taking up 1 m³ is a density of 240 kg/m³ — $180 per m³ from the table, so 1 × 180 = $180. The same 240 kg in bulky packaging filling 2.5 m³ is 240 ÷ 2.5 = 96 kg/m³ — $110 per m³, so 2.5 × 110 = $275. That is why we measure every piece at the warehouse.',
+          text: '240 kg taking up 1 m³ is a density of 240 kg/m³ — $200 per m³ from the table, so 1 × 200 = $200. The same 240 kg in bulky packaging filling 2.5 m³ is 240 ÷ 2.5 = 96 kg/m³ — $130 per m³, so 2.5 × 130 = $325. That is why we measure every piece at the warehouse.',
           tone: 'info',
         },
       },
@@ -551,7 +551,7 @@ const content: ServiceContentSource = {
             ['Insurance', '1% of declared value'],
             ['Door delivery in Tashkent', 'UZS 20,000–30,000, free from 5 kg'],
           ],
-          note: 'Estimates · Updated September 8, 2026. If you import under your own company, duty and 12% VAT are calculated separately by HS code.',
+          note: 'Estimates · Updated December 10, 2026. If you import under your own company, duty and 12% VAT are calculated separately by HS code.',
         },
       },
       {
@@ -588,7 +588,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Manager’s tip',
-          text: 'Your supplier must write your GS code and the product name on every carton before dispatch — the warehouse finds your cargo fast and nothing gets mixed up. Pack tightly: less empty space means less volume and a smaller invoice — 300 kg spread over 3 m³ costs 3 × 110 = $330, while the same 300 kg repacked into 1.2 m³ costs 1.2 × 180 = $216.',
+          text: 'Your supplier must write your GS code and the product name on every carton before dispatch — the warehouse finds your cargo fast and nothing gets mixed up. Pack tightly: less empty space means less volume and a smaller invoice — 300 kg spread over 3 m³ costs 3 × 130 = $390, while the same 300 kg repacked into 1.2 m³ costs 1.2 × 200 = $240.',
           tone: 'success',
         },
       },
@@ -596,7 +596,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'How much is 1 kg of truck cargo from China?',
-        a: 'Truck cargo is not priced per kilogram — it is priced per cubic metre, from the density of the load, starting at $110 per m³. Density = weight ÷ volume: 240 kg in 1 m³ is 240 kg/m³, so the rate is $180 per m³ and the invoice is 1 × 180 = $180 (1 m³ is the smallest volume we accept). Only very dense cargo, from 1,000 kg/m³, is billed per kilogram, at $0.55/kg. Prices were updated on September 8, 2026 and are estimates — the final amount is fixed after weighing and measuring at the Yiwu warehouse.',
+        a: 'Truck cargo is not priced per kilogram — it is priced per cubic metre, from the density of the load, starting at $130 per m³. Density = weight ÷ volume: 240 kg in 1 m³ is 240 kg/m³, so the rate is $200 per m³ and the invoice is 1 × 200 = $200 (1 m³ is the smallest volume we accept). Only very dense cargo, from 1,000 kg/m³, is billed per kilogram, at $0.55/kg. Prices were updated on December 10, 2026 and are estimates — the final amount is fixed after weighing and measuring at the Yiwu warehouse.',
       },
       {
         q: 'How many days does consolidated cargo take?',
@@ -608,7 +608,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'What is density and how does it affect the price?',
-        a: 'Density is total weight (kg) divided by total volume (m³), and it picks the per-cubic-metre rate from the table. 180 kg in 2 m³ is 90 kg/m³, so $110 per m³ and 2 × 110 = $220. But 1,200 kg in 1 m³ is 1,200 kg/m³ — above 1,000 — so it is billed per kilogram: 1,200 × 0.55 = $660.',
+        a: 'Density is total weight (kg) divided by total volume (m³), and it picks the per-cubic-metre rate from the table. 180 kg in 2 m³ is 90 kg/m³, so $130 per m³ and 2 × 130 = $260. But 1,200 kg in 1 m³ is 1,200 kg/m³ — above 1,000 — so it is billed per kilogram: 1,200 × 0.55 = $660.',
       },
       {
         q: 'What if my goods are in Guangzhou or another city?',
@@ -634,7 +634,7 @@ const content: ServiceContentSource = {
       text: 'Send the product name, approximate weight and volume — we will work out the density, name the rate and give you an estimate.',
       draft: 'Hello! I need a quote for truck cargo (consolidated). Product: … Weight: … kg. Volume: … m³. Cargo location: Yiwu / …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 };
 

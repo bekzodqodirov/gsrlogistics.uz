@@ -20,7 +20,7 @@
 - [Toshkentda bojxona nazoratidagi ombor](https://gsrlogistics.uz/xizmatlar/bojxona-ombori/): space in a partner's warehouse under customs control in Tashkent, and transshipment truck to truck or through the warehouse; price and storage terms agreed for each cargo · [ru](https://gsrlogistics.uz/ru/uslugi/tamozhennyj-sklad/) · [en](https://gsrlogistics.uz/en/services/customs-warehouse-tashkent/)
 
 ## Pricing & calculator
-- [Narxlar](https://gsrlogistics.uz/narxlar/): truck rates per m³ by cargo density (110–320 $/m³, and 0.55 $/kg above 1000 kg/m³), air rates per kg with the ÷5000 volumetric rule, inclusions, extras, payment · [ru](https://gsrlogistics.uz/ru/ceny/) · [en](https://gsrlogistics.uz/en/pricing/)
+- [Narxlar](https://gsrlogistics.uz/narxlar/): truck rates per m³ by cargo density (130–340 $/m³, and 0.55 $/kg above 1000 kg/m³), air rates per kg with the ÷5000 volumetric rule, inclusions, extras, payment · [ru](https://gsrlogistics.uz/ru/ceny/) · [en](https://gsrlogistics.uz/en/pricing/)
 - [Kalkulyator](https://gsrlogistics.uz/kalkulyator/): instant estimate by weight, volume and mode · [ru](https://gsrlogistics.uz/ru/kalkulyator/) · [en](https://gsrlogistics.uz/en/calculator/)
 - [Kuzatuv](https://gsrlogistics.uz/kuzatuv/): cargo tracking by code and status glossary · [ru](https://gsrlogistics.uz/ru/otslezhivanie/) · [en](https://gsrlogistics.uz/en/tracking/)
 

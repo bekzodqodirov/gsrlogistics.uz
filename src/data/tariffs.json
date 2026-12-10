@@ -1,6 +1,6 @@
 {
   "_comment": "Editable tariff table. All prices in USD. 'estimate: true' shows the 'taxminiy narx' label everywhere. Update 'updated' whenever you change a number — it is printed on the site and used as validThrough in schema.org. Truck cargo is priced from the owner's own sheet: density (kg/m³) picks a price per m³; at or above perKgFromDensityKgM3 the sheet bills per kilogram instead, at perKgAboveDensity. minM3 is the smallest consolidated shipment GSR accepts at all — owner, 2026-11-08: nothing under 1 m³ is carried by truck; it is not a billing floor. Consolidated cargo is truck only: rail takes full containers only (rail.container20ft / container40ft), with no LCL — owner, 2026-11-09. Air keeps its own minimum (air.minKg). Wholesale buying (extras.wholesale) — owner, 2026-11-18: the commission is commissionPct[i]% of the order value up to tierUpToUsd[i], and the last one above the last limit (3% up to $10,000, 2% up to $100,000, 1% above); minOrderUsd is the smallest order accepted, in goods; the sourcing and buy-by-link services keep sourcingCommissionPct.",
-  "updated": "2026-09-08",
+  "updated": "2026-12-10",
   "validThrough": "2026-12-31",
   "currency": "USD",
   "estimate": true,
@@ -31,52 +31,103 @@
     "lclPerM3ByDensity": [
       {
         "maxKgM3": 100,
-        "rate": 110
-      },
-      {
-        "maxKgM3": 150,
         "rate": 130
       },
       {
-        "maxKgM3": 200,
-        "rate": 160
+        "maxKgM3": 150,
+        "rate": 150
       },
       {
-        "maxKgM3": 250,
+        "maxKgM3": 200,
         "rate": 180
       },
       {
-        "maxKgM3": 300,
+        "maxKgM3": 250,
         "rate": 200
       },
       {
+        "maxKgM3": 300,
+        "rate": 220
+      },
+      {
         "maxKgM3": 350,
-        "rate": 230
+        "rate": 250
       },
       {
         "maxKgM3": 400,
-        "rate": 260
-      },
-      {
-        "maxKgM3": 450,
         "rate": 280
       },
       {
-        "maxKgM3": 500,
-        "rate": 290
-      },
-      {
-        "maxKgM3": 700,
+        "maxKgM3": 450,
         "rate": 300
       },
       {
-        "maxKgM3": null,
+        "maxKgM3": 500,
+        "rate": 310
+      },
+      {
+        "maxKgM3": 700,
         "rate": 320
+      },
+      {
+        "maxKgM3": null,
+        "rate": 340
       }
     ],
     "minM3": 1,
     "perKgFromDensityKgM3": 1000,
     "perKgAboveDensity": 0.55
+  },
+  "truckKashgar": {
+    "_comment": "Second origin (owner's sheet of 2026-12-10, column 'kashi'): cargo handed in at the Kashgar receiving point. Same density bands and per-kg threshold as truck; days is null until the owner gives the transit time — the site then says the manager confirms it.",
+    "lclPerM3ByDensity": [
+      {
+        "maxKgM3": 100,
+        "rate": 90
+      },
+      {
+        "maxKgM3": 150,
+        "rate": 105
+      },
+      {
+        "maxKgM3": 200,
+        "rate": 120
+      },
+      {
+        "maxKgM3": 250,
+        "rate": 135
+      },
+      {
+        "maxKgM3": 300,
+        "rate": 150
+      },
+      {
+        "maxKgM3": 350,
+        "rate": 170
+      },
+      {
+        "maxKgM3": 400,
+        "rate": 190
+      },
+      {
+        "maxKgM3": 450,
+        "rate": 200
+      },
+      {
+        "maxKgM3": 500,
+        "rate": 210
+      },
+      {
+        "maxKgM3": 700,
+        "rate": 215
+      },
+      {
+        "maxKgM3": null,
+        "rate": 220
+      }
+    ],
+    "perKgAboveDensity": 0.3,
+    "days": null
   },
   "rail": {
     "container20ft": [

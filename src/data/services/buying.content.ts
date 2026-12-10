@@ -3,7 +3,7 @@ import type { ServiceContentSource } from './types';
 /**
  * 1688 / Taobao / Pinduoduo / Alibaba buying agent (vykup) — long-form page content.
  * Figures: commission "3% dan" = site.sourcingCommissionPct / tariffs.extras.sourcingCommissionPct;
- * truck freight is priced by VOLUME from cargo density (110 $/m³ dan; never per kg);
+ * truck freight is priced by VOLUME from cargo density (130 $/m³ dan; never per kg);
  * inspection (1 $/kg), photo (1 $), repack (0,4 $/kg), 14 free storage days — tariffs.json (2026-09-08).
  * Ownership of each point is unverified — always "Ivu ombori" / "склад в Иу" / "the Yiwu warehouse",
  * never "omborimiz" / "нашего склада" / "our warehouse".
@@ -67,14 +67,14 @@ const content: ServiceContentSource = {
             ['Tovar narxi', 'yuan → dollar, hisob-kitob kunidagi MB kursi', 'saytdagi narx'],
             ['Komissiya', 'tovar narxidan foiz', '3% dan'],
             ['Xitoy ichidagi yetkazib berish', 'sotuvchi belgilaydi; 1688-da koʻpincha bepul yoki 5–15 yuan', 'sotuvchi narxi'],
-            ['Ivu → Toshkent tashish', 'm³ hisobida; stavka yuk zichligiga qarab', '110 $/m³ dan'],
+            ['Ivu → Toshkent tashish', 'm³ hisobida; stavka yuk zichligiga qarab', '130 $/m³ dan'],
             ['Qoʻshimcha (ixtiyoriy)', 'tekshiruv 1 $/kg · foto qutini ochib 1 $ · qayta qadoqlash 0,4 $/kg', 'tanlovga qarab'],
           ],
           note: 'Taxminiy narxlar · Yangilangan: 2026-yil 8-sentabr. Yuan va dollar kursi Markaziy bank kursi asosida hisob-kitob kunida koʻrsatiladi.',
         },
         callout: {
           title: 'Misol: 1688-dan 400 ta sumka',
-          text: '400 dona × 38 yuan = 15 200 yuan. 2026-yil 8-sentabrdagi MB kursi (1 yuan = 1 756,72 soʻm, 1 $ = 11 789,33 soʻm) boʻyicha bu ≈ 2 265 $; komissiya 3% ≈ 68 $. Tovar ≈ 26 700 000 soʻm + komissiya ≈ 800 000 soʻm. Tashish alohida: 400 sumka ≈ 160 kg, 1,2 m³ → zichlik ≈ 133 kg/m³ → shu zichlikka 130 $/m³ stavkasi toʻgʻri keladi: 1,2 × 130 $ = 156 $.',
+          text: '400 dona × 38 yuan = 15 200 yuan. 2026-yil 8-sentabrdagi MB kursi (1 yuan = 1 756,72 soʻm, 1 $ = 11 789,33 soʻm) boʻyicha bu ≈ 2 265 $; komissiya 3% ≈ 68 $. Tovar ≈ 26 700 000 soʻm + komissiya ≈ 800 000 soʻm. Tashish alohida: 400 sumka ≈ 160 kg, 1,2 m³ → zichlik ≈ 133 kg/m³ → shu zichlikka 150 $/m³ stavkasi toʻgʻri keladi: 1,2 × 150 $ = 180 $.',
           tone: 'info',
         },
       },
@@ -136,7 +136,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: '1688-dan buyurtma bersam komissiya qancha?',
-        a: 'Buyurtma summasining 3% dan; foiz hisob-kitobda alohida qator sifatida koʻrsatiladi. Xitoy ichidagi yetkazib berish va Ivu → Toshkent tashish (hajm boʻyicha, 110 $/m³ dan, stavka yuk zichligiga qarab; taxminiy, 2026-yil 8-sentabr) alohida hisoblanadi.',
+        a: 'Buyurtma summasining 3% dan; foiz hisob-kitobda alohida qator sifatida koʻrsatiladi. Xitoy ichidagi yetkazib berish va Ivu → Toshkent tashish (hajm boʻyicha, 130 $/m³ dan, stavka yuk zichligiga qarab; taxminiy, 2026-yil 8-sentabr) alohida hisoblanadi.',
       },
       {
         q: 'Yuan kursi qaysi?',
@@ -174,7 +174,7 @@ const content: ServiceContentSource = {
       text: 'Tovar havolasi, rangi, oʻlchami va sonini yozing. Menejer narxni MB kursi boʻyicha dollarda, komissiya va tashish bilan alohida qatorlarda hisoblab beradi.',
       draft: 'Assalomu alaykum! 1688 / Taobaodan tovar sotib olish kerak. Havola: … Rang/oʻlcham: … Soni: … Yetkazish: avto / avia',
     },
-    updated: '2026-11-18',
+    updated: '2026-12-10',
   },
 
   ru: {
@@ -224,14 +224,14 @@ const content: ServiceContentSource = {
             ['Цена товара', 'юани → доллары по курсу ЦБ на день расчёта', 'цена на площадке'],
             ['Комиссия', 'процент от цены товара', 'от 3%'],
             ['Доставка внутри Китая', 'назначает продавец; на 1688 часто бесплатно или 5–15 юаней', 'тариф продавца'],
-            ['Перевозка Иу → Ташкент', 'по м³; ставка зависит от плотности груза', 'от 110 $/м³'],
+            ['Перевозка Иу → Ташкент', 'по м³; ставка зависит от плотности груза', 'от 130 $/м³'],
             ['Дополнительно (по желанию)', 'проверка 1 $/кг · фото со вскрытием 1 $ · переупаковка 0,4 $/кг', 'по выбору'],
           ],
           note: 'Ориентировочные цены · Обновлено: 8 сентября 2026 г. Курс юаня и доллара берётся по курсу Центрального банка и показывается в расчёте на день оплаты.',
         },
         callout: {
           title: 'Пример: 400 сумок с 1688',
-          text: '400 шт. × 38 юаней = 15 200 юаней. По курсу ЦБ на 8 сентября 2026 г. (1 юань = 1 756,72 сума, 1 $ = 11 789,33 сума) это ≈ 2 265 $; комиссия 3% ≈ 68 $. Товар ≈ 26 700 000 сумов + комиссия ≈ 800 000 сумов. Перевозка отдельно: 400 сумок ≈ 160 кг, 1,2 м³ → плотность ≈ 133 кг/м³ → этой плотности соответствует ставка 130 $/м³: 1,2 × 130 $ = 156 $.',
+          text: '400 шт. × 38 юаней = 15 200 юаней. По курсу ЦБ на 8 сентября 2026 г. (1 юань = 1 756,72 сума, 1 $ = 11 789,33 сума) это ≈ 2 265 $; комиссия 3% ≈ 68 $. Товар ≈ 26 700 000 сумов + комиссия ≈ 800 000 сумов. Перевозка отдельно: 400 сумок ≈ 160 кг, 1,2 м³ → плотность ≈ 133 кг/м³ → этой плотности соответствует ставка 150 $/м³: 1,2 × 150 $ = 180 $.',
           tone: 'info',
         },
       },
@@ -293,7 +293,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'Какая комиссия за выкуп с 1688?',
-        a: 'От 3% суммы заказа; процент показан в расчёте отдельной строкой. Доставка внутри Китая и перевозка Иу → Ташкент (по объёму, от 110 $/м³, ставка зависит от плотности груза; ориентировочно, 8 сентября 2026 г.) считаются отдельно.',
+        a: 'От 3% суммы заказа; процент показан в расчёте отдельной строкой. Доставка внутри Китая и перевозка Иу → Ташкент (по объёму, от 130 $/м³, ставка зависит от плотности груза; ориентировочно, 8 сентября 2026 г.) считаются отдельно.',
       },
       {
         q: 'По какому курсу считаете юань?',
@@ -331,7 +331,7 @@ const content: ServiceContentSource = {
       text: 'Напишите ссылку на товар, цвет, размер и количество. Менеджер посчитает цену в долларах по курсу ЦБ, комиссию и перевозку — каждую строку отдельно.',
       draft: 'Здравствуйте! Нужен выкуп с 1688 / Taobao. Ссылка: … Цвет/размер: … Количество: … Доставка: авто / авиа',
     },
-    updated: '2026-11-18',
+    updated: '2026-12-10',
   },
 
   en: {
@@ -381,14 +381,14 @@ const content: ServiceContentSource = {
             ['Product price', 'yuan → dollars at the Central Bank rate on the day of the quote', 'marketplace price'],
             ['Commission', 'percentage of the product price', 'from 3%'],
             ['Shipping inside China', 'set by the seller; on 1688 often free or 5–15 yuan', 'seller’s rate'],
-            ['Freight Yiwu → Tashkent', 'per m³; the rate depends on cargo density', 'from $110 per m³'],
+            ['Freight Yiwu → Tashkent', 'per m³; the rate depends on cargo density', 'from $130 per m³'],
             ['Optional extras', 'inspection $1/kg · opened-box photo $1 · repacking $0.40/kg', 'as chosen'],
           ],
           note: 'Estimates · Updated September 8, 2026. Yuan and dollar rates follow the Central Bank of Uzbekistan and are shown in the quote on the day of payment.',
         },
         callout: {
           title: 'Example: 400 bags from 1688',
-          text: '400 pcs × 38 yuan = 15,200 yuan. At the Central Bank rate of September 8, 2026 (1 yuan = 1,756.72 UZS, $1 = 11,789.33 UZS) that is ≈ $2,265; the 3% commission ≈ $68. Goods ≈ 26,700,000 UZS + commission ≈ 800,000 UZS. Freight is separate: 400 bags ≈ 160 kg, 1.2 m³ → density ≈ 133 kg/m³, which falls in the $130 per m³ band → 1.2 × $130 = $156.',
+          text: '400 pcs × 38 yuan = 15,200 yuan. At the Central Bank rate of September 8, 2026 (1 yuan = 1,756.72 UZS, $1 = 11,789.33 UZS) that is ≈ $2,265; the 3% commission ≈ $68. Goods ≈ 26,700,000 UZS + commission ≈ 800,000 UZS. Freight is separate: 400 bags ≈ 160 kg, 1.2 m³ → density ≈ 133 kg/m³, which falls in the $150 per m³ band → 1.2 × $150 = $180.',
           tone: 'info',
         },
       },
@@ -450,7 +450,7 @@ const content: ServiceContentSource = {
     faq: [
       {
         q: 'What is the commission for buying from 1688?',
-        a: 'From 3% of the order value; the percentage appears as a separate line in the quote. Shipping inside China and freight Yiwu → Tashkent (by volume, from $110 per m³, with the rate set by cargo density; estimate as of September 8, 2026) are charged separately.',
+        a: 'From 3% of the order value; the percentage appears as a separate line in the quote. Shipping inside China and freight Yiwu → Tashkent (by volume, from $130 per m³, with the rate set by cargo density; estimate as of September 8, 2026) are charged separately.',
       },
       {
         q: 'Which yuan exchange rate do you use?',
@@ -488,7 +488,7 @@ const content: ServiceContentSource = {
       text: 'Send the product link, colour, size and quantity. Your manager quotes the price in dollars at the Central Bank rate, with commission and freight on separate lines.',
       draft: 'Hello! I need a purchase from 1688 / Taobao. Link: … Colour/size: … Quantity: … Delivery: truck / air',
     },
-    updated: '2026-11-18',
+    updated: '2026-12-10',
   },
 };
 

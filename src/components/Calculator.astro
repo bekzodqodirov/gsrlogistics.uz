@@ -12,7 +12,7 @@ import { pagePath } from '@/i18n/routes';
 import { site } from '@/lib/site';
 import { leadAttrs } from '@/lib/leads';
 import { colon, colonGap, colonMark, decimalPattern, fmtDate, fmtInt, fmtNumber, fmtUsd, sep, withFrom } from '@/lib/format';
-import { CATEGORIES } from '@/lib/pricing';
+import { CATEGORIES, ORIGINS } from '@/lib/pricing';
 import tariffs from '@/data/tariffs.json';
 import Icon from '@/components/ui/Icon.astro';
 
@@ -26,6 +26,8 @@ const estimateMeta = `${c.strings.estimateMeta}${colon(lang)}${fmtDate(tariffs.u
 const kursNote = tpl(t.calc.kursNote, { rate: fmtNumber(tariffs.usdToSom, lang, 0) });
 /** Heads the one line the manager reads on the lead: «Kalkulyator · Avto … · 120 kg · …». */
 const calcLabel = c.nav.find((x) => x.key === 'calculator')?.label ?? t.calc.title;
+/* Truck origins (owner, 2026-12-10): Yiwu, the main tariff, and Kashgar; the options are the cities' names. */
+const originCity = Object.fromEntries(ORIGINS.map((o) => [o, pick(lang, site.chinaWarehouses.find((w) => w.key === o)!.city)])) as Record<(typeof ORIGINS)[number], string>;
 const i18n = JSON.stringify({
   b,
   resultEmpty: t.calc.resultEmpty,
@@ -39,6 +41,7 @@ const i18n = JSON.stringify({
   draftNoVolume: t.calc.draftNoVolume,
   volumeLabel: t.calc.volumeLabel,
   summaryLabel: calcLabel,
+  origins: originCity,
 });
 const rateOf = (v: number) => `${fmtUsd(v, lang)}${b.units.perKg}`;
 const rateOfM3 = (v: number) => `${fmtUsd(v, lang)}${b.units.perM3}`;
@@ -117,6 +120,13 @@ const uid = (s: string) => `${id}-${s}`;
         <p class="hint">{tpl(t.calc.volumeHint, { min: fmtNumber(tariffs.truck.minM3, lang) })}</p>
       </fieldset>
 
+      <div class="field for-truck">
+        <label for={uid('origin')}>{t.calc.originLabel}</label>
+        <select class="select" id={uid('origin')} name="origin" data-el="origin">
+          {ORIGINS.map((o) => <option value={o}>{originCity[o]}</option>)}
+        </select>
+      </div>
+
       <div class="field">
         <label for={uid('cat')}>{t.calc.category}</label>
         <select class="select" id={uid('cat')} name="category" data-el="category" aria-describedby={uid('cat-hint')}>
@@ -186,6 +196,7 @@ const uid = (s: string) => `${id}-${s}`;
   .for-rail { display: none; }
   .calc[data-mode='rail'] .for-cargo { display: none; }
   .calc[data-mode='rail'] .for-rail { display: grid; }
+  .calc[data-mode='air'] .for-truck { display: none; }
   .seg { display: flex; width: 100%; }
   .seg-item { flex: 1; justify-content: center; min-height: 40px; position: relative; white-space: nowrap; }
   .seg-item:has(input:checked) { background: var(--card); color: var(--fg); box-shadow: var(--shadow-ring); }
@@ -218,7 +229,7 @@ const uid = (s: string) => `${id}-${s}`;
   .quick-row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--border-soft); font-size: var(--text-small); }
   .quick-row dt { color: var(--muted); }
   .quick-row dd { margin: 0; font-weight: 600; color: var(--fg); }
-  /* fa: «از ۱۱۰ دلار/متر مکعب» must not break between متر and مکعب on a phone; the label wraps instead. */
+  /* fa: «از ۱۳۰ دلار/متر مکعب» must not break between متر and مکعب on a phone; the label wraps instead. */
   .quick-row dd:lang(fa) { white-space: nowrap; }
   .empty { display: grid; gap: 10px; }
   .empty-text { color: var(--muted); }
@@ -266,11 +277,11 @@ const uid = (s: string) => `${id}-${s}`;
 
 <script>
   import tariffs from '@/data/tariffs.json';
-  import { estimate, isAirAllowed, formatBreakdown, BelowMinimumVolumeError, type Category, type Container, type Mode, type Tariffs, type BreakdownStrings, type Estimate } from '@/lib/pricing';
+  import { estimate, isAirAllowed, formatBreakdown, tariffsForOrigin, BelowMinimumVolumeError, type Origin, type Category, type Container, type Mode, type Tariffs, type BreakdownStrings, type Estimate } from '@/lib/pricing';
   import { fmtNumber, parseNumber, sep, toAsciiDigits } from '@/lib/format';
   import type { Locale } from '@/i18n/config';
 
-  interface I18n { b: BreakdownStrings; resultEmpty: string; overLimit: string; needVolume: string; belowMin: string; belowMinNoAir: string; switchNote: string; draft: string; draftRail: string; draftNoVolume: string; volumeLabel: string; summaryLabel: string }
+  interface I18n { b: BreakdownStrings; resultEmpty: string; overLimit: string; needVolume: string; belowMin: string; belowMinNoAir: string; switchNote: string; draft: string; draftRail: string; draftNoVolume: string; volumeLabel: string; summaryLabel: string; origins: Record<Origin, string> }
   const T = tariffs as unknown as Tariffs;
   const sub = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? String(vars[k]) : ''));
 
@@ -318,14 +329,18 @@ const uid = (s: string) => `${id}-${s}`;
 
       // Owner, 2026-11-08: consolidated cargo under the minimum (1 m³) is not carried at all, so there
       // is no truck price to show — say so, and point to air when the goods can fly.
+      const origin = (el<HTMLSelectElement>('origin')?.value || 'yiwu') as Origin;
+      const Tx = tariffsForOrigin(T, origin);
       let e: Estimate;
       try {
-        e = estimate({ mode, kg, dims, m3, category, container }, T);
+        e = estimate({ mode, kg, dims, m3, category, container }, Tx);
       } catch (err) {
         if (err instanceof BelowMinimumVolumeError) { showEmpty(isAirAllowed(category) ? i18n.belowMin : i18n.belowMinNoAir); return; }
         throw err;
       }
-      const r = formatBreakdown(e, lang, i18n.b, T);
+      const r = formatBreakdown(e, lang, i18n.b, Tx);
+      // a truck quote names where the cargo is handed in: «Avto · Qashqar»
+      const modeText = e.mode === 'truck' ? `${i18n.b.modes.truck}${sep(lang)}${i18n.origins[origin]}` : i18n.b.modes[e.mode];
       el('total')!.textContent = r.total;
       el('som')!.textContent = r.totalSom;
       el('rule')!.textContent = r.rule;
@@ -338,13 +353,13 @@ const uid = (s: string) => `${id}-${s}`;
         : i18n.draftNoVolume;
       const draft = e.mode === 'rail'
         ? sub(i18n.draftRail, { container: i18n.b.containers[container], total: r.total })
-        : sub(i18n.draft, { mode: i18n.b.modes[e.mode], kg: fmtNumber(kg, lang), volume: volText, category: i18n.b.categories[category], total: r.total });
+        : sub(i18n.draft, { mode: modeText, kg: fmtNumber(kg, lang), volume: volText, category: i18n.b.categories[category], total: r.total });
       // With JavaScript the button asks GSR's system for a cargo manager (components/ContactPicker.astro)
       // and sends «Kod: GSR-…» over this one line; the preview shows the line. The href keeps the full
       // sentence for "open in new tab".
       const summary = (e.mode === 'rail'
         ? [i18n.summaryLabel, i18n.b.modes.rail, i18n.b.containers[container], r.total]
-        : [i18n.summaryLabel, i18n.b.modes[e.mode], `${fmtNumber(kg, lang)} ${i18n.b.units.kg}`, volText, i18n.b.categories[category], r.total]
+        : [i18n.summaryLabel, modeText, `${fmtNumber(kg, lang)} ${i18n.b.units.kg}`, volText, i18n.b.categories[category], r.total]
       ).join(sep(lang));
       el('draft')!.textContent = summary;
       const tg = el<HTMLAnchorElement>('tg')!;

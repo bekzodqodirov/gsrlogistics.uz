@@ -5,7 +5,7 @@ import type { ServiceContentSource } from './types';
  * Figures mirror src/data/tariffs.json (updated 2026-09-08): air standard 9 / brand 12 / commercial 11,5 $/kg,
  * minimum 0,5 kg, ÷ 5 000 volumetric, 5–10 days; extras 1 $ photo, 0,4 $/kg repack, 1 $/kg inspection,
  * 1% insurance, 14/3 free storage days, door delivery 20 000–30 000 soʻm (free from 5 kg in Tashkent).
- * Truck figures quoted for comparison: priced by volume from density, from 110 $/m³, 15–25 days; truck cargo is accepted
+ * Truck figures quoted for comparison: priced by volume from density, from 130 $/m³, 15–25 days; truck cargo is accepted
  * only from 1 m³ per shipment (owner, 2026-11-08), so the 48 kg / 0,2 m³ example is air-only. Keep in sync when tariffs change.
  */
 const content: ServiceContentSource = {
@@ -32,7 +32,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Avia kargo kimga toʻgʻri keladi?',
         body: [
-          'Avia kargo — vaqt puldan qimmat boʻlgan holatlar uchun. Yigʻma yuk furada 15–25 kun yursa, samolyot bilan yuk 5–10 kunda keladi. Farq 2 hafta. Narxni toʻgʻridan-toʻgʻri solishtirib boʻlmaydi: avia kilogramm hisobida (9 $/kg dan), avto kargo esa hajm hisobida — yukning zichligiga qarab 110 $/m³ dan — hisoblanadi. Yengil, qimmat va shoshilinch tovarda avia oʻzini oqlaydi; ogʻir yoki zich yukda avto bir necha barobar arzonga tushadi.',
+          'Avia kargo — vaqt puldan qimmat boʻlgan holatlar uchun. Yigʻma yuk furada 15–25 kun yursa, samolyot bilan yuk 5–10 kunda keladi. Farq 2 hafta. Narxni toʻgʻridan-toʻgʻri solishtirib boʻlmaydi: avia kilogramm hisobida (9 $/kg dan), avto kargo esa hajm hisobida — yukning zichligiga qarab 130 $/m³ dan — hisoblanadi. Yengil, qimmat va shoshilinch tovarda avia oʻzini oqlaydi; ogʻir yoki zich yukda avto bir necha barobar arzonga tushadi.',
           'Odatda avia orqali quyidagilar yuboriladi:',
         ],
         bullets: [
@@ -44,7 +44,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Misol: 48 kg telefon aksessuari, 0,2 m³',
-          text: 'Avia: 48 kg × 9 $ = 432 $, taxminan 7 kun. Avto bilan bunday yuk olinmaydi: yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — 1 m³ bitta partiyaning umumiy hajmi, shuning uchun 0,2 m³ lik partiyani faqat avia bilan joʻnatish mumkin. Partiya kamida 1 m³ boʻlsa, avto ancha arzon tushadi: 300 kg, 1,2 m³ yukda avto 1,2 × 180 = 216 $, avia esa 300 × 9 = 2 700 $ — oʻn barobardan qimmat, shuning uchun bunday yuk albatta avto bilan boradi.',
+          text: 'Avia: 48 kg × 9 $ = 432 $, taxminan 7 kun. Avto bilan bunday yuk olinmaydi: yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — 1 m³ bitta partiyaning umumiy hajmi, shuning uchun 0,2 m³ lik partiyani faqat avia bilan joʻnatish mumkin. Partiya kamida 1 m³ boʻlsa, avto ancha arzon tushadi: 300 kg, 1,2 m³ yukda avto 1,2 × 200 = 240 $, avia esa 300 × 9 = 2 700 $ — oʻn barobardan qimmat, shuning uchun bunday yuk albatta avto bilan boradi.',
           tone: 'info',
         },
       },
@@ -150,7 +150,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Batareyali tovar boʻlsa — avto kargo',
-          text: 'Telefon, noutbuk, power bank, elektr asboblar va batareyali oʻyinchoqlarni avto kargo bilan yuboramiz: 15–25 kun, narx hajm boʻyicha — zichlikka qarab 110 $/m³ dan. Avto kargo kamida 1 m³ dan qabul qilinadi, shuning uchun bunday yuk 1 m³ dan kichik boʻlsa, uni umuman joʻnatib boʻlmaydi. Buyurtma berishdan oldin menejerga tovar tarkibini ayting — yuk omborda ushlanib qolmaydi.',
+          text: 'Telefon, noutbuk, power bank, elektr asboblar va batareyali oʻyinchoqlarni avto kargo bilan yuboramiz: 15–25 kun, narx hajm boʻyicha — zichlikka qarab 130 $/m³ dan. Avto kargo kamida 1 m³ dan qabul qilinadi, shuning uchun bunday yuk 1 m³ dan kichik boʻlsa, uni umuman joʻnatib boʻlmaydi. Buyurtma berishdan oldin menejerga tovar tarkibini ayting — yuk omborda ushlanib qolmaydi.',
           tone: 'info',
         },
       },
@@ -208,7 +208,7 @@ const content: ServiceContentSource = {
       text: 'Tovar nomi, soni va taxminiy ogʻirligini yozing — toifani aniqlab, avia yoki avto qaysi biri maʼqul ekanini bir xabarda aytamiz.',
       draft: 'Assalomu alaykum! Avia kargo boʻyicha narx kerak. Tovar: … Soni: … dona. Ogʻirlik: … kg. Yuk qayerda: Ivu / Guanchjou / …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   ru: {
@@ -234,7 +234,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Кому подходит авиа карго?',
         body: [
-          'Авиа карго — для случаев, когда время дороже денег. Сборный груз в фуре идёт 15–25 дней, самолётом груз приходит за 5–10. Разница — две недели. Цены напрямую не сравнить: авиа считается по килограммам (от 9 $/кг), а авто карго — по объёму, исходя из плотности груза, от 110 $/м³. На лёгком, дорогом и срочном товаре авиа себя оправдывает, на тяжёлом и плотном авто дешевле в несколько раз.',
+          'Авиа карго — для случаев, когда время дороже денег. Сборный груз в фуре идёт 15–25 дней, самолётом груз приходит за 5–10. Разница — две недели. Цены напрямую не сравнить: авиа считается по килограммам (от 9 $/кг), а авто карго — по объёму, исходя из плотности груза, от 130 $/м³. На лёгком, дорогом и срочном товаре авиа себя оправдывает, на тяжёлом и плотном авто дешевле в несколько раз.',
           'Самолётом обычно отправляют:',
         ],
         bullets: [
@@ -246,7 +246,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Пример: 48 кг аксессуаров для телефонов, 0,2 м³',
-          text: 'Авиа: 48 кг × 9 $ = 432 $, ориентировочно 7 дней. Авто карго такой груз не принимает: сборный груз берём от 1 м³ (это общий объём одной партии), поэтому партию в 0,2 м³ можно отправить только авиа. От 1 м³ авто намного дешевле: на грузе 300 кг в 1,2 м³ авто стоит 1,2 × 180 = 216 $, а авиа — 300 × 9 = 2 700 $, то есть больше чем в десять раз дороже; такой груз однозначно едет авто.',
+          text: 'Авиа: 48 кг × 9 $ = 432 $, ориентировочно 7 дней. Авто карго такой груз не принимает: сборный груз берём от 1 м³ (это общий объём одной партии), поэтому партию в 0,2 м³ можно отправить только авиа. От 1 м³ авто намного дешевле: на грузе 300 кг в 1,2 м³ авто стоит 1,2 × 200 = 240 $, а авиа — 300 × 9 = 2 700 $, то есть больше чем в десять раз дороже; такой груз однозначно едет авто.',
           tone: 'info',
         },
       },
@@ -352,7 +352,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Товар с батареей — только авто карго',
-          text: 'Телефоны, ноутбуки, пауэрбанки, электроинструмент и игрушки с батареями отправляем авто карго: 15–25 дней, цена по объёму — от 110 $/м³ в зависимости от плотности груза. Авто карго принимаем от 1 м³, поэтому такой груз меньше 1 м³ отправить нельзя совсем. Перед заказом скажите менеджеру, что внутри, — груз не задержится на складе.',
+          text: 'Телефоны, ноутбуки, пауэрбанки, электроинструмент и игрушки с батареями отправляем авто карго: 15–25 дней, цена по объёму — от 130 $/м³ в зависимости от плотности груза. Авто карго принимаем от 1 м³, поэтому такой груз меньше 1 м³ отправить нельзя совсем. Перед заказом скажите менеджеру, что внутри, — груз не задержится на складе.',
           tone: 'info',
         },
       },
@@ -410,7 +410,7 @@ const content: ServiceContentSource = {
       text: 'Напишите название товара, количество и примерный вес — определим категорию и одним сообщением скажем, что выгоднее: авиа или авто.',
       draft: 'Здравствуйте! Нужна цена на авиа карго. Товар: … Количество: … шт. Вес: … кг. Где груз: Иу / Гуанчжоу / …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   en: {
@@ -436,7 +436,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Who is air cargo for?',
         body: [
-          'Air cargo is for when time is worth more than money. Consolidated truck cargo takes 15–25 days; by plane it arrives in 5–10. That is a two-week difference. The two prices are not directly comparable: air is billed per kilogram (from $9/kg), while truck cargo is billed by volume, from $110 per m³ depending on how dense the load is. On light, valuable, urgent goods air earns its keep; on heavy or dense loads the truck is several times cheaper.',
+          'Air cargo is for when time is worth more than money. Consolidated truck cargo takes 15–25 days; by plane it arrives in 5–10. That is a two-week difference. The two prices are not directly comparable: air is billed per kilogram (from $9/kg), while truck cargo is billed by volume, from $130 per m³ depending on how dense the load is. On light, valuable, urgent goods air earns its keep; on heavy or dense loads the truck is several times cheaper.',
           'Typical air shipments:',
         ],
         bullets: [
@@ -448,7 +448,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Example: 48 kg of phone accessories in 0.2 m³',
-          text: 'Air: 48 kg × $9 = $432, roughly 7 days. By truck this lot is not accepted: consolidated truck cargo starts at 1 m³ (counted across one shipment), so a 0.2 m³ lot can only fly. From 1 m³ the truck is far cheaper: a 300 kg load in 1.2 m³ costs 1.2 × $180 = $216 by truck against 300 × $9 = $2,700 by air — over ten times more, so that one clearly belongs on a truck.',
+          text: 'Air: 48 kg × $9 = $432, roughly 7 days. By truck this lot is not accepted: consolidated truck cargo starts at 1 m³ (counted across one shipment), so a 0.2 m³ lot can only fly. From 1 m³ the truck is far cheaper: a 300 kg load in 1.2 m³ costs 1.2 × $200 = $240 by truck against 300 × $9 = $2,700 by air — over ten times more, so that one clearly belongs on a truck.',
           tone: 'info',
         },
       },
@@ -554,7 +554,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Anything with a battery goes by truck',
-          text: 'Phones, laptops, power banks, power tools and battery toys travel by truck cargo: 15–25 days, priced by volume from $110 per m³ depending on density. Truck cargo starts at 1 m³, so under 1 m³ such goods cannot be shipped at all. Tell your manager what is inside before you order, so the cargo is not held at the warehouse.',
+          text: 'Phones, laptops, power banks, power tools and battery toys travel by truck cargo: 15–25 days, priced by volume from $130 per m³ depending on density. Truck cargo starts at 1 m³, so under 1 m³ such goods cannot be shipped at all. Tell your manager what is inside before you order, so the cargo is not held at the warehouse.',
           tone: 'info',
         },
       },
@@ -612,7 +612,7 @@ const content: ServiceContentSource = {
       text: 'Send the product name, quantity and approximate weight — we will confirm the category and tell you in one message whether air or truck is the better choice.',
       draft: 'Hello! I need a quote for air cargo. Product: … Quantity: … pcs. Weight: … kg. Cargo location: Yiwu / Guangzhou / …',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 };
 
