@@ -87,7 +87,7 @@ const airRows = [
 /* The table form repeats a "$" sign on both ends ("2 800 $–5 500 $"); zh/fa write their currency word once. */
 const railRows = [
   { label: p.rail.c20, value: fmtUsdRange(T.rail.container20ft[0], T.rail.container20ft[1], lang, { each: true }) },
-  { label: p.rail.c40, value: fmtUsdRange(T.rail.container40ft[0], T.rail.container40ft[1], lang, { each: true }) },
+  ...(T.rail.container40ft ? [{ label: p.rail.c40, value: fmtUsdRange(T.rail.container40ft[0], T.rail.container40ft[1], lang, { each: true }) }] : []),
 ];
 const extrasRows = [
   { label: p.inclusions.extras.photo, value: `${usd(T.extras.photoReportUsd)}${sep(lang)}${p.inclusions.perReceipt}` },

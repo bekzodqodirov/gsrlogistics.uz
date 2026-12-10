@@ -152,7 +152,7 @@ const offers = service.key === 'truck'
     : service.key === 'rail'
       ? [
           { minPrice: tariffs.rail.container20ft[0], maxPrice: tariffs.rail.container20ft[1], unitText: '20 ft container, China → Tashkent, estimate', validThrough: tariffs.validThrough, description: '20 ft container' },
-          { minPrice: tariffs.rail.container40ft[0], maxPrice: tariffs.rail.container40ft[1], unitText: '40 ft container, China → Tashkent, estimate', validThrough: tariffs.validThrough, description: '40 ft container' },
+          ...(tariffs.rail.container40ft ? [{ minPrice: tariffs.rail.container40ft[0], maxPrice: tariffs.rail.container40ft[1], unitText: '40 ft container, China → Tashkent, estimate', validThrough: tariffs.validThrough, description: '40 ft container' }] : []),
         ]
       : service.key === 'buying'
         ? [{ minPrice: tariffs.extras.sourcingCommissionPct, percent: true, unitText: '% of the order value', minM3: tariffs.truck.minM3, validThrough: tariffs.validThrough, description: 'buying-agent commission, from' }]

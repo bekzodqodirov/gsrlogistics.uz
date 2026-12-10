@@ -39,7 +39,7 @@ sources:
     date: "2026-06-23"
 ---
 
-Cargo travels from China to Uzbekistan in three ways: consolidated truck freight in roughly 15–25 days from $130 per m³, air in 5–10 days at $9–12/kg, and rail containers in 20–35 days at $2,800–5,500 per 20-foot box. The main route runs Yiwu warehouse → Urumqi → Khorgos → Almaty → Shymkent → Tashkent. Below is the whole process in 7 steps, from request to pickup, with documents and estimated prices as of December 2026.
+Cargo travels from China to Uzbekistan in three ways: consolidated truck freight in roughly 15–25 days from $130 per m³, air in 5–10 days at $9–12/kg, and rail containers in 20–35 days at $7,000 per 20-foot box. The main route runs Yiwu warehouse → Urumqi → Khorgos → Almaty → Shymkent → Tashkent. Below is the whole process in 7 steps, from request to pickup, with documents and estimated prices as of December 2026.
 
 ## What are the ways to ship from China to Uzbekistan?
 
@@ -49,7 +49,7 @@ Three questions decide the mode: how heavy and bulky the cargo is, how urgent it
 |---|---|---|---|
 | Truck cargo (consolidated) | From $130 per m³; $130–340 per m³ depending on density, $0.55/kg at 1,000 kg/m³ and above | 15–25 days | Wholesale lots, heavy and bulky goods, items with batteries or liquids |
 | Air cargo | $9–12/kg (standard $9, branded $12) | 5–10 days | Urgent, light and valuable: samples, electronics, branded goods |
-| Rail and containers | 20 ft $2,800–5,500, 40 ft $5,200–6,800 | 20–35 days | Lots above 15 m³, equipment, raw materials |
+| Rail and containers | 20 ft $7,000 | 20–35 days | Lots above 15 m³, equipment, raw materials |
 
 Transit times count from departure from the China warehouse. Full tariffs and rules are on the [Pricing](/en/pricing/) page; the mode comparison is on the [Truck cargo](/en/services/truck-cargo/) service page.
 

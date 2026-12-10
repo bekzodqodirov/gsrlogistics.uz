@@ -109,7 +109,7 @@ Quyidagi raqamlar Toshkent bozorining sentabr oʻrtacha koʻrsatkichlari; ular [
 | Avia, oddiy tovar | 9 $/kg | 0,5 kg dan |
 | Avia, seriyali / tijorat | 11,5 $/kg | bir xildan 3 dona va undan koʻp |
 | Avia, brend | 12 $/kg | original qutisi bilan |
-| Temir yoʻl, 20 fut / 40 fut | 2 800–5 500 $ / 5 200–6 800 $ | konteyner uchun |
+| Temir yoʻl, 20 fut | 7 000 $ | konteyner uchun |
 
 Taqqoslash uchun: iCargo ham yigʻma yuk uchun aynan shu modelni — zichlik boʻyicha m³ narxini — 100–190 $/m³ oraligʻida koʻrsatadi; Transasia ÷ 5 000 va ÷ 6 000 hajmiy vazn qoidalarini tasvirlaydi (2026-yil 23-iyun); avia stavkalarimiz esa MK Express eʼlon qilgan bozor darajasiga mos (2025-yil 27-mart). Narxlar dollarda belgilanadi, toʻlov Toshkentda soʻmda: 2026-yil 8-sentabrda Markaziy bank kursi 11 789,33 soʻm edi.
 

@@ -139,10 +139,16 @@ test('example 6b: under 1 m³ the truck refuses, at 1 m³ it prices', () => {
 // 7. Rail
 test('example 7: 20ft / 40ft konteyner', () => {
   const a = estimateRail('20ft', tariffs);
-  assert.equal(a.total, tariffs.rail.container20ft[0]);
-  assert.equal(a.totalMax, tariffs.rail.container20ft[1]);
+  // owner, 2026-12-10: a 20 ft container is one figure, about 7 000 $; the 40 ft price is not published
+  assert.equal(a.total, 7000);
+  assert.equal(a.totalMax, undefined, 'one figure, not a range');
+  assert.deepEqual(a.notes, []);
+  assert.equal(tariffs.rail.container40ft, null);
   const b = estimate({ mode: 'rail', kg: 0, container: '40ft' }, tariffs);
-  assert.equal(b.rule, 'rail-40ft');
+  assert.equal(b.rule, 'rail-20ft', 'no 40 ft price: quoted as 20 ft');
+  const withForty = { ...tariffs, rail: { ...tariffs.rail, container40ft: [5200, 6800] } };
+  const c = estimate({ mode: 'rail', kg: 0, container: '40ft' }, withForty);
+  assert.deepEqual([c.rule, c.total, c.totalMax, c.notes], ['rail-40ft', 5200, 6800, ['range']]);
 });
 
 // 8. Air-forbidden category switches to truck
@@ -176,9 +182,12 @@ test('formatBreakdown uz/en', () => {
   assert.equal(en.total, '≈ $4.50');
   assert.equal(en.rate, '$9/kg');
   const rail = formatBreakdown(estimateRail('20ft', tariffs), 'uz', s, tariffs);
-  assert.equal(rail.total.replace(/\s/g, ' '), '2 800–5 500 $');
-  assert.ok(/soʻm$/.test(rail.totalSom) && rail.totalSom.split('soʻm').length === 2, 'som range prints the unit once');
-  assert.equal(formatBreakdown(estimateRail('20ft', tariffs), 'en', s, tariffs).total, '$2,800–5,500');
+  assert.equal(rail.total.replace(/\s/g, ' '), '≈ 7 000 $');
+  assert.equal(rail.totalSom.replace(/\s/g, ' '), '≈ 82 600 000 soʻm');
+  assert.equal(formatBreakdown(estimateRail('20ft', tariffs), 'en', s, tariffs).total, '≈ $7,000');
+  const range = formatBreakdown(estimateRail('20ft', { ...tariffs, rail: { ...tariffs.rail, container20ft: [2800, 5500] } }), 'uz', s, tariffs);
+  assert.equal(range.total.replace(/\s/g, ' '), '2 800–5 500 $');
+  assert.ok(/soʻm$/.test(range.totalSom) && range.totalSom.split('soʻm').length === 2, 'som range prints the unit once');
 });
 
 // 10. Currency / plural / "from" formatting
@@ -441,7 +450,7 @@ test('formatBreakdown zh/fa', () => {
   assert.equal(z.days, '15–25 天');
   assert.equal(formatBreakdown(air, 'zh', zh, tariffs).total, '≈ 4.50 美元');
   const zr = formatBreakdown(rail, 'zh', zh, tariffs);
-  assert.deepEqual([zr.total, zr.totalSom], ['2,800–5,500 美元', '33,040,000–64,900,000 苏姆']);
+  assert.deepEqual([zr.total, zr.totalSom], ['≈ 7,000 美元', '≈ 82,600,000 苏姆']);
   const f = formatBreakdown(truck, 'fa', fa, tariffs);
   assert.equal(f.total, '≈ ۲۴۰ دلار');
   assert.equal(f.totalSom, '≈ ۲٬۸۳۲٬۰۰۰ سوم');
@@ -451,7 +460,7 @@ test('formatBreakdown zh/fa', () => {
   assert.deepEqual(f.rows.map((r) => r.value), ['۱٫۲ متر\u00a0مکعب', '۲۵۰ کیلوگرم بر\u00a0متر\u00a0مکعب', '۲۰۰ دلار/متر\u00a0مکعب', 'حدود ۱۵ تا ۲۵ روز']);
   assert.equal(formatBreakdown(air, 'fa', fa, tariffs).total, '≈ ۴٫۵ دلار');
   const fr = formatBreakdown(rail, 'fa', fa, tariffs);
-  assert.deepEqual([fr.total, fr.totalSom], ['۲٬۸۰۰ تا ۵٬۵۰۰ دلار', '۳۳٬۰۴۰٬۰۰۰ تا ۶۴٬۹۰۰٬۰۰۰ سوم']);
+  assert.deepEqual([fr.total, fr.totalSom], ['≈ ۷٬۰۰۰ دلار', '≈ ۸۲٬۶۰۰٬۰۰۰ سوم']);
   for (const r of [z, zr, f, fr]) for (const s of [r.total, r.totalSom, r.days]) assert.ok(!/[‎‏‪-‮⁦-⁩]/.test(s), 'no bidi controls in figures');
 });
 

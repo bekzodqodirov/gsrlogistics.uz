@@ -39,7 +39,7 @@ sources:
     date: "2026-06-23"
 ---
 
-Xitoydan Oʻzbekistonga yuk uch yoʻl bilan keladi: yigʻma yuk (avto) — taxminan 15–25 kun va 130 $/m³ dan, avia — 5–10 kun va 9–12 $/kg, temir yoʻl konteyneri — 20–35 kun va 20 futlik uchun 2 800–5 500 $. Asosiy marshrut: Ivu ombori → Urumchi → Xorgos → Olmaota → Shimkent → Toshkent. Quyida butun jarayon — soʻrovdan yukni qabul qilishgacha — 7 qadamda, hujjatlar va 2026-yil dekabr holatiga taxminiy narxlar bilan.
+Xitoydan Oʻzbekistonga yuk uch yoʻl bilan keladi: yigʻma yuk (avto) — taxminan 15–25 kun va 130 $/m³ dan, avia — 5–10 kun va 9–12 $/kg, temir yoʻl konteyneri — 20–35 kun va 20 futlik uchun 7 000 $. Asosiy marshrut: Ivu ombori → Urumchi → Xorgos → Olmaota → Shimkent → Toshkent. Quyida butun jarayon — soʻrovdan yukni qabul qilishgacha — 7 qadamda, hujjatlar va 2026-yil dekabr holatiga taxminiy narxlar bilan.
 
 ## Xitoydan yuk olib kelishning qanday yoʻllari bor?
 
@@ -49,7 +49,7 @@ Yoʻnalishni uchta savol hal qiladi: yuk qancha ogʻir va hajmli, qanchalik shos
 |---|---|---|---|
 | Avto kargo (yigʻma yuk) | 130 $/m³ dan; zichlikka qarab 130–340 $/m³, 1 000 kg/m³ va undan zich yuk 0,55 $/kg | 15–25 kun | Ulgurji partiya, ogʻir va hajmli tovar, batareyali va suyuq mahsulot |
 | Avia kargo | 9–12 $/kg (oddiy 9 $, brend 12 $) | 5–10 kun | Shoshilinch, yengil va qimmat: namunalar, elektronika, brend tovar |
-| Temir yoʻl / konteyner | 20 fut 2 800–5 500 $, 40 fut 5 200–6 800 $ | 20–35 kun | 15 m³ dan katta partiya, uskunalar, xomashyo |
+| Temir yoʻl / konteyner | 20 fut 7 000 $ | 20–35 kun | 15 m³ dan katta partiya, uskunalar, xomashyo |
 
 Muddatlar yuk Xitoy omboridan joʻnatilgandan keyin hisoblanadi. Toʻliq tariflar va qoidalar [Narxlar](/narxlar/) sahifasida, yoʻnalishlar taqqoslovi esa [Avto kargo](/xizmatlar/avto-kargo/) xizmati sahifasida keltirilgan.
 

@@ -36,7 +36,7 @@ export interface Tariffs {
   };
   /** Second truck origin, Kashgar: its own density rates; days null until the owner gives them. */
   truckKashgar: { lclPerM3ByDensity: DensityBand[]; perKgAboveDensity: number; days: number[] | null };
-  rail: { container20ft: number[]; container40ft: number[]; days: number[] };
+  rail: { container20ft: number[]; container40ft: number[] | null; days: number[] };
   extras: { photoReportUsd: number; repackPerKg: number; inspectionPerKg: number; insurancePct: number; sourcingCommissionPct: number; freeStorageDaysChina: number; freeStorageDaysTashkent: number; wholesale: { updated: string; commissionPct: number[]; tierUpToUsd: number[]; minOrderUsd: number } };
   regions: { toBranchFree: boolean; doorDeliverySom: number[]; tashkentDoorFreeFromKg: number };
 }
@@ -202,9 +202,11 @@ export function estimateTruck(input: CargoInput, t: Tariffs): Estimate {
 }
 
 export function estimateRail(container: Container, t: Tariffs): Estimate {
-  const range = container === '40ft' ? t.rail.container40ft : t.rail.container20ft;
-  const [lo, hi] = pair(range);
-  return { mode: 'rail', rule: container === '40ft' ? 'rail-40ft' : 'rail-20ft', rate: lo, unit: 'container', total: lo, totalMax: hi, days: pair(t.rail.days), notes: ['range'], container };
+  // A 40 ft container without a published price (tariffs.json container40ft: null) is quoted as the 20 ft one;
+  // the calculator does not offer it then.
+  const use40 = container === '40ft' && t.rail.container40ft != null;
+  const [lo, hi] = pair(use40 ? t.rail.container40ft! : t.rail.container20ft);
+  return { mode: 'rail', rule: use40 ? 'rail-40ft' : 'rail-20ft', rate: lo, unit: 'container', total: lo, ...(hi > lo ? { totalMax: hi } : {}), days: pair(t.rail.days), notes: hi > lo ? ['range'] : [], container: use40 ? '40ft' : '20ft' };
 }
 
 export interface EstimateInput extends CargoInput { mode: Mode; container?: Container }
