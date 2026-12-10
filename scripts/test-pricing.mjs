@@ -2,7 +2,7 @@
 // Node ≥ 22.18 strips types natively; on older 22.x add --experimental-strip-types.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { estimate, estimateAir, estimateTruck, estimateRail, volumetricKg, chargeableKg, densityKgM3, formatBreakdown, BelowMinimumVolumeError } from '../src/lib/pricing.ts';
+import { estimate, estimateAir, estimateTruck, estimateRail, volumetricKg, chargeableKg, densityKgM3, formatBreakdown, BelowMinimumVolumeError, tariffsForOrigin } from '../src/lib/pricing.ts';
 import {
   fmtUsd, fmtNumber, withFrom, ruDays, ruPlural, ruQuestions, fmtInt, fmtDigits, fmtNumRange, fmtRange, fmtPercent, fmtUsdNumber, fmtUsdRange,
   usdMark, fmtSom, fmtSomRange, fromPosition, daysWord, unitWord, unitSymbol, sep, sepMark, arrow, endSentence,
@@ -95,6 +95,26 @@ test('example 6: avto ladder 20 kg / 60 kg / 500 kg zich', () => {
   near(heavy.total, 550, 'per-kg total');
   // Weight alone cannot be priced: the sheet needs a volume.
   assert.throws(() => estimateTruck({ kg: 20 }, tariffs), /volume is required/i);
+});
+
+// 6a. Owner, 2026-12-10: a second truck origin, Kashgar — the same bands at its own rates.
+test('example 6a: Kashgar origin rates', () => {
+  const k = tariffsForOrigin(tariffs, 'kashgar');
+  const band = (kg, m3) => estimateTruck({ kg, m3 }, k).rate;
+  assert.deepEqual([100, 150, 200, 250, 300, 350, 400, 450, 500, 700, 900].map((d) => band(d, 1)), [90, 105, 120, 135, 150, 170, 190, 200, 210, 215, 220]);
+  const heavy = estimateTruck({ kg: 1200, m3: 1 }, k);
+  assert.equal(heavy.rule, 'truck-per-kg');
+  near(heavy.total, 360, 'kashgar per-kg');
+  near(estimateTruck({ kg: 300, m3: 1.2 }, k).total, 162, 'kashgar 250 kg/m³');
+  // Yiwu is the default and is untouched
+  assert.equal(tariffsForOrigin(tariffs), tariffs);
+  assert.equal(estimateTruck({ kg: 100, m3: 1 }, tariffsForOrigin(tariffs, 'yiwu')).rate, 130);
+  // the minimum volume still applies
+  assert.throws(() => estimateTruck({ kg: 10, m3: 0.5 }, k), BelowMinimumVolumeError);
+  // days: printed only when the owner has given them
+  const e = estimateTruck({ kg: 300, m3: 1.2 }, k);
+  if (tariffs.truckKashgar.days) assert.deepEqual(e.days, tariffs.truckKashgar.days);
+  else assert.equal(e.days, null);
 });
 
 // 6b. Owner, 2026-11-08: consolidated cargo starts at 1 m³ and nothing smaller is carried by truck.

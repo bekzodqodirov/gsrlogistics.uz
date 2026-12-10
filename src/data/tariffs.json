@@ -78,6 +78,57 @@
     "perKgFromDensityKgM3": 1000,
     "perKgAboveDensity": 0.55
   },
+  "truckKashgar": {
+    "_comment": "Second origin (owner's sheet of 2026-12-10, column 'kashi'): cargo handed in at the Kashgar receiving point. Same density bands and per-kg threshold as truck; days is null until the owner gives the transit time — the site then says the manager confirms it.",
+    "lclPerM3ByDensity": [
+      {
+        "maxKgM3": 100,
+        "rate": 90
+      },
+      {
+        "maxKgM3": 150,
+        "rate": 105
+      },
+      {
+        "maxKgM3": 200,
+        "rate": 120
+      },
+      {
+        "maxKgM3": 250,
+        "rate": 135
+      },
+      {
+        "maxKgM3": 300,
+        "rate": 150
+      },
+      {
+        "maxKgM3": 350,
+        "rate": 170
+      },
+      {
+        "maxKgM3": 400,
+        "rate": 190
+      },
+      {
+        "maxKgM3": 450,
+        "rate": 200
+      },
+      {
+        "maxKgM3": 500,
+        "rate": 210
+      },
+      {
+        "maxKgM3": 700,
+        "rate": 215
+      },
+      {
+        "maxKgM3": null,
+        "rate": 220
+      }
+    ],
+    "perKgAboveDensity": 0.3,
+    "days": null
+  },
   "rail": {
     "container20ft": [
       2800,

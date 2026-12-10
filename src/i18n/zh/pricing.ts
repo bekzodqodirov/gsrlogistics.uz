@@ -30,6 +30,7 @@ export const zh: PricingStrings = {
     title: '估算运费',
     lead: '输入重量和尺寸——计费规则、运价和预估金额即刻显示。',
     modeLabel: '运输方式',
+    originLabel: '交货地点',
     modes: { air: '空运', truck: '汽运', rail: '铁路' },
     weight: '重量',
     weightHint: '实际重量，kg',
@@ -75,6 +76,8 @@ export const zh: PricingStrings = {
       head: ['密度', '价格'],
       note: '密度 = 重量（kg）÷ 体积（m³）。例如，180 kg 的货物体积为 2 m³，密度即为 90 kg/m³，对应表格第一行：2 × 130 美元 = 260 美元。每件货物的体积：长 × 宽 × 高（单位：米）。拼货 {minM3} m³ 起收——更小的货量我们不走汽运。',
       days: '时效：从中国仓库发车后约 {days} 天；快线批次 {express} 天。',
+      kashgarNote: '“{kashgar}”一栏适用于在喀什收货点交货的货物；密度档位和 {minM3} m³ 起收的规则相同。喀什出发的时效：约 {days} 天。',
+      kashgarNoDays: '“{kashgar}”一栏适用于在喀什收货点交货的货物；密度档位和 {minM3} m³ 起收的规则相同。喀什出发的时效由客户经理根据您的货物告知。',
     },
     lcl: {
       title: '密度价格表——每立方米价格',

@@ -61,14 +61,22 @@ const intro = tpl(p.intro, vars);
 /* ---------- Tables ---------- */
 // One truck table: the owner's own sheet. Density picks a price per m³, and above the last band
 // the sheet bills per kilogram instead, so that row closes the table.
+// Two origins share the bands (owner, 2026-12-10): Yiwu, the main tariff, and Kashgar, a second column.
+const kas = T.truckKashgar;
 const lclRows = lcl.map((s, i) => {
   const prev = i > 0 ? lcl[i - 1].maxKgM3 ?? 0 : 0;
   const hi = s.maxKgM3 ?? T.truck.perKgFromDensityKgM3 - 1;
   // the owner's sheet writes 101–150, not 100–150: bands are inclusive, so start the next one at +1
   const label = i === 0 ? tpl(p.lcl.upTo, { b: n(hi, 0) }) : tpl(p.lcl.between, { a: n(prev + 1, 0), b: n(hi, 0) });
-  return { label, value: perM3(s.rate) };
+  return { label, value: perM3(s.rate), kashgar: perM3(kas.lclPerM3ByDensity[i].rate) };
 });
-lclRows.push({ label: tpl(p.lcl.from, { a: n(T.truck.perKgFromDensityKgM3, 0) }), value: perKg(T.truck.perKgAboveDensity) });
+lclRows.push({ label: tpl(p.lcl.from, { a: n(T.truck.perKgFromDensityKgM3, 0) }), value: perKg(T.truck.perKgAboveDensity), kashgar: perKg(kas.perKgAboveDensity) });
+const cityOf = (key: string) => pick(lang, site.chinaWarehouses.find((w) => w.key === key)!.city);
+const yiwuCity = cityOf('yiwu');
+const kashgarCity = cityOf('kashgar');
+const kashgarNote = kas.days
+  ? tpl(p.truck.kashgarNote, { kashgar: kashgarCity, minM3: n(T.truck.minM3), days: range(kas.days) })
+  : tpl(p.truck.kashgarNoDays, { kashgar: kashgarCity, minM3: n(T.truck.minM3) });
 const airRows = [
   { label: p.air.rows.standard, value: perKg(T.air.perKg.standard) },
   { label: p.air.rows.brand, value: perKg(T.air.perKg.brand) },
@@ -188,14 +196,15 @@ const tgLead = leadAttrs('cargo', 'narx', pricingLabel);
         <figure class="tbl">
           <div class="table-wrap">
             <table class="table">
-              <thead><tr><th scope="col">{p.truck.head[0]}</th><th scope="col" class="num">{p.truck.head[1]}</th></tr></thead>
-              <tbody>{lclRows.map((r) => <tr><th scope="row">{r.label}</th><td class="num">{r.value}</td></tr>)}</tbody>
+              <thead><tr><th scope="col">{p.truck.head[0]}</th><th scope="col" class="num">{yiwuCity}</th><th scope="col" class="num">{kashgarCity}</th></tr></thead>
+              <tbody>{lclRows.map((r) => <tr><th scope="row">{r.label}</th><td class="num">{r.value}</td><td class="num">{r.kashgar}</td></tr>)}</tbody>
             </table>
           </div>
           <figcaption class="caption tbl-meta">{estimateMeta}</figcaption>
         </figure>
         <p class="para small-note">{tpl(p.truck.note, { divisor: n(T.truck.volumetricDivisor, 0), minM3: n(T.truck.minM3) })}</p>
         <p class="para small-note">{tpl(p.truck.days, { days: range(T.truck.days), express: range(T.truck.expressDays) })}</p>
+        <p class="para small-note">{kashgarNote}</p>
       </section>
 
 

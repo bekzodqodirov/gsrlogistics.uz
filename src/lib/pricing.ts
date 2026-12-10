@@ -34,12 +34,28 @@ export interface Tariffs {
     perKgAboveDensity: number;
     minM3: number;
   };
+  /** Second truck origin, Kashgar: its own density rates; days null until the owner gives them. */
+  truckKashgar: { lclPerM3ByDensity: DensityBand[]; perKgAboveDensity: number; days: number[] | null };
   rail: { container20ft: number[]; container40ft: number[]; days: number[] };
   extras: { photoReportUsd: number; repackPerKg: number; inspectionPerKg: number; insurancePct: number; sourcingCommissionPct: number; freeStorageDaysChina: number; freeStorageDaysTashkent: number; wholesale: { updated: string; commissionPct: number[]; tierUpToUsd: number[]; minOrderUsd: number } };
   regions: { toBranchFree: boolean; doorDeliverySom: number[]; tashkentDoorFreeFromKg: number };
 }
 
 export type Mode = 'air' | 'truck' | 'rail';
+/** Where truck cargo is handed in: the Yiwu receiving point (the main tariff) or Kashgar. */
+export type Origin = 'yiwu' | 'kashgar';
+export const ORIGINS: Origin[] = ['yiwu', 'kashgar'];
+
+/**
+ * The tariff as seen from one truck origin: Kashgar swaps in its own density rates, per-kg rate and
+ * transit days (empty while the owner has not given them, so no figure is invented). Everything else
+ * — the bands' limits, the 1 m³ minimum, air and rail — stays the same.
+ */
+export function tariffsForOrigin(t: Tariffs, origin: Origin = 'yiwu'): Tariffs {
+  if (origin !== 'kashgar') return t;
+  const k = t.truckKashgar;
+  return { ...t, truck: { ...t.truck, lclPerM3ByDensity: k.lclPerM3ByDensity, perKgAboveDensity: k.perKgAboveDensity, days: k.days ?? [], expressDays: [] } };
+}
 /** Goods category. `battery` and `liquid` cannot fly — the calculator switches them to truck. */
 export type Category = 'standard' | 'brand' | 'commercial' | 'battery' | 'liquid';
 export type Container = '20ft' | '40ft';
@@ -59,7 +75,8 @@ export interface Estimate {
   total: number;
   /** USD high end of a range (rail only). */
   totalMax?: number;
-  days: [number, number];
+  /** null when the transit time is not published (a truck origin without days). */
+  days: [number, number] | null;
   notes: NoteCode[];
   category?: Category;
   actualKg?: number;
@@ -96,6 +113,8 @@ export class BelowMinimumVolumeError extends RangeError {
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
 const pair = (a: number[]): [number, number] => [a[0] ?? 0, a[1] ?? a[0] ?? 0];
+/** Transit days, or none: an origin whose days the owner has not given yet prints no day figure. */
+const daysOf = (a: number[]): [number, number] | null => (a.length ? pair(a) : null);
 
 /* ---------------- Primitives ---------------- */
 export function isAirAllowed(category: Category | undefined): boolean {
@@ -170,7 +189,7 @@ export function estimateTruck(input: CargoInput, t: Tariffs): Estimate {
   if (m3 <= 0) throw new VolumeRequiredError();
   if (m3 < t.truck.minM3) throw new BelowMinimumVolumeError(t.truck.minM3, m3);
   const density = densityKgM3(actual, m3);
-  const days = pair(t.truck.days);
+  const days = daysOf(t.truck.days);
   const base = { mode: 'truck' as const, days, category: input.category, actualKg: actual, m3, densityKgM3: density || undefined };
 
   // Denser than water: the truck fills up by weight, so the sheet switches to a per-kilogram rate.
@@ -247,7 +266,7 @@ export function formatBreakdown(e: Estimate, lang: Locale, s: BreakdownStrings, 
   };
   const total = e.totalMax ? usdRange(e.total, e.totalMax) : `≈ ${usd(e.total)}`;
   const totalSom = e.totalMax ? somRange(e.total * t.usdToSom, e.totalMax * t.usdToSom) : `≈ ${fmtSom(e.total * t.usdToSom, lang)}`;
-  const days = fmtRange(e.days[0], e.days[1], s.units.days, lang);
+  const days = e.days ? fmtRange(e.days[0], e.days[1], s.units.days, lang) : '';
   const rows: Breakdown['rows'] = [];
   if (e.mode !== 'rail') {
     if (e.volumetricKg) rows.push({ label: s.labels.volumetric, value: `${n(e.volumetricKg)} ${s.units.kg}` });
@@ -258,7 +277,7 @@ export function formatBreakdown(e: Estimate, lang: Locale, s: BreakdownStrings, 
     rows.push({ label: s.labels.range, value: s.containers[e.container ?? '20ft'] });
   }
   rows.push({ label: s.labels.rate, value: rateStr });
-  rows.push({ label: s.labels.days, value: `${s.approx} ${days}` });
+  if (days) rows.push({ label: s.labels.days, value: `${s.approx} ${days}` });
   return {
     total, totalSom, days, rate: rateStr,
     rule: sub(s.rules[e.rule], vars),

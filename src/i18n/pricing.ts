@@ -17,6 +17,8 @@ export interface PricingStrings {
     title: string;
     lead: string;
     modeLabel: string;
+    /** Truck only: where the cargo is handed in (Yiwu or Kashgar); the options are the cities' names. */
+    originLabel: string;
     modes: { air: string; truck: string; rail: string };
     weight: string;
     weightHint: string;
@@ -58,7 +60,7 @@ export interface PricingStrings {
     h1: string;
     intro: string;
     tiles: { truck: string; air: string; lcl: string; rail: string; fromKg: string; fromM3: string; fromContainer: string };
-    truck: { title: string; intro: string; head: [string, string]; note: string; days: string };
+    truck: { title: string; intro: string; head: [string, string]; note: string; days: string; kashgarNote: string; kashgarNoDays: string };
     lcl: { title: string; intro: string; head: [string, string]; upTo: string; between: string; from: string; note: string };
     air: { title: string; intro: string; head: [string, string]; rows: { standard: string; brand: string; commercial: string; battery: string; liquid: string }; truckOnly: string; note: string };
     rail: { title: string; intro: string; head: [string, string]; c20: string; c40: string; note: string };
@@ -132,6 +134,7 @@ const uz: PricingStrings = {
     title: 'Narxni hisoblang',
     lead: 'Vazn va oʻlchamni kiriting — qoida, tarif va taxminiy summa darhol koʻrinadi.',
     modeLabel: 'Yoʻnalish',
+    originLabel: 'Qayerdan topshiriladi',
     modes: { air: 'Avia', truck: 'Avto', rail: 'Temir yoʻl' },
     weight: 'Vazn',
     weightHint: 'Haqiqiy vazn, kg',
@@ -177,6 +180,8 @@ const uz: PricingStrings = {
       head: ['Zichlik', 'Narx'],
       note: 'Zichlik = vazn (kg) ÷ hajm (m³). Masalan, 2 m³ da 180 kg — 90 kg/m³, yaʼni jadvalning birinchi qatori: 2 × 130 $ = 260 $. Bir joyning hajmi: uzunlik × en × balandlik (metrda). Yigʻma yuk kamida {minM3} m³ dan qabul qilinadi — undan kichik yukni avto bilan olib kelmaymiz.',
       days: 'Muddat: taxminan {days} kun, yuk Xitoy omboridan joʻnatilgandan keyin; ekspress partiyalar {express} kun.',
+      kashgarNote: '«{kashgar}» ustuni — yuk {kashgar}dagi qabul punktiga topshirilganda; zichlik bandlari va kamida {minM3} m³ qoidasi bir xil. Qashqardan muddat: taxminan {days} kun.',
+      kashgarNoDays: '«{kashgar}» ustuni — yuk {kashgar}dagi qabul punktiga topshirilganda; zichlik bandlari va kamida {minM3} m³ qoidasi bir xil. Qashqardan muddatni menejer yukingiz boʻyicha aytadi.',
     },
     lcl: {
       title: 'Zichlik jadvali — 1 m³ narxi',
@@ -344,6 +349,7 @@ const ru: PricingStrings = {
     title: 'Рассчитать стоимость',
     lead: 'Введите вес и размеры — правило, тариф и ориентировочная сумма появятся сразу.',
     modeLabel: 'Способ доставки',
+    originLabel: 'Откуда отправляем',
     modes: { air: 'Авиа', truck: 'Авто', rail: 'Ж/д' },
     weight: 'Вес',
     weightHint: 'Фактический вес, кг',
@@ -389,6 +395,8 @@ const ru: PricingStrings = {
       head: ['Плотность', 'Цена'],
       note: 'Плотность = вес (кг) ÷ объём (м³). Например, 180 кг в 2 м³ — это 90 кг/м³, первая строка таблицы: 2 × 130 $ = 260 $. Объём места: длина × ширина × высота (в метрах). Сборный груз принимаем от {minM3} м³ — меньший объём авто мы не везём.',
       days: 'Срок: ориентировочно {days} дней после отправки со склада в Китае; экспресс-партии — {express} дней.',
+      kashgarNote: 'Колонка «{kashgar}» — для груза, сданного в пункт приёма в Кашгаре; строки плотности и минимум {minM3} м³ те же. Срок из Кашгара: ориентировочно {days} дней.',
+      kashgarNoDays: 'Колонка «{kashgar}» — для груза, сданного в пункт приёма в Кашгаре; строки плотности и минимум {minM3} м³ те же. Срок из Кашгара менеджер назовёт под ваш груз.',
     },
     lcl: {
       title: 'Таблица плотности — цена за 1 м³',
@@ -556,6 +564,7 @@ const en: PricingStrings = {
     title: 'Estimate the price',
     lead: 'Enter weight and size — the rule, rate and estimate appear instantly.',
     modeLabel: 'Mode',
+    originLabel: 'Handed in at',
     modes: { air: 'Air', truck: 'Truck', rail: 'Rail' },
     weight: 'Weight',
     weightHint: 'Actual weight, kg',
@@ -601,6 +610,8 @@ const en: PricingStrings = {
       head: ['Density', 'Price'],
       note: 'Density = weight (kg) ÷ volume (m³). For example, 180 kg in 2 m³ is 90 kg/m³ — the first row of the table: 2 × $130 = $260. Volume of a piece: length × width × height in metres. Consolidated cargo is accepted from {minM3} m³ — we do not carry anything smaller by truck.',
       days: 'Transit: roughly {days} days after departure from the China warehouse; express batches {express} days.',
+      kashgarNote: 'The “{kashgar}” column is for cargo handed in at the Kashgar receiving point; the density bands and the {minM3} m³ minimum are the same. Transit from Kashgar: roughly {days} days.',
+      kashgarNoDays: 'The “{kashgar}” column is for cargo handed in at the Kashgar receiving point; the density bands and the {minM3} m³ minimum are the same. Your manager gives the transit time from Kashgar for your cargo.',
     },
     lcl: {
       title: 'The density table — price per m³',
