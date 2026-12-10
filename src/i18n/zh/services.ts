@@ -70,7 +70,7 @@ export const zh: ServicesStrings = {
     compareIntro: '在一张表中比较三种运输方式。时效为参考值，自货物从中国仓库发出起计算。',
     compareHead: { mode: '运输方式', days: '时效', min: '最低起运量', rule: '计价规则', fits: '适用于' },
     compareRows: {
-      truck: { min: '1 m³', rule: '按 m³ 计费，费率取决于密度——110 美元/m³ 起', fits: '批发货物、重货和大体积货物' },
+      truck: { min: '1 m³', rule: '按 m³ 计费，费率取决于密度——130 美元/m³ 起', fits: '批发货物、重货和大体积货物' },
       air: { min: '0.5 kg', rule: '按 kg 计费，体积重 ÷ 5,000', fits: '急件、高货值和轻货' },
       rail: { min: '20 英尺集装箱', rule: '仅限整柜（FCL），不接受拼货', fits: '大批量货物、设备' },
     },

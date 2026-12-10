@@ -54,7 +54,7 @@ export interface ServicesStrings {
     days: string;
     /** "{n} kg dan" — minimum billable weight, air only. */
     fromKg: string;
-    /** "110 $/m³ dan" — truck headline rate, taken from the first density band. */
+    /** "130 $/m³ dan" — truck headline rate, taken from the first density band. */
     fromM3: string;
     commissionFrom: string;
     /** "commission 1–3%" — a commission that depends on the order value (wholesale buying): the lowest and the highest tier, one {range}. */
@@ -207,7 +207,7 @@ const uz: ServicesStrings = {
     compareIntro: 'Uch yoʻnalishni bir jadvalda taqqoslang. Muddatlar taxminiy, yuk Xitoy omboridan joʻnatilgandan keyin hisoblanadi.',
     compareHead: { mode: 'Yoʻnalish', days: 'Muddat', min: 'Minimal', rule: 'Narx qoidasi', fits: 'Kimga mos' },
     compareRows: {
-      truck: { min: '1 m³', rule: 'm³ boʻyicha, stavka zichlikka qarab — 110 $/m³ dan', fits: 'ulgurji partiya, ogʻir va hajmli yuk' },
+      truck: { min: '1 m³', rule: 'm³ boʻyicha, stavka zichlikka qarab — 130 $/m³ dan', fits: 'ulgurji partiya, ogʻir va hajmli yuk' },
       air: { min: '0,5 kg', rule: 'kg boʻyicha, hajmiy vazn ÷ 5 000', fits: 'shoshilinch, qimmat va yengil tovar' },
       rail: { min: '20ft konteyner', rule: 'faqat butun konteyner (FCL), yigʻma yuk yoʻq', fits: 'katta partiya, uskunalar' },
     },
@@ -339,7 +339,7 @@ const ru: ServicesStrings = {
     compareIntro: 'Сравните три способа в одной таблице. Сроки ориентировочные, считаются после отправки со склада в Китае.',
     compareHead: { mode: 'Способ', days: 'Срок', min: 'Минимум', rule: 'Правило цены', fits: 'Кому подходит' },
     compareRows: {
-      truck: { min: '1 м³', rule: 'по м³, ставка по плотности — от 110 $/м³', fits: 'оптовые партии, тяжёлый и объёмный груз' },
+      truck: { min: '1 м³', rule: 'по м³, ставка по плотности — от 130 $/м³', fits: 'оптовые партии, тяжёлый и объёмный груз' },
       air: { min: '0,5 кг', rule: 'по кг, объёмный вес ÷ 5 000', fits: 'срочный, дорогой и лёгкий товар' },
       rail: { min: 'контейнер 20ft', rule: 'только целый контейнер (FCL), без сборного груза', fits: 'крупные партии, оборудование' },
     },
@@ -471,7 +471,7 @@ const en: ServicesStrings = {
     compareIntro: 'Compare the three modes in one table. Transit times are indicative and count from departure from the China warehouse.',
     compareHead: { mode: 'Mode', days: 'Transit', min: 'Minimum', rule: 'Pricing rule', fits: 'Best for' },
     compareRows: {
-      truck: { min: '1 m³', rule: 'per m³, rate by density — from $110 per m³', fits: 'wholesale lots, heavy and bulky cargo' },
+      truck: { min: '1 m³', rule: 'per m³, rate by density — from $130 per m³', fits: 'wholesale lots, heavy and bulky cargo' },
       air: { min: '0.5 kg', rule: 'per kg, volumetric weight ÷ 5,000', fits: 'urgent, valuable and light goods' },
       rail: { min: '20ft container', rule: 'full containers only (FCL), no consolidated cargo', fits: 'large lots, machinery' },
     },

@@ -66,7 +66,7 @@ const content: ServiceContentSource = {
         },
         callout: {
           title: 'Misol: 40HQ konteyner mebel',
-          text: '70 m³ mebel, 9 tonna. FCL: taxminan 5 200–6 800 $ — 1 m³ uchun 75–97 $. Xuddi shu yukni avto yigʻma yuk bilan yuborsangiz, 130 $/m³ dan 9 100 $ chiqadi. Farq 2 000 $ dan ortiq; evaziga 1–2 hafta koʻproq kutasiz.',
+          text: '70 m³ mebel, 9 tonna. FCL: taxminan 5 200–6 800 $ — 1 m³ uchun 75–97 $. Xuddi shu yukni avto yigʻma yuk bilan yuborsangiz, 150 $/m³ dan 10 500 $ chiqadi. Farq 3 500 $ dan ortiq; evaziga 1–2 hafta koʻproq kutasiz.',
           tone: 'info',
         },
       },
@@ -198,7 +198,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Temir yoʻl avtodan arzonmi?',
-        a: 'Katta partiyada — ha: 40HQ konteyner mebel uchun 1 m³ taxminan 75–97 $ chiqadi, avto yigʻma yukda esa 130 $/m³ dan. Kichik partiya (1–10 m³) avto bilan yigʻma yuk sifatida ketadi — temir yoʻlda faqat butun konteyner olinadi, avto esa 1–2 hafta tezroq.',
+        a: 'Katta partiyada — ha: 40HQ konteyner mebel uchun 1 m³ taxminan 75–97 $ chiqadi, avto yigʻma yukda esa 150 $/m³ dan. Kichik partiya (1–10 m³) avto bilan yigʻma yuk sifatida ketadi — temir yoʻlda faqat butun konteyner olinadi, avto esa 1–2 hafta tezroq.',
       },
       {
         q: 'Bojxona toʻlovlari narxga kiradimi?',
@@ -212,7 +212,7 @@ const content: ServiceContentSource = {
       text: 'Tovar nomi, umumiy ogʻirlik, hajm va yetkazib beruvchining shahrini yozing — 20 yoki 40 futlik konteynerdan qaysi biri arzon chiqishini va aniq narxni 1–2 kunda aytamiz.',
       draft: 'Assalomu alaykum! Temir yoʻl / konteyner boʻyicha narx kerak. Tovar: … Ogʻirlik: … t. Hajm: … m³. Yetkazib beruvchi shahri: … Konteyner: 20 / 40 fut',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   ru: {
@@ -271,7 +271,7 @@ const content: ServiceContentSource = {
         },
         callout: {
           title: 'Пример: 40HQ с мебелью',
-          text: '70 м³ мебели, 9 тонн. FCL: ориентировочно 5 200–6 800 $ — 75–97 $ за кубометр. Тот же груз авто сборным грузом от 130 $/м³ обойдётся в 9 100 $. Разница больше 2 000 $; взамен ждёте на 1–2 недели дольше.',
+          text: '70 м³ мебели, 9 тонн. FCL: ориентировочно 5 200–6 800 $ — 75–97 $ за кубометр. Тот же груз авто сборным грузом от 150 $/м³ обойдётся в 10 500 $. Разница больше 3 500 $; взамен ждёте на 1–2 недели дольше.',
           tone: 'info',
         },
       },
@@ -403,7 +403,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Железная дорога дешевле авто?',
-        a: 'На крупной партии — да: 40HQ с мебелью обходится ориентировочно в 75–97 $ за кубометр, сборный авто груз — от 130 $/м³. Небольшая партия (1–10 м³) едет авто сборным грузом — по ж/д берём только целые контейнеры, а авто ещё и на 1–2 недели быстрее.',
+        a: 'На крупной партии — да: 40HQ с мебелью обходится ориентировочно в 75–97 $ за кубометр, сборный авто груз — от 150 $/м³. Небольшая партия (1–10 м³) едет авто сборным грузом — по ж/д берём только целые контейнеры, а авто ещё и на 1–2 недели быстрее.',
       },
       {
         q: 'Таможенные платежи входят в цену?',
@@ -417,7 +417,7 @@ const content: ServiceContentSource = {
       text: 'Напишите название товара, общий вес, объём и город поставщика — скажем, какой контейнер выгоднее, 20 или 40 футов, и назовём точную цену за 1–2 дня.',
       draft: 'Здравствуйте! Нужна цена на ж/д / контейнер. Товар: … Вес: … т. Объём: … м³. Город поставщика: … Контейнер: 20 / 40 футов',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 
   en: {
@@ -476,7 +476,7 @@ const content: ServiceContentSource = {
         },
         callout: {
           title: 'Example: a 40HQ of furniture',
-          text: '70 m³ of furniture, 9 tonnes. FCL: roughly $5,200–6,800, or $75–97 per cubic metre. The same load as consolidated truck cargo from $130/m³ comes to $9,100. That is a difference of over $2,000, in exchange for waiting 1–2 weeks longer.',
+          text: '70 m³ of furniture, 9 tonnes. FCL: roughly $5,200–6,800, or $75–97 per cubic metre. The same load as consolidated truck cargo from $150/m³ comes to $10,500. That is a difference of over $3,500, in exchange for waiting 1–2 weeks longer.',
           tone: 'info',
         },
       },
@@ -608,7 +608,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Is rail cheaper than truck?',
-        a: 'For large consignments, yes: a 40HQ of furniture comes to roughly $75–97 per cubic metre, versus consolidated truck cargo from $130/m³. Small lots (1–10 m³) go by truck as consolidated cargo — rail takes whole containers only, and the truck is 1–2 weeks faster.',
+        a: 'For large consignments, yes: a 40HQ of furniture comes to roughly $75–97 per cubic metre, versus consolidated truck cargo from $150/m³. Small lots (1–10 m³) go by truck as consolidated cargo — rail takes whole containers only, and the truck is 1–2 weeks faster.',
       },
       {
         q: 'Are customs payments included in the price?',
@@ -622,7 +622,7 @@ const content: ServiceContentSource = {
       text: 'Send the product name, total weight, volume and the supplier’s city — we will tell you whether a 20ft or a 40ft container is cheaper and confirm the exact price within 1–2 days.',
       draft: 'Hello! I need a quote for rail / container shipping. Product: … Weight: … t. Volume: … m³. Supplier city: … Container: 20ft / 40ft',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-10',
   },
 };
 

@@ -148,7 +148,7 @@ const FORMATS: Record<Locale, LocaleFormat> = {
     sep: ' · ', arrow: ' → ', stop: '.', unit: LATIN_UNITS, symbol: LATIN_UNITS,
   },
   // CLDR zh groups and decimals like en. The currency is the word 美元 after the figure, and 起 ("from")
-  // is a postposition: "110 美元/m³ 起".
+  // is a postposition: "130 美元/m³ 起".
   zh: {
     group: ',', decimal: '.', cents: true, readGroups: true,
     usdMark: '美元', usdSign: false, usd: (n) => `${n} 美元`, usdRange: (a, b) => `${a}–${b} 美元`,
@@ -281,8 +281,8 @@ export function fromPosition(lang: Locale): 'before' | 'after' {
 const CJK_END = /[　-〿㐀-䶿一-鿿豈-﫿＀-￯]$/;
 
 /**
- * "110 $/m³ dan" (uz, uzc), "110 美元/m³ 起" / "110 美元起" (zh — no space after a Chinese character):
- * postpositions. "от 110 $/м³", "from $110/m³", "از ۱۱۰ دلار/متر مکعب" (ru, en, fa): prepositions.
+ * "130 $/m³ dan" (uz, uzc), "130 美元/m³ 起" / "110 美元起" (zh — no space after a Chinese character):
+ * postpositions. "от 130 $/м³", "from $130/m³", "از ۱۳۰ دلار/متر مکعب" (ru, en, fa): prepositions.
  */
 export function withFrom(value: string, lang: Locale, from: string): string {
   if (!from) return value;

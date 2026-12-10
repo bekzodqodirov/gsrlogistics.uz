@@ -221,7 +221,7 @@ export interface Breakdown {
   totalSom: string;
   /** "5–10 kun" */
   days: string;
-  /** e.g. "Zichlik 250 kg/m³ → 1,2 m³ × 180 $/m³" */
+  /** e.g. "Zichlik 250 kg/m³ → 1,2 m³ × 200 $/m³" */
   rule: string;
   rate: string;
   rows: Array<{ label: string; value: string }>;

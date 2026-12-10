@@ -1,11 +1,11 @@
 ---
 title: "Xitoydan yuk olib kelish: 3 usul, narx va muddat (2026)"
-description: "Xitoydan Oʻzbekistonga yuk olib kelishning 3 yoʻli (avto 15–25 kun, avia 5–10, temir yoʻl 20–35), Ivu → Xorgos → Toshkent marshruti, buyurtmadan qabulgacha 7 qadam, hujjatlar, bojxona limitlari va 2026-yil sentabr holatiga taxminiy narxlar."
+description: "Xitoydan Oʻzbekistonga yuk olib kelishning 3 yoʻli (avto 15–25 kun, avia 5–10, temir yoʻl 20–35), Ivu → Xorgos → Toshkent marshruti, buyurtmadan qabulgacha 7 qadam, hujjatlar, bojxona limitlari va 2026-yil dekabr holatiga taxminiy narxlar."
 lang: uz
 translationKey: shipping-from-china
 slug: xitoydan-yuk-olib-kelish
 publishDate: 2026-09-08
-updatedDate: 2026-11-09
+updatedDate: 2026-12-10
 tags: [truck, air, rail, customs, warehouse]
 faq:
   - q: "Xitoydan Toshkentga yuk necha kunda keladi?"
@@ -39,7 +39,7 @@ sources:
     date: "2026-06-23"
 ---
 
-Xitoydan Oʻzbekistonga yuk uch yoʻl bilan keladi: yigʻma yuk (avto) — taxminan 15–25 kun va 110 $/m³ dan, avia — 5–10 kun va 9–12 $/kg, temir yoʻl konteyneri — 20–35 kun va 20 futlik uchun 2 800–5 500 $. Asosiy marshrut: Ivu ombori → Urumchi → Xorgos → Olmaota → Shimkent → Toshkent. Quyida butun jarayon — soʻrovdan yukni qabul qilishgacha — 7 qadamda, hujjatlar va 2026-yil sentabr holatiga taxminiy narxlar bilan.
+Xitoydan Oʻzbekistonga yuk uch yoʻl bilan keladi: yigʻma yuk (avto) — taxminan 15–25 kun va 130 $/m³ dan, avia — 5–10 kun va 9–12 $/kg, temir yoʻl konteyneri — 20–35 kun va 20 futlik uchun 2 800–5 500 $. Asosiy marshrut: Ivu ombori → Urumchi → Xorgos → Olmaota → Shimkent → Toshkent. Quyida butun jarayon — soʻrovdan yukni qabul qilishgacha — 7 qadamda, hujjatlar va 2026-yil dekabr holatiga taxminiy narxlar bilan.
 
 ## Xitoydan yuk olib kelishning qanday yoʻllari bor?
 
@@ -47,7 +47,7 @@ Yoʻnalishni uchta savol hal qiladi: yuk qancha ogʻir va hajmli, qanchalik shos
 
 | Yoʻnalish | Taxminiy narx (2026-yil sentabr) | Muddat | Kimga mos |
 |---|---|---|---|
-| Avto kargo (yigʻma yuk) | 110 $/m³ dan; zichlikka qarab 110–320 $/m³, 1 000 kg/m³ va undan zich yuk 0,55 $/kg | 15–25 kun | Ulgurji partiya, ogʻir va hajmli tovar, batareyali va suyuq mahsulot |
+| Avto kargo (yigʻma yuk) | 130 $/m³ dan; zichlikka qarab 130–340 $/m³, 1 000 kg/m³ va undan zich yuk 0,55 $/kg | 15–25 kun | Ulgurji partiya, ogʻir va hajmli tovar, batareyali va suyuq mahsulot |
 | Avia kargo | 9–12 $/kg (oddiy 9 $, brend 12 $) | 5–10 kun | Shoshilinch, yengil va qimmat: namunalar, elektronika, brend tovar |
 | Temir yoʻl / konteyner | 20 fut 2 800–5 500 $, 40 fut 5 200–6 800 $ | 20–35 kun | 15 m³ dan katta partiya, uskunalar, xomashyo |
 
@@ -101,24 +101,24 @@ Avto kargoda narx **hajm boʻyicha** hisoblanadi. Avval yukning zichligini topam
 
 | Zichlik (kg/m³) | Narx |
 |---|---|
-| 100 gacha | 110 $/m³ |
-| 101–150 | 130 $/m³ |
-| 151–200 | 160 $/m³ |
-| 201–250 | 180 $/m³ |
-| 251–300 | 200 $/m³ |
-| 301–350 | 230 $/m³ |
-| 351–400 | 260 $/m³ |
-| 401–450 | 280 $/m³ |
-| 451–500 | 290 $/m³ |
-| 501–700 | 300 $/m³ |
-| 701–1 000 | 320 $/m³ |
+| 100 gacha | 130 $/m³ |
+| 101–150 | 150 $/m³ |
+| 151–200 | 180 $/m³ |
+| 201–250 | 200 $/m³ |
+| 251–300 | 220 $/m³ |
+| 301–350 | 250 $/m³ |
+| 351–400 | 280 $/m³ |
+| 401–450 | 300 $/m³ |
+| 451–500 | 310 $/m³ |
+| 501–700 | 320 $/m³ |
+| 701–1 000 | 340 $/m³ |
 | 1 000 va undan yuqori | 0,55 $/kg |
 
-Yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz; 1 m³ — bitta partiyaning umumiy hajmi. Masalan: 240 kg, 1 m³ → zichlik 240 kg/m³ → 180 $/m³ → 1 × 180 = **180 $**. Yengil hajmli yuk: 180 kg, 2 m³ → 90 kg/m³ → 2 × 110 = **220 $**. Metall yoki plitka kabi juda zich yuk: 1 200 kg, 1 m³ → 1 200 kg/m³ → 1 200 × 0,55 = **660 $**. Avia kargo esa aksincha — kilogramm boʻyicha hisoblanadi (9–12 $/kg) va 0,5 kg dan qabul qilinadi: 1 m³ dan kichik yukni shu yoʻl bilan joʻnatish mumkin.
+Yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz; 1 m³ — bitta partiyaning umumiy hajmi. Masalan: 240 kg, 1 m³ → zichlik 240 kg/m³ → 200 $/m³ → 1 × 200 = **200 $**. Yengil hajmli yuk: 180 kg, 2 m³ → 90 kg/m³ → 2 × 130 = **260 $**. Metall yoki plitka kabi juda zich yuk: 1 200 kg, 1 m³ → 1 200 kg/m³ → 1 200 × 0,55 = **660 $**. Avia kargo esa aksincha — kilogramm boʻyicha hisoblanadi (9–12 $/kg) va 0,5 kg dan qabul qilinadi: 1 m³ dan kichik yukni shu yoʻl bilan joʻnatish mumkin.
 
 Narxga Ivu omborida qabul, konsolidatsiya, qadoqlash va foto-hisobot kiradi; sugʻurta, boj va QQS — alohida.
 
-Toʻliq hisob usuli — [Kargo narxi qanday hisoblanadi](/qollanma/kargo-narxlari-qanday-hisoblanadi/) qoʻllanmasida; oʻz yukingiz uchun raqamni [Kalkulyator](/kalkulyator/) beradi. Barcha narxlar taxminiy va 2026-yil 8-sentabr holatiga yangilangan.
+Toʻliq hisob usuli — [Kargo narxi qanday hisoblanadi](/qollanma/kargo-narxlari-qanday-hisoblanadi/) qoʻllanmasida; oʻz yukingiz uchun raqamni [Kalkulyator](/kalkulyator/) beradi. Barcha narxlar taxminiy va 2026-yil 10-dekabr holatiga yangilangan.
 
 ## Nimalarni olib kelib boʻlmaydi?
 
@@ -139,7 +139,7 @@ Oddiy sharoitda avto 15–25 kun keladi; GSR tajribasida eng tez yetkazmalar 12�
 
 - **Toʻliq oldindan toʻlov talab qiladigan nomaʼlum «kargo»** — Toshkentda ofisi va shartnomasi boʻlmagan kanallarga pul oʻtkazmang. Toʻlov yuk Toshkentga kelganda soʻmda yopiladi.
 - **Tijorat yukini pasport orqali olib kelish** — 200 $ limit doʻkon uchun tovarga moʻljallanmagan; bojxona bunday yukni tijorat deb baholaydi va jarima qoʻllaydi.
-- **Yukni faqat vazn boʻyicha oʻlchash** — avtoda toʻlov hajm uchun ketadi: 60×50×40 sm oʻlchamli 10 ta quti 1,2 m³ joy egallaydi, har birida 12 kg boʻlsa (jami 120 kg) zichlik 100 kg/m³ va narx 1,2 × 110 = 132 $. Shuning uchun menejerga vazn bilan birga oʻlchamlarni ham ayting.
+- **Yukni faqat vazn boʻyicha oʻlchash** — avtoda toʻlov hajm uchun ketadi: 60×50×40 sm oʻlchamli 10 ta quti 1,2 m³ joy egallaydi, har birida 12 kg boʻlsa (jami 120 kg) zichlik 100 kg/m³ va narx 1,2 × 130 = 156 $. Shuning uchun menejerga vazn bilan birga oʻlchamlarni ham ayting.
 - **Sugʻurtasiz qimmat yuk** — 1% sugʻurta yoʻqotish yoki shikastlanishda toʻliq qiymatni qoplaydi.
 - **Yetkazib beruvchini tekshirmaslik** — ombor qabulidagi foto-hisobot va tekshiruv shu uchun kerak: nuqson yuk Xitoydan chiqmasdan aniqlanadi.
 

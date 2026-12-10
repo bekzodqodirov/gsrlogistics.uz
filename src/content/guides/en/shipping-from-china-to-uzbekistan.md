@@ -1,11 +1,11 @@
 ---
 title: "How do you ship cargo from China to Uzbekistan? The complete 2026 guide"
-description: "Three ways to ship from China to Uzbekistan (truck 15–25 days, air 5–10, rail 20–35), the Yiwu → Khorgos → Tashkent route, 7 steps from request to pickup, documents, customs limits and estimated prices as of September 2026."
+description: "Three ways to ship from China to Uzbekistan (truck 15–25 days, air 5–10, rail 20–35), the Yiwu → Khorgos → Tashkent route, 7 steps from request to pickup, documents, customs limits and estimated prices as of December 2026."
 lang: en
 translationKey: shipping-from-china
 slug: shipping-from-china-to-uzbekistan
 publishDate: 2026-09-08
-updatedDate: 2026-11-09
+updatedDate: 2026-12-10
 tags: [truck, air, rail, customs, warehouse]
 faq:
   - q: "How many days does cargo take from China to Tashkent?"
@@ -39,7 +39,7 @@ sources:
     date: "2026-06-23"
 ---
 
-Cargo travels from China to Uzbekistan in three ways: consolidated truck freight in roughly 15–25 days from $110 per m³, air in 5–10 days at $9–12/kg, and rail containers in 20–35 days at $2,800–5,500 per 20-foot box. The main route runs Yiwu warehouse → Urumqi → Khorgos → Almaty → Shymkent → Tashkent. Below is the whole process in 7 steps, from request to pickup, with documents and estimated prices as of September 2026.
+Cargo travels from China to Uzbekistan in three ways: consolidated truck freight in roughly 15–25 days from $130 per m³, air in 5–10 days at $9–12/kg, and rail containers in 20–35 days at $2,800–5,500 per 20-foot box. The main route runs Yiwu warehouse → Urumqi → Khorgos → Almaty → Shymkent → Tashkent. Below is the whole process in 7 steps, from request to pickup, with documents and estimated prices as of December 2026.
 
 ## What are the ways to ship from China to Uzbekistan?
 
@@ -47,7 +47,7 @@ Three questions decide the mode: how heavy and bulky the cargo is, how urgent it
 
 | Mode | Estimated price (September 2026) | Transit | Best for |
 |---|---|---|---|
-| Truck cargo (consolidated) | From $110 per m³; $110–320 per m³ depending on density, $0.55/kg at 1,000 kg/m³ and above | 15–25 days | Wholesale lots, heavy and bulky goods, items with batteries or liquids |
+| Truck cargo (consolidated) | From $130 per m³; $130–340 per m³ depending on density, $0.55/kg at 1,000 kg/m³ and above | 15–25 days | Wholesale lots, heavy and bulky goods, items with batteries or liquids |
 | Air cargo | $9–12/kg (standard $9, branded $12) | 5–10 days | Urgent, light and valuable: samples, electronics, branded goods |
 | Rail and containers | 20 ft $2,800–5,500, 40 ft $5,200–6,800 | 20–35 days | Lots above 15 m³, equipment, raw materials |
 
@@ -101,24 +101,24 @@ Truck cargo is priced **by volume**. First we work out the density of your cargo
 
 | Density (kg/m³) | Price |
 |---|---|
-| Up to 100 | $110 per m³ |
-| 101–150 | $130 per m³ |
-| 151–200 | $160 per m³ |
-| 201–250 | $180 per m³ |
-| 251–300 | $200 per m³ |
-| 301–350 | $230 per m³ |
-| 351–400 | $260 per m³ |
-| 401–450 | $280 per m³ |
-| 451–500 | $290 per m³ |
-| 501–700 | $300 per m³ |
-| 701–1,000 | $320 per m³ |
+| Up to 100 | $130 per m³ |
+| 101–150 | $150 per m³ |
+| 151–200 | $180 per m³ |
+| 201–250 | $200 per m³ |
+| 251–300 | $220 per m³ |
+| 301–350 | $250 per m³ |
+| 351–400 | $280 per m³ |
+| 401–450 | $300 per m³ |
+| 451–500 | $310 per m³ |
+| 501–700 | $320 per m³ |
+| 701–1,000 | $340 per m³ |
 | 1,000 and above | $0.55 per kg |
 
-Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller; the 1 m³ counts across one shipment. Example: 240 kg in 1 m³ → density 240 kg/m³ → $180 per m³ → 1 × 180 = **$180**. Light bulky cargo: 180 kg in 2 m³ → 90 kg/m³ → 2 × 110 = **$220**. Very dense cargo such as fasteners or tiles: 1,200 kg in 1 m³ → 1,200 kg/m³ → 1,200 × 0.55 = **$660**. Air cargo works the other way round: it is charged per kilogram ($9–12/kg) and accepted from 0.5 kg, so cargo under 1 m³ can go by air.
+Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller; the 1 m³ counts across one shipment. Example: 240 kg in 1 m³ → density 240 kg/m³ → $200 per m³ → 1 × 200 = **$200**. Light bulky cargo: 180 kg in 2 m³ → 90 kg/m³ → 2 × 130 = **$260**. Very dense cargo such as fasteners or tiles: 1,200 kg in 1 m³ → 1,200 kg/m³ → 1,200 × 0.55 = **$660**. Air cargo works the other way round: it is charged per kilogram ($9–12/kg) and accepted from 0.5 kg, so cargo under 1 m³ can go by air.
 
 The price includes intake at the Yiwu warehouse, consolidation, packing and the photo report; insurance, duty and VAT are extra.
 
-The full method is in the guide [How cargo prices are calculated](/en/guides/how-cargo-prices-are-calculated/); the [Calculator](/en/calculator/) gives a figure for your own cargo. All prices are estimates, updated September 8, 2026.
+The full method is in the guide [How cargo prices are calculated](/en/guides/how-cargo-prices-are-calculated/); the [Calculator](/en/calculator/) gives a figure for your own cargo. All prices are estimates, updated December 10, 2026.
 
 ## What cannot be shipped?
 
@@ -139,7 +139,7 @@ In normal conditions a truck arrives in 15–25 days; the fastest deliveries in 
 
 - **An unknown "cargo" demanding full prepayment** — do not transfer money to channels without an office in Tashkent and a contract. Payment is settled in soums once the cargo has arrived in Tashkent.
 - **Commercial goods under a personal passport** — the $200 limit is not meant for shop stock; customs will class such a lot as commercial and apply penalties.
-- **Judging cargo by weight alone** — by truck you pay for volume: ten 60×50×40 cm boxes occupy 1.2 m³, and at 12 kg each (120 kg in total) that is a density of 100 kg/m³, so 1.2 × 110 = $132. Give your manager the dimensions, not only the weight.
+- **Judging cargo by weight alone** — by truck you pay for volume: ten 60×50×40 cm boxes occupy 1.2 m³, and at 12 kg each (120 kg in total) that is a density of 100 kg/m³, so 1.2 × 130 = $156. Give your manager the dimensions, not only the weight.
 - **Valuable cargo without insurance** — 1% insurance covers the full value in case of loss or damage.
 - **An unchecked supplier** — that is what the photo report and warehouse inspection are for: defects are found before the goods leave China.
 

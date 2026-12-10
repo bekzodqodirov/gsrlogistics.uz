@@ -5,13 +5,13 @@ lang: uz
 translationKey: order-from-1688
 slug: 1688-orqali-buyurtma-berish
 publishDate: 2026-09-08
-updatedDate: 2026-11-08
+updatedDate: 2026-12-10
 tags: [buying, sourcing, warehouse, "1688", wholesale]
 faq:
   - q: "1688-dan Oʻzbekistonga toʻgʻridan-toʻgʻri buyurtma berib boʻladimi?"
     a: "Amalda yoʻq. 1688 faqat Xitoy ichida yetkazadi, toʻlovni Alipay yoki xitoy bank kartasi orqali qabul qiladi (Humo, Uzcard va koʻpincha Visa oʻtmaydi), sotuvchilar faqat xitoy tilida yozadi. Shuning uchun buyurtma vositachi orqali beriladi: GSR Logistics tovarni sotib oladi, Ivu omboriga qabul qiladi va Toshkentga yetkazadi."
   - q: "1688-da sotib olish komissiyasi qancha?"
-    a: "GSR Logistics komissiyasi buyurtma summasining 3% dan (taxminiy, 2026-yil 8-sentabr holatiga). Yuan Oʻzbekiston Markaziy banki kursi boʻyicha hisoblanadi, yashirin kurs ustamasi yoʻq. Kargo narxi alohida hisoblanadi: avto yuk vazn boʻyicha emas, hajm boʻyicha — yukning zichligiga qarab 110 $/m³ dan (taxminiy)."
+    a: "GSR Logistics komissiyasi buyurtma summasining 3% dan (taxminiy, 2026-yil 8-sentabr holatiga). Yuan Oʻzbekiston Markaziy banki kursi boʻyicha hisoblanadi, yashirin kurs ustamasi yoʻq. Kargo narxi alohida hisoblanadi: avto yuk vazn boʻyicha emas, hajm boʻyicha — yukning zichligiga qarab 130 $/m³ dan (taxminiy)."
   - q: "1688-dan buyurtma Toshkentga necha kunda keladi?"
     a: "Avto bilan taxminan 25–40 kun: sotuvchi 1–3 kunda joʻnatadi, Ivu omboriga 2–5 kunda yetadi, tekshiruv va konsolidatsiya 1–3 kun, yoʻl 15–25 kun, bojxona 1–2 ish kuni. Avia bilan 12–20 kun. Buyurtmaga tayyorlanadigan tovar (MOQ bilan) 7–15 kun qoʻshadi."
   - q: "1688 va Taobao qaysi biri arzon?"
@@ -98,15 +98,15 @@ Buyurtma: 1 500 dona telefon gʻilofi, 1688-da 100+ dona uchun narx 10 yuan.
 | Komissiya 3% | 15 060 × 0,03 | 451,8 yuan |
 | Jami yuanda | | 15 511,8 yuan |
 | Soʻmda (MB kursi 1 756,72, 2026-yil 8-sentabr) | 15 511,8 × 1 756,72 | ≈ 27 250 000 soʻm |
-| Kargo, avto: 200 kg, 1 m³ → zichlik 200 kg/m³ → 160 $/m³ | 1 × 160 $ | 160 $ |
+| Kargo, avto: 200 kg, 1 m³ → zichlik 200 kg/m³ → 180 $/m³ | 1 × 180 $ | 180 $ |
 | Foto-hisobot | | 1 $ |
 | Sugʻurta 1% (eʼlon qilingan qiymat ≈ 2 310 $) | | ≈ 23,1 $ |
-| Kargo jami (11 800 soʻm/$) | ≈ 184,1 $ | ≈ 2 172 000 soʻm |
-| **Toshkent omborigacha jami** | | **≈ 29 422 000 soʻm** |
+| Kargo jami (11 800 soʻm/$) | ≈ 204,1 $ | ≈ 2 408 000 soʻm |
+| **Toshkent omborigacha jami** | | **≈ 29 658 000 soʻm** |
 
-Bitta gʻilof taxminan 19 610 soʻmga tushadi — bojxonasiz. *Taxminiy narx · Yangilangan: 2026-yil 8-sentabr.*
+Bitta gʻilof taxminan 19 770 soʻmga tushadi — bojxonasiz. *Taxminiy narx · Yangilangan: 2026-yil 10-dekabr.*
 
-**Avto kargo hajm boʻyicha hisoblanadi.** Tarifni yukning zichligi tanlaydi: zichlik = vazn (kg) ÷ hajm (m³). Yengil yuk uchun narx 110 $/m³ dan boshlanadi (100 kg/m³ gacha) va zichlashgani sari koʻtariladi — eng yuqori hajm pogʻonasi 701 kg/m³ dan boshlanadi va 320 $/m³ turadi; 1 000 kg/m³ va undan zich yuk esa 0,55 $/kg boʻyicha hisoblanadi. Shuning uchun oʻsha 200 kg yuk 1 m³ da 160 $, lekin havo bilan toʻlgan qutilarda 2,5 m³ boʻlsa (zichlik 80 kg/m³), 2,5 × 110 = 275 $ turadi — qadoqni zich qilish toʻgʻridan-toʻgʻri pulni tejaydi. Yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz. 1 m³ — bitta partiyaning umumiy hajmi: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi.
+**Avto kargo hajm boʻyicha hisoblanadi.** Tarifni yukning zichligi tanlaydi: zichlik = vazn (kg) ÷ hajm (m³). Yengil yuk uchun narx 130 $/m³ dan boshlanadi (100 kg/m³ gacha) va zichlashgani sari koʻtariladi — eng yuqori hajm pogʻonasi 701 kg/m³ dan boshlanadi va 340 $/m³ turadi; 1 000 kg/m³ va undan zich yuk esa 0,55 $/kg boʻyicha hisoblanadi. Shuning uchun oʻsha 200 kg yuk 1 m³ da 180 $, lekin havo bilan toʻlgan qutilarda 2,5 m³ boʻlsa (zichlik 80 kg/m³), 2,5 × 130 = 325 $ turadi — qadoqni zich qilish toʻgʻridan-toʻgʻri pulni tejaydi. Yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz. 1 m³ — bitta partiyaning umumiy hajmi: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi.
 
 **Bojxona alohida.** 1 500 dona bir xil tovar — tijorat partiyasi: u yuridik shaxs yoki YaTT nomiga rasmiylashtiriladi, boj TN VED kodi boʻyicha va QQS 12% toʻlanadi, GTD beriladi — shundagina tovarni Uzumda yoki doʻkonda rasman sotish mumkin. Shaxsiy foydalanish uchun buyurtmada kuryer limiti 200 $/oy; undan oshgan qismidan 30% (kamida 3 $/kg), 2027-yil 1-yanvardan 20% (kamida 2 $/kg). Hisobni menejer oldindan beradi — [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/) va [Bojxona toʻlovlari 2026](/qollanma/bojxona-tolovlari-2026/).
 

@@ -113,7 +113,7 @@ const stickyStat = onRequest ? undefined : days
 /* The related cards below: an on-request page prints no price figure, so there the number line of a related TARIFF
    service ("commission from 3%", "insurance 1%") is left out; a related on-request service keeps its line.
    On the wholesale page the truck card prints no number line either: the freight of a wholesale batch is calculated for
-   that batch (owner, 2026-11-18; DESIGN §13.3), and «from $110 per m³» beside it would read as that freight. */
+   that batch (owner, 2026-11-18; DESIGN §13.3), and «from $130 per m³» beside it would read as that freight. */
 const tableNote = (note?: string) => note ?? (onRequest ? undefined : estimateMeta);
 const numberLine = serviceNumberLine(lang, service.key);
 const subs = serviceSubs(service);
@@ -186,7 +186,7 @@ const fitsTable = (head: string[]) => head.length < 3 || (head.length === 3 && h
    shared with the tariff pages stays the same file. */
 const proseCell = (head: string[]) => (onRequest && fitsTable(head) ? 'text-align:start' : undefined);
 /* zh (decided here too, so the other locales render byte-identical):
-   - a fact value is "long" by its width, a Han character counting as two Latin ones: «110 美元/m³ 起» (11 characters)
+   - a fact value is "long" by its width, a Han character counting as two Latin ones: «130 美元/m³ 起» (11 characters)
      stayed at 36px, wrapped and tore «美 / 元»;
    - a value cell is end-aligned when its whole column is figures, like the head: per cell, «3% 起» or «300 kg 以上的
      同类货物» (a figure first, the postposition after) went to the end while «最高 5%» or «每件 1 美元» stayed at the start;

@@ -1,19 +1,19 @@
 ---
 title: "How are cargo prices from China calculated? Density, m³ and volumetric weight (2026)"
-description: "Truck cargo is priced per cubic metre from the density of the goods — from $110/m³ — and air per kilogram. The density table, the volumetric weight formula (÷ 5 000 air), 5 worked examples, what the price includes and excludes, and customs payments — with estimated prices as of September 2026."
+description: "Truck cargo is priced per cubic metre from the density of the goods — from $130/m³ — and air per kilogram. The density table, the volumetric weight formula (÷ 5 000 air), 5 worked examples, what the price includes and excludes, and customs payments — with estimated prices as of December 2026."
 lang: en
 translationKey: cargo-pricing
 slug: how-cargo-prices-are-calculated
 publishDate: 2026-09-08
-updatedDate: 2026-11-08
+updatedDate: 2026-12-10
 tags: [truck, air, customs, warehouse]
 faq:
   - q: "Is cargo priced per kilogram or per cubic metre?"
-    a: "Truck cargo is priced per cubic metre: the density (weight ÷ volume) picks the rate for one m³ — from $110/m³ for cargo up to 100 kg/m³ to $320/m³ at 701–1,000 kg/m³; at 1,000 kg/m³ and above it is $0.55/kg. Air is always per kilogram, charged on the greater of actual and volumetric weight."
+    a: "Truck cargo is priced per cubic metre: the density (weight ÷ volume) picks the rate for one m³ — from $130/m³ for cargo up to 100 kg/m³ to $340/m³ at 701–1,000 kg/m³; at 1,000 kg/m³ and above it is $0.55/kg. Air is always per kilogram, charged on the greater of actual and volumetric weight."
   - q: "How is volumetric weight calculated?"
     a: "Volumetric weight is an air concept: length × width × height (cm) ÷ 5 000. For example, a 50×40×40 cm box: 80,000 ÷ 5 000 = 16 kg, so at an actual 8 kg you still pay for 16. For truck cargo it does not set the price: there we use the real volume (80,000 cm³ = 0.08 m³) and the density — though a box like this is not carried by truck on its own, since consolidated truck cargo is accepted from 1 m³."
   - q: "How much does 1 m³ of cargo from China cost?"
-    a: "As of September 2026, roughly: truck cargo from $110/m³ for light goods up to 100 kg/m³, rising with density to $320/m³; at 1,000 kg/m³ and above it is billed at $0.55/kg. Consolidated truck cargo is accepted from 1 m³, counted across one shipment — we do not carry anything smaller. Air is per kilogram at $9–12/kg and starts from 0.5 kg, so cargo under 1 m³ can go by air. The final price is fixed after weighing and measuring at the Yiwu warehouse."
+    a: "As of September 2026, roughly: truck cargo from $130/m³ for light goods up to 100 kg/m³, rising with density to $340/m³; at 1,000 kg/m³ and above it is billed at $0.55/kg. Consolidated truck cargo is accepted from 1 m³, counted across one shipment — we do not carry anything smaller. Air is per kilogram at $9–12/kg and starts from 0.5 kg, so cargo under 1 m³ can go by air. The final price is fixed after weighing and measuring at the Yiwu warehouse."
   - q: "Are customs payments included in the price?"
     a: "Customs clearance and the declaration (GTD) are included; duty and VAT are not — they are set by law according to the HS code and paid by the cargo owner. We calculate the amount in advance."
   - q: "Can the price change after weighing?"
@@ -39,7 +39,7 @@ sources:
     date: "2026-09-02"
 ---
 
-The price of cargo from China comes down to three things: the mode (truck, air or rail), the volume of the cargo or its chargeable weight, and the density in kg/m³. As of September 2026, truck cargo starts at $110 per m³ — the density picks the exact rate — and air costs $9–12/kg. Below are the formulas, the density table, 5 worked examples and what the price includes.
+The price of cargo from China comes down to three things: the mode (truck, air or rail), the volume of the cargo or its chargeable weight, and the density in kg/m³. As of December 2026, truck cargo starts at $130 per m³ — the density picks the exact rate — and air costs $9–12/kg. Below are the formulas, the density table, 5 worked examples and what the price includes.
 
 ## What makes up the cargo price?
 
@@ -47,7 +47,7 @@ Cargo is delivery from a warehouse in China to a warehouse in Tashkent at a sing
 
 1. **Mode.** Truck is the cheapest at 15–25 days; air is the fastest at 5–10 days but $9–12 per kilogram; rail is priced per container and takes 20–35 days.
 2. **Volume and chargeable weight.** By truck you pay for the real volume of the cargo (m³); by air, for the greater of actual and volumetric weight.
-3. **Density.** For truck cargo it sets the price of a cubic metre: from $110 for light goods to $320 for dense ones.
+3. **Density.** For truck cargo it sets the price of a cubic metre: from $130 for light goods to $340 for dense ones.
 4. **Goods category.** By air, branded and serial goods (3 or more identical units) cost more; goods with batteries, liquids and magnets travel by truck only.
 5. **Extra services.** Inspection, repacking, insurance and regional delivery are charged separately.
 
@@ -70,31 +70,31 @@ Truck cargo is priced from exactly that number: **the density picks the rate for
 
 | Density | Price per m³ |
 |---|---|
-| up to 100 kg/m³ | $110 |
-| 101–150 kg/m³ | $130 |
-| 151–200 kg/m³ | $160 |
-| 201–250 kg/m³ | $180 |
-| 251–300 kg/m³ | $200 |
-| 301–350 kg/m³ | $230 |
-| 351–400 kg/m³ | $260 |
-| 401–450 kg/m³ | $280 |
-| 451–500 kg/m³ | $290 |
-| 501–700 kg/m³ | $300 |
-| 701–1,000 kg/m³ | $320 |
+| up to 100 kg/m³ | $130 |
+| 101–150 kg/m³ | $150 |
+| 151–200 kg/m³ | $180 |
+| 201–250 kg/m³ | $200 |
+| 251–300 kg/m³ | $220 |
+| 301–350 kg/m³ | $250 |
+| 351–400 kg/m³ | $280 |
+| 401–450 kg/m³ | $300 |
+| 451–500 kg/m³ | $310 |
+| 501–700 kg/m³ | $320 |
+| 701–1,000 kg/m³ | $340 |
 | 1,000 kg/m³ and above | $0.55/kg |
 
-The same two examples in money: 240 kg in 1 m³ → 240 kg/m³ → 1 × 180 = $180; 180 kg in 2 m³ → 90 kg/m³ → 2 × 110 = $220. Cargo denser than water — 1,200 kg in 1 m³, that is 1,200 kg/m³ — is billed per kilogram: 1,200 × 0.55 = $660, because such a load runs out the truck's tonnage before its volume. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller. The 1 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code. Cargo under 1 m³ can go by air, from 0.5 kg. Air is always priced per kilogram.
+The same two examples in money: 240 kg in 1 m³ → 240 kg/m³ → 1 × 200 = $200; 180 kg in 2 m³ → 90 kg/m³ → 2 × 130 = $260. Cargo denser than water — 1,200 kg in 1 m³, that is 1,200 kg/m³ — is billed per kilogram: 1,200 × 0.55 = $660, because such a load runs out the truck's tonnage before its volume. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller. The 1 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code. Cargo under 1 m³ can go by air, from 0.5 kg. Air is always priced per kilogram.
 
 Typical densities and the rate they fall into:
 
 | Goods | Typical density | Truck rate |
 |---|---|---|
-| Plastic toys | 60–100 kg/m³ | $110/m³ |
-| Furniture | 80–150 kg/m³ | $110–130/m³ |
-| Boxed footwear | 150–200 kg/m³ | $130–160/m³ |
-| Tightly packed clothing | 250–350 kg/m³ | $180–230/m³ |
-| Fabric on rolls | 350–500 kg/m³ | $230–290/m³ |
-| Spare parts, metal goods | 400–700 kg/m³ | $260–300/m³ |
+| Plastic toys | 60–100 kg/m³ | $130/m³ |
+| Furniture | 80–150 kg/m³ | $130–150/m³ |
+| Boxed footwear | 150–200 kg/m³ | $150–180/m³ |
+| Tightly packed clothing | 250–350 kg/m³ | $200–250/m³ |
+| Fabric on rolls | 350–500 kg/m³ | $250–310/m³ |
+| Spare parts, metal goods | 400–700 kg/m³ | $280–320/m³ |
 
 ## Estimated tariffs as of September 2026
 
@@ -102,9 +102,9 @@ The figures below are September medians for the Tashkent market; they come from 
 
 | Tariff | Estimated price | Note |
 |---|---|---|
-| Truck, light cargo up to 100 kg/m³ | $110/m³ | from 1 m³ |
-| Truck, medium density 101–300 kg/m³ | $130–200/m³ | full table above |
-| Truck, dense cargo 301–1,000 kg/m³ | $230–320/m³ | full table above |
+| Truck, light cargo up to 100 kg/m³ | $130/m³ | from 1 m³ |
+| Truck, medium density 101–300 kg/m³ | $150–220/m³ | full table above |
+| Truck, dense cargo 301–1,000 kg/m³ | $250–340/m³ | full table above |
 | Truck, 1,000 kg/m³ and denser | $0.55/kg | metal, spare parts, liquids |
 | Air, standard goods | $9/kg | from 0.5 kg |
 | Air, serial / commercial | $11.50/kg | 3 or more identical units |
@@ -115,11 +115,11 @@ For comparison: iCargo prices consolidated cargo on the same model — a per-m³
 
 ## 5 examples: how the price comes out
 
-**Example 1. Clothing, truck.** 12 boxes of 60×40×40 cm, 340 kg in total. Volume: 12 × 0.096 = 1.152 m³. Density: 340 ÷ 1.152 = 295 kg/m³ → the 251–300 band, $200/m³. Price: 1.152 × 200 = **$230.40**.
+**Example 1. Clothing, truck.** 12 boxes of 60×40×40 cm, 340 kg in total. Volume: 12 × 0.096 = 1.152 m³. Density: 340 ÷ 1.152 = 295 kg/m³ → the 251–300 band, $220/m³. Price: 1.152 × 220 = **$253.44**.
 
-**Example 2. Plastic toys, truck.** 3.6 m³, 360 kg. Density: 360 ÷ 3.6 = 100 kg/m³ → $110/m³. Price: 3.6 × 110 = **$396**. The same 360 kg packed into 1.2 m³: 300 kg/m³ → $200/m³ → 1.2 × 200 = $240 — the volume shrinks threefold while the rate less than doubles.
+**Example 2. Plastic toys, truck.** 3.6 m³, 360 kg. Density: 360 ÷ 3.6 = 100 kg/m³ → $130/m³. Price: 3.6 × 130 = **$468**. The same 360 kg packed into 1.2 m³: 300 kg/m³ → $220/m³ → 1.2 × 220 = $264 — the volume shrinks threefold while the rate less than doubles.
 
-**Example 3. Fabric, wholesale, truck.** 400 kg, 1 m³. Density: 400 ÷ 1 = 400 kg/m³ → the 351–400 band, $260/m³. Price: 1 × 260 = **$260**. The same 400 kg loosely stacked over 2 m³: 200 kg/m³ → $160/m³ → 2 × 160 = $320. The final figure is confirmed after measuring at the warehouse.
+**Example 3. Fabric, wholesale, truck.** 400 kg, 1 m³. Density: 400 ÷ 1 = 400 kg/m³ → the 351–400 band, $280/m³. Price: 1 × 280 = **$280**. The same 400 kg loosely stacked over 2 m³: 200 kg/m³ → $180/m³ → 2 × 180 = $360. The final figure is confirmed after measuring at the warehouse.
 
 **Example 4. Electronics, air.** A 50×40×40 cm box, 8 kg. Volumetric weight: 80,000 ÷ 5 000 = 16 kg > 8 kg → you pay for 16 kg. Standard goods $9/kg → **$144**; branded $12/kg → $192.
 
@@ -156,7 +156,7 @@ Goods for a shop or a marketplace are commercial cargo; they cannot be brought i
 
 ## How can you lower the shipping cost?
 
-1. **Increase the density.** Ask the supplier for vacuum packing or a smaller box: 240 kg of soft goods in 4 m³ is 60 kg/m³ → $110/m³ → $440, while the same 240 kg compressed into 1.6 m³ is 150 kg/m³ → $130/m³ → $208. Repacking at the warehouse costs $0.40/kg ($96 here), so the net saving is $136.
+1. **Increase the density.** Ask the supplier for vacuum packing or a smaller box: 240 kg of soft goods in 4 m³ is 60 kg/m³ → $130/m³ → $520, while the same 240 kg compressed into 1.6 m³ is 150 kg/m³ → $150/m³ → $240. Repacking at the warehouse costs $0.40/kg ($96 here), so the net saving is $184.
 2. **Combine lots.** The 1 m³ minimum applies to the whole shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code and counted together. So gather purchases that are each under 1 m³ into one shipment — separately they are not accepted by truck; once together they reach 1 m³, they travel by truck, the cheapest mode. The 14 days of free storage in China exist for exactly this.
 3. **Pick the right mode.** Light bulky goods and dense goods both travel by truck and are both priced per m³ — only at 1,000 kg/m³ and above does the tariff flip to $0.55/kg; compare a lot above 15 m³ with a container; take air when the deadline decides or the cargo is under 1 m³.
 4. **Mind the holidays.** Before Chinese New Year and October 1–7, prices and transit times rise; around November 11, on the contrary, there are discounts.

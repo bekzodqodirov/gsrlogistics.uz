@@ -19,7 +19,7 @@ const { lang, index = '03' } = Astro.props;
 const t = pick(lang, whyStrings);
 
 const baseRate = tariffs.truck.lclPerM3ByDensity[0].rate;
-/* "110 $/m³" / "$110/m³" / "110 美元/m³" / "۱۱۰ دلار/متر مکعب": the label symbol keeps the Latin m³ in Russian too, as the page always printed it. */
+/* "130 $/m³" / "$130/m³" / "130 美元/m³" / "۱۳۰ دلار/متر مکعب": the label symbol keeps the Latin m³ in Russian too, as the page always printed it. */
 const perKg = `${fmtUsd(baseRate, lang)}/${unitSymbol('m3', lang)}`;
 const vars = {
   div: fmtNumber(tariffs.truck.volumetricDivisor, lang),

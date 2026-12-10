@@ -1,15 +1,15 @@
 ---
 title: "Air, truck or rail from China to Uzbekistan: which one should you choose?"
-description: "Air cargo from China to Tashkent takes roughly 5–10 days from $9/kg, consolidated truck freight 15–25 days from $110 per m³ depending on density, and a rail container 20–35 days at $2,800–5,500 per 20 ft. Which mode fits which cargo: a comparison table, worked examples and restrictions. As of September 2026."
+description: "Air cargo from China to Tashkent takes roughly 5–10 days from $9/kg, consolidated truck freight 15–25 days from $130 per m³ depending on density, and a rail container 20–35 days at $2,800–5,500 per 20 ft. Which mode fits which cargo: a comparison table, worked examples and restrictions. As of December 2026."
 lang: en
 translationKey: air-vs-truck-vs-rail
 slug: air-vs-truck-vs-rail
 publishDate: 2026-09-08
-updatedDate: 2026-11-09
+updatedDate: 2026-12-10
 tags: [truck, air, rail, taqqoslash]
 faq:
   - q: "What is the cheapest way to ship from China to Tashkent?"
-    a: "For heavy, bulky cargo — truck (consolidated freight): billed by volume, from $110 per m³. The rate for one cubic metre follows the density of the cargo (kg ÷ m³): up to 100 kg/m³ is $110, 151–200 kg/m³ is $160, 251–300 kg/m³ is $200, 701–1,000 kg/m³ is $320; anything denser than 1,000 kg/m³ is billed by weight at $0.55/kg. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller; the 1 m³ counts across one shipment. Cargo under 1 m³ can go by air, from 0.5 kg. For a uniform lot above 25 m³, a 20 ft container ($2,800–5,500) can come out cheaper than consolidated freight. Prices are estimates as of September 8, 2026."
+    a: "For heavy, bulky cargo — truck (consolidated freight): billed by volume, from $130 per m³. The rate for one cubic metre follows the density of the cargo (kg ÷ m³): up to 100 kg/m³ is $130, 151–200 kg/m³ is $180, 251–300 kg/m³ is $220, 701–1,000 kg/m³ is $340; anything denser than 1,000 kg/m³ is billed by weight at $0.55/kg. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller; the 1 m³ counts across one shipment. Cargo under 1 m³ can go by air, from 0.5 kg. For a uniform lot above 25 m³, a 20 ft container ($2,800–5,500) can come out cheaper than consolidated freight. Prices are estimates as of December 10, 2026."
   - q: "How much faster is air than truck?"
     a: "Air takes roughly 5–10 days, truck 15–25 days — a difference of 10–15 days on average. Transit time counts from the day the cargo leaves the China warehouse; receiving and consolidation days are not included."
   - q: "Can I ship a product with a lithium battery by air?"
@@ -34,13 +34,13 @@ sources:
     date: "2025-11-12"
 ---
 
-There are three ways to bring cargo from China to Uzbekistan: **air** (roughly 5–10 days, from $9/kg), **truck — consolidated freight** (15–25 days, from $110 per m³, with the rate set by the cargo’s density) and **rail** (20–35 days, a 20 ft container at $2,800–5,500). The rule of thumb is simple: light, valuable and urgent goes by air; heavy, bulky and ordinary goes by truck; a uniform lot above 25 m³ goes in a container. Consolidated truck cargo is accepted from 1 m³; anything smaller can go only by air. Prices are estimates as of September 8, 2026.
+There are three ways to bring cargo from China to Uzbekistan: **air** (roughly 5–10 days, from $9/kg), **truck — consolidated freight** (15–25 days, from $130 per m³, with the rate set by the cargo’s density) and **rail** (20–35 days, a 20 ft container at $2,800–5,500). The rule of thumb is simple: light, valuable and urgent goes by air; heavy, bulky and ordinary goes by truck; a uniform lot above 25 m³ goes in a container. Consolidated truck cargo is accepted from 1 m³; anything smaller can go only by air. Prices are estimates as of December 10, 2026.
 
 ## The three modes in one table
 
 | Criterion | Air cargo | Truck cargo (consolidated) | Rail (container) |
 |---|---|---|---|
-| Price | $9/kg standard · $12/kg brand · $11.50/kg commercial | from $110/m³ · $110 → $320/m³ depending on density · denser than 1,000 kg/m³ $0.55/kg | 20 ft $2,800–5,500 · 40 ft $5,200–6,800 |
+| Price | $9/kg standard · $12/kg brand · $11.50/kg commercial | from $130/m³ · $130 → $340/m³ depending on density · denser than 1,000 kg/m³ $0.55/kg | 20 ft $2,800–5,500 · 40 ft $5,200–6,800 |
 | Transit (from warehouse departure) | 5–10 days | 15–25 days (express 13–18) | 20–35 days |
 | Best for | Electronics accessories, samples, branded clothing, spare parts, urgent lots | Clothing, footwear, toys, household goods, equipment, building materials | One client’s large lot: furniture, raw materials, machinery |
 | Restrictions | Lithium batteries, liquids, perfume, magnets, medicines, drones — not accepted | General list: explosives and flammables, perishables, cash and precious metals, documents | Same as truck; dangerous goods by separate agreement |
@@ -65,20 +65,20 @@ The pricing rule: truck cargo is billed **by volume**, and the rate for one cubi
 
 | Density (kg/m³) | Price per m³ |
 |---|---|
-| up to 100 | $110 |
-| 101–150 | $130 |
-| 151–200 | $160 |
-| 201–250 | $180 |
-| 251–300 | $200 |
-| 301–350 | $230 |
-| 351–400 | $260 |
-| 401–450 | $280 |
-| 451–500 | $290 |
-| 501–700 | $300 |
-| 701–1,000 | $320 |
+| up to 100 | $130 |
+| 101–150 | $150 |
+| 151–200 | $180 |
+| 201–250 | $200 |
+| 251–300 | $220 |
+| 301–350 | $250 |
+| 351–400 | $280 |
+| 401–450 | $300 |
+| 451–500 | $310 |
+| 501–700 | $320 |
+| 701–1,000 | $340 |
 | 1,000 and above | $0.55 per kg |
 
-For example, 240 kg in 1 m³ is 240 kg/m³, so 1 × $180 = $180; 180 kg of toys in 2 m³ is 90 kg/m³, so 2 × $110 = $220; 1,200 kg of tiles in 1 m³ is 1,200 kg/m³ and is billed by weight: 1,200 × $0.55 = $660. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller. The 1 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code. Cargo under 1 m³ can go by air, from 0.5 kg. Details on the [Truck cargo (consolidated freight)](/en/services/truck-cargo/) service page.
+For example, 240 kg in 1 m³ is 240 kg/m³, so 1 × $200 = $200; 180 kg of toys in 2 m³ is 90 kg/m³, so 2 × $130 = $260; 1,200 kg of tiles in 1 m³ is 1,200 kg/m³ and is billed by weight: 1,200 × $0.55 = $660. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller. The 1 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code. Cargo under 1 m³ can go by air, from 0.5 kg. Details on the [Truck cargo (consolidated freight)](/en/services/truck-cargo/) service page.
 
 ## When does air cargo pay off?
 
@@ -109,9 +109,9 @@ Note: the China–Kyrgyzstan–Uzbekistan railway is still under construction; t
 | Cargo | Air | Truck (consolidated) | Rail | Verdict |
 |---|---|---|---|---|
 | 20 kg of phone accessories, one 50 × 40 × 50 cm box (under 1 m³) | 20 × 9 = $180 | not accepted | — | **Air** only; truck needs a shipment of at least 1 m³ |
-| 300 kg of clothing, 1.5 m³ (200 kg/m³) | 300 × 9 = $2,700 | 1.5 × 160 = $240 | — | Saves $2,460 → **truck** |
-| 240 kg of toys, 3 m³ (80 kg/m³) | volumetric 600 kg × 9 = $5,400 | 3 × 110 = $330 | — | Light cargo goes by **truck** only, per m³ |
-| 4 t of furniture, 28 m³ (143 kg/m³) | — | 28 × 130 = $3,640 | 20 ft $2,800–5,500 | Prices are close, a sealed container → **rail** or truck |
+| 300 kg of clothing, 1.5 m³ (200 kg/m³) | 300 × 9 = $2,700 | 1.5 × 180 = $270 | — | Saves $2,430 → **truck** |
+| 240 kg of toys, 3 m³ (80 kg/m³) | volumetric 600 kg × 9 = $5,400 | 3 × 130 = $390 | — | Light cargo goes by **truck** only, per m³ |
+| 4 t of furniture, 28 m³ (143 kg/m³) | — | 28 × 150 = $4,200 | 20 ft $2,800–5,500 | Prices are close, a sealed container → **rail** or truck |
 
 All figures come from the rate table and are estimates; insurance (1% of declared value), customs payments and regional delivery are charged separately. How volumetric weight and density are calculated is explained in the guide [How cargo prices are calculated](/en/guides/how-cargo-prices-are-calculated/).
 
