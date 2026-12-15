@@ -1,7 +1,7 @@
 import type { ServiceContentSource } from './types';
 
 /**
- * 1688 / Taobao / Pinduoduo / Alibaba buying agent (vykup) — long-form page content.
+ * 1688 / Taobao / Alibaba buying agent (vykup) — long-form page content.
  * Figures: commission "3% dan" = site.sourcingCommissionPct / tariffs.extras.sourcingCommissionPct;
  * truck freight is priced by VOLUME from cargo density (130 $/m³ dan; never per kg);
  * inspection (1 $/kg), photo (1 $), repack (0,4 $/kg), 14 free storage days — tariffs.json (2026-09-08).
@@ -25,13 +25,13 @@ const content: ServiceContentSource = {
     seo: {
       title: '1688 dan tovar olib berish — Taobao, Alibaba, komissiya 3% dan',
       description:
-        'Havolani yuborasiz — biz narxni dollarda hisoblaymiz, sotuvchiga yuanda toʻlaymiz, tovarni Ivu omborida tekshirib Toshkentga olib kelamiz. 1688, Taobao, Pinduoduo, Alibaba. Komissiya 3% dan, toʻlov soʻmda.',
+        'Havolani yuborasiz — biz narxni dollarda hisoblaymiz, sotuvchiga yuanda toʻlaymiz, tovarni Ivu omborida tekshirib Toshkentga olib kelamiz. 1688, Taobao, Alibaba. Komissiya 3% dan, toʻlov soʻmda.',
     },
     hero: {
       eyebrow: 'Xizmat 05 — Sotib olish',
       h1: '1688, Taobao va Alibabadan tovar sotib olish',
       intro:
-        'Sotib olish xizmati (выкуп) — bu siz 1688, Taobao, Pinduoduo yoki Alibabadan tovar havolasini yuborasiz, biz narxni Markaziy bank kursi boʻyicha dollarda hisoblab beramiz, sotuvchiga yuanda toʻlaymiz, tovarni Ivu (义乌) omborida qabul qilib tekshiramiz va yigʻma yuk bilan taxminan 15–25 kunda Toshkentga olib kelamiz. Xizmat haqi — buyurtma summasining 3% dan. Xitoy kartasi, Alipay yoki xitoy tili kerak emas.',
+        'Sotib olish xizmati (выкуп) — bu siz 1688, Taobao yoki Alibabadan tovar havolasini yuborasiz, biz narxni Markaziy bank kursi boʻyicha dollarda hisoblab beramiz, sotuvchiga yuanda toʻlaymiz, tovarni Ivu (义乌) omborida qabul qilib tekshiramiz va yigʻma yuk bilan taxminan 15–25 kunda Toshkentga olib kelamiz. Xizmat haqi — buyurtma summasining 3% dan. Xitoy kartasi, Alipay yoki xitoy tili kerak emas.',
       facts: [
         { label: 'Komissiya, buyurtma summasidan', value: '3% dan' },
         { label: 'Buyurtmaning umumiy hajmi', value: '1 m³ dan' },
@@ -44,7 +44,7 @@ const content: ServiceContentSource = {
         heading: '1688 dan tovar olib berish qanday ishlaydi?',
         body: [
           'Xitoy saytlari faqat xitoy bank kartasi yoki Alipay bilan toʻlovni qabul qiladi, sotuvchilar faqat xitoy tilida yozadi, tovar esa faqat Xitoy ichidagi manzilga joʻnatiladi. Biz shu uch toʻsiqni olib tashlaymiz: toʻlaymiz, yozishamiz va Ivu omborining manzilini beramiz.',
-          'Sotib olish xizmati — faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar (1688, Taobao, Pinduoduo yoki Alibaba). Bitta dona yoki mayda buyurtmalarni olmaymiz. Bir necha tovarni, hatto turli sotuvchilardan boʻlsa ham, bitta buyurtmaga jamlash mumkin — hajmi birga hisoblanadi.',
+          'Sotib olish xizmati — faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar (1688, Taobao yoki Alibaba). Bitta dona yoki mayda buyurtmalarni olmaymiz. Bir necha tovarni, hatto turli sotuvchilardan boʻlsa ham, bitta buyurtmaga jamlash mumkin — hajmi birga hisoblanadi.',
         ],
         steps: [
           { title: 'Havolani yuborasiz', text: 'Telegramda tovar havolasi, rangi, oʻlchami va sonini yozasiz. Bir xabarda 1 ta ham, 50 ta ham havola boʻlishi mumkin; sayt ilovasidagi «ulashish» tugmasi yetarli.' },
@@ -81,7 +81,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Qaysi saytdan nima olgan maʼqul?',
         body: [
-          'Toʻrt sayt — toʻrt xil vazifa. Bir xil tovar 1688-da Taobaodagidan 20–40% arzon turadi, lekin 1688 ulgurji sayt va sotuvchi 2–10 donadan kam sotmaydi. Pinduoduo eng arzon, sifat esa eng notekis — tekshiruvsiz olmang.',
+          'Uch sayt — uch xil vazifa. Bir xil tovar 1688-da Taobaodagidan 20–40% arzon turadi, lekin 1688 ulgurji sayt va sotuvchi 2–10 donadan kam sotmaydi.',
         ],
         table: {
           caption: 'Xitoy saytlarini taqqoslash',
@@ -89,7 +89,6 @@ const content: ServiceContentSource = {
           rows: [
             ['1688.com', 'ulgurji: kiyim, poyabzal, aksessuar, uy-roʻzgʻor, ehtiyot qismlar', '2–10 dona (sotuvchiga qarab)', 'sotuvchi reytingi, «回头率» (qayta xarid foizi), zavod belgisi'],
             ['Taobao / Tmall', 'chakana, brend doʻkonlar, keng tanlov', '1 dona', 'Tmall — rasmiy doʻkonlar; Taobaoda sotuvchi reytingi va sharhlar'],
-            ['Pinduoduo', 'eng arzon mayda tovarlar', '1 dona', 'sifat turlicha; Ivuda tekshiruv va foto tavsiya etiladi'],
             ['Alibaba.com', 'eksport buyurtmalari, dollarda, katta partiya, shartnoma', '100–500 dona', 'Trade Assurance; narx FOB/EXW deb koʻrsatiladi'],
           ],
           note: 'Jadvaldagi minimum — sotuvchining oʻz sharti. Biz orqali buyurtma esa, sayt qaysi boʻlishidan qatʼi nazar, umumiy hajmi kamida 1 m³ boʻlishi kerak; bitta dona yoki mayda buyurtmalarni olmaymiz. Saytlar Xitoy ichidagi manzilga joʻnatadi — Ivu ombori manzilini buyurtmadan oldin beramiz.',
@@ -147,8 +146,8 @@ const content: ServiceContentSource = {
         a: 'Yoʻq. Sotuvchiga biz oʻz akkauntimizdan Alipay yoki WeChat Pay orqali yuanda toʻlaymiz va u bilan xitoy tilida yozishamiz. Xitoy tilini biladigan toʻrtta xodimimiz bor; ikkitasi HSK 6 sertifikatiga ega. Siz soʻmda toʻlaysiz va Telegramda oʻzbek yoki rus tilida yozasiz.',
       },
       {
-        q: 'Taobao va Pinduoduodan ham olib berasizmi?',
-        a: 'Ha: 1688, Taobao, Tmall, Pinduoduo va Alibaba — lekin faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtma tarkibida. Pinduoduo tovarini Ivu omborida 1 $/kg evaziga ochib tekshirishni tavsiya qilamiz — u yerda sifat notekis, qaytarish esa faqat Xitoy ichida ishlaydi.',
+        q: 'Taobao va Tmalldan ham olib berasizmi?',
+        a: 'Ha: 1688, Taobao, Tmall va Alibaba — lekin faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtma tarkibida.',
       },
       {
         q: 'Tovar necha kunda keladi?',
@@ -182,13 +181,13 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Выкуп товаров с 1688, Taobao и Alibaba — комиссия от 3%',
       description:
-        'Присылаете ссылку — мы считаем цену в долларах, платим продавцу в юанях, проверяем товар на складе в Иу и привозим в Ташкент. 1688, Taobao, Pinduoduo, Alibaba. Комиссия от 3%, оплата в сумах.',
+        'Присылаете ссылку — мы считаем цену в долларах, платим продавцу в юанях, проверяем товар на складе в Иу и привозим в Ташкент. 1688, Taobao, Alibaba. Комиссия от 3%, оплата в сумах.',
     },
     hero: {
       eyebrow: 'Услуга 05 — Выкуп',
       h1: 'Выкуп товаров с 1688, Taobao и Alibaba',
       intro:
-        'Выкуп — это когда вы присылаете ссылку на товар с 1688, Taobao, Pinduoduo или Alibaba, а мы считаем цену в долларах по курсу Центрального банка, платим продавцу в юанях, принимаем и проверяем товар на складе в Иу (义乌) и привозим его в Ташкент сборным грузом ориентировочно за 15–25 дней. Стоимость услуги — от 3% суммы заказа. Китайская карта, Alipay и знание китайского не нужны.',
+        'Выкуп — это когда вы присылаете ссылку на товар с 1688, Taobao или Alibaba, а мы считаем цену в долларах по курсу Центрального банка, платим продавцу в юанях, принимаем и проверяем товар на складе в Иу (义乌) и привозим его в Ташкент сборным грузом ориентировочно за 15–25 дней. Стоимость услуги — от 3% суммы заказа. Китайская карта, Alipay и знание китайского не нужны.',
       facts: [
         { label: 'Комиссия от суммы заказа', value: 'от 3%' },
         { label: 'Общий объём заказа', value: 'от 1 м³' },
@@ -201,7 +200,7 @@ const content: ServiceContentSource = {
         heading: 'Как работает выкуп?',
         body: [
           'Китайские площадки принимают оплату только с китайской карты или Alipay, продавцы пишут только по-китайски, а товар отправляют только на адрес внутри Китая. Мы убираем все три барьера: платим, переписываемся и даём адрес склада в Иу.',
-          'Выкуп — только для заказов общим объёмом от 1 м³, с любой площадки (1688, Taobao, Pinduoduo или Alibaba). Единичные и мелкие заказы не берём. Несколько товаров, даже от разных продавцов, можно объединить в один заказ — объём считается вместе.',
+          'Выкуп — только для заказов общим объёмом от 1 м³, с любой площадки (1688, Taobao или Alibaba). Единичные и мелкие заказы не берём. Несколько товаров, даже от разных продавцов, можно объединить в один заказ — объём считается вместе.',
         ],
         steps: [
           { title: 'Вы присылаете ссылку', text: 'В Telegram пишете ссылку на товар, цвет, размер и количество. В одном сообщении может быть и одна, и пятьдесят ссылок; достаточно кнопки «поделиться» в приложении площадки.' },
@@ -238,7 +237,7 @@ const content: ServiceContentSource = {
       {
         heading: 'На какой площадке что покупать?',
         body: [
-          'Четыре площадки — четыре разные задачи. Один и тот же товар на 1688 стоит на 20–40% дешевле, чем на Taobao, но 1688 — оптовая площадка, и продавец редко отпускает меньше 2–10 шт. Pinduoduo — самая дешёвая и самая неровная по качеству; без проверки не берите.',
+          'Три площадки — три разные задачи. Один и тот же товар на 1688 стоит на 20–40% дешевле, чем на Taobao, но 1688 — оптовая площадка, и продавец редко отпускает меньше 2–10 шт.',
         ],
         table: {
           caption: 'Сравнение китайских площадок',
@@ -246,7 +245,6 @@ const content: ServiceContentSource = {
           rows: [
             ['1688.com', 'опт: одежда, обувь, аксессуары, товары для дома, запчасти', '2–10 шт. (зависит от продавца)', 'рейтинг продавца, «回头率» (доля повторных покупок), отметка фабрики'],
             ['Taobao / Tmall', 'розница, брендовые магазины, широкий выбор', '1 шт.', 'Tmall — официальные магазины; на Taobao — рейтинг и отзывы'],
-            ['Pinduoduo', 'самые дешёвые мелкие товары', '1 шт.', 'качество разное; рекомендуем проверку и фото в Иу'],
             ['Alibaba.com', 'экспортные заказы, в долларах, крупные партии, договор', '100–500 шт.', 'Trade Assurance; цена указана как FOB/EXW'],
           ],
           note: 'Минимум в таблице — условие самого продавца. Заказ через нас с любой площадки — только общим объёмом от 1 м³; единичные и мелкие заказы не берём. Площадки отправляют только на адрес внутри Китая — адрес склада в Иу вы получаете до заказа.',
@@ -304,8 +302,8 @@ const content: ServiceContentSource = {
         a: 'Нет. Продавцу платим мы со своего аккаунта через Alipay или WeChat Pay в юанях и переписываемся с ним по-китайски. У нас четыре сотрудника, которые знают китайский язык; у двоих из них есть сертификат HSK 6. Вы платите в сумах и пишете нам в Telegram на русском или узбекском.',
       },
       {
-        q: 'Выкупаете ли с Taobao и Pinduoduo?',
-        a: 'Да: 1688, Taobao, Tmall, Pinduoduo и Alibaba — но только в составе заказа общим объёмом от 1 м³. Товар с Pinduoduo советуем вскрывать и проверять в Иу за 1 $/кг — качество там неровное, а возврат работает только внутри Китая.',
+        q: 'Выкупаете ли с Taobao и Tmall?',
+        a: 'Да: 1688, Taobao, Tmall и Alibaba — но только в составе заказа общим объёмом от 1 м³.',
       },
       {
         q: 'Сколько дней идёт товар?',
@@ -339,13 +337,13 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Buying agent for 1688, Taobao and Alibaba — commission from 3%',
       description:
-        'Send us a link — we quote in US dollars, pay the seller in yuan, check the goods at the Yiwu warehouse and deliver to Tashkent. 1688, Taobao, Pinduoduo, Alibaba. Commission from 3%, payment in UZS.',
+        'Send us a link — we quote in US dollars, pay the seller in yuan, check the goods at the Yiwu warehouse and deliver to Tashkent. 1688, Taobao, Alibaba. Commission from 3%, payment in UZS.',
     },
     hero: {
       eyebrow: 'Service 05 — Buying agent',
       h1: 'Buying from 1688, Taobao and Alibaba',
       intro:
-        'Our buying service works like this: you send a product link from 1688, Taobao, Pinduoduo or Alibaba; we quote the price in US dollars at the Central Bank rate, pay the seller in yuan, receive and check the goods at the Yiwu (义乌) warehouse and bring them to Tashkent by consolidated truck in roughly 15–25 days. The fee starts at 3% of the order value. No Chinese bank card, Alipay account or Chinese language needed.',
+        'Our buying service works like this: you send a product link from 1688, Taobao or Alibaba; we quote the price in US dollars at the Central Bank rate, pay the seller in yuan, receive and check the goods at the Yiwu (义乌) warehouse and bring them to Tashkent by consolidated truck in roughly 15–25 days. The fee starts at 3% of the order value. No Chinese bank card, Alipay account or Chinese language needed.',
       facts: [
         { label: 'Commission on order value', value: 'from 3%' },
         { label: 'Total order volume', value: 'from 1 m³' },
@@ -358,7 +356,7 @@ const content: ServiceContentSource = {
         heading: 'How does the buying service work?',
         body: [
           'Chinese marketplaces accept payment only from a Chinese bank card or Alipay, sellers write only in Chinese, and goods ship only to an address inside China. We remove all three barriers: we pay, we write, and we provide the Yiwu warehouse address.',
-          'The buying service takes only orders with a total volume of at least 1 m³, whichever platform they come from (1688, Taobao, Pinduoduo or Alibaba). We do not take single items or small orders. Several products, even from different sellers, can be combined into one order — their volume counts together.',
+          'The buying service takes only orders with a total volume of at least 1 m³, whichever platform they come from (1688, Taobao or Alibaba). We do not take single items or small orders. Several products, even from different sellers, can be combined into one order — their volume counts together.',
         ],
         steps: [
           { title: 'You send the link', text: 'On Telegram you send the product link, colour, size and quantity. One message can hold one link or fifty; the “share” button in the marketplace app is enough.' },
@@ -395,7 +393,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Which platform for what?',
         body: [
-          'Four platforms, four different jobs. The same item costs 20–40% less on 1688 than on Taobao, but 1688 is wholesale and sellers rarely ship fewer than 2–10 pieces. Pinduoduo is the cheapest and the most uneven in quality — never buy there without an inspection.',
+          'Three platforms, three different jobs. The same item costs 20–40% less on 1688 than on Taobao, but 1688 is wholesale and sellers rarely ship fewer than 2–10 pieces.',
         ],
         table: {
           caption: 'Comparing Chinese marketplaces',
@@ -403,7 +401,6 @@ const content: ServiceContentSource = {
           rows: [
             ['1688.com', 'wholesale: clothing, footwear, accessories, household goods, spare parts', '2–10 pcs (depends on seller)', 'seller rating, «回头率» (repeat-purchase rate), factory badge'],
             ['Taobao / Tmall', 'retail, brand stores, wide choice', '1 pc', 'Tmall = official stores; on Taobao check rating and reviews'],
-            ['Pinduoduo', 'cheapest small goods', '1 pc', 'quality varies; inspection and photos in Yiwu recommended'],
             ['Alibaba.com', 'export orders, in dollars, large batches, contract', '100–500 pcs', 'Trade Assurance; prices quoted FOB/EXW'],
           ],
           note: 'The minimum in the table is the seller’s own rule. An order through us, from any platform, must total at least 1 m³; we do not take single items or small orders. Marketplaces ship only to an address inside China — you receive the Yiwu warehouse address before ordering.',
@@ -461,8 +458,8 @@ const content: ServiceContentSource = {
         a: 'No. We pay the seller in yuan from our own account via Alipay or WeChat Pay and message them in Chinese. We have four employees who know Chinese; two of them hold an HSK 6 certificate. You pay in UZS and write to us on Telegram in Uzbek or Russian.',
       },
       {
-        q: 'Do you also buy from Taobao and Pinduoduo?',
-        a: 'Yes: 1688, Taobao, Tmall, Pinduoduo and Alibaba — but only as part of an order with a total volume of at least 1 m³. For Pinduoduo goods we recommend the $1/kg opened-box inspection in Yiwu — quality there is uneven and returns work only inside China.',
+        q: 'Do you also buy from Taobao and Tmall?',
+        a: 'Yes: 1688, Taobao, Tmall and Alibaba — but only as part of an order with a total volume of at least 1 m³.',
       },
       {
         q: 'How many days does it take?',

@@ -4,7 +4,7 @@ import type { ServiceContentSource } from './types';
  * Ulgurji (optom) sotib olish (wholesale) — long-form page content.
  * The page: buying goods wholesale in China on the client's order — from a factory or from a wholesale seller — and
  * bringing them to Tashkent. Its neighbours keep their own question: sourcing FINDS a supplier against a specification,
- * buying buys BY LINK on 1688 / Taobao / Pinduoduo / Alibaba.
+ * buying buys BY LINK on 1688 / Taobao / Alibaba.
  * The facts (owner, 2026-11-17 and 2026-11-18): the company has FOUR employees who know Chinese — three work in Tashkent and
  * one in Yiwu — with experience of purchasing in China, who work on buying from factories and buying wholesale from sellers;
  * TWO of them hold an official HSK 6 certificate (never "the four at HSK 6 level", never another level, never which holder
@@ -128,7 +128,7 @@ const content: ServiceContentSource = {
           head: ['Sizdagi holat', 'Xizmat'],
           rows: [
             ['Tovarni bilasiz, lekin uni kim ishlab chiqarishini bilmaysiz', 'Tovar va ishlab chiqaruvchi topish'],
-            ['1688, Taobao, Pinduoduo yoki Alibabadan tovar havolangiz bor', '1688 va Taobaodan sotib olish'],
+            ['1688, Taobao yoki Alibabadan tovar havolangiz bor', '1688 va Taobaodan sotib olish'],
             ['Ulgurji partiyani sotib olib, Toshkentga olib kelish kerak — zavoddan yoki ulgurji sotuvchidan, uni oʻzingiz topgan boʻlsangiz ham, biz topsak ham', 'Ulgurji (optom) sotib olish'],
           ],
           note: 'Qaysi xizmatni tanlamang, bitta menejer bilan bitta shartnoma asosida ishlaysiz. Tovar topish va 1688 hamda Taobaodan sotib olishda komissiya buyurtma summasining 3% dan (taxminiy, 2026-yil 8-sentabr), ulgurji xaridda esa buyurtma summasiga qarab 1–3% (2026-yil 18-noyabr).',
@@ -300,7 +300,7 @@ const content: ServiceContentSource = {
           head: ['Ваша ситуация', 'Услуга'],
           rows: [
             ['Вы знаете товар, но не знаете, кто его производит', 'Поиск товаров и производителей'],
-            ['У вас есть ссылка на товар с 1688, Taobao, Pinduoduo или Alibaba', 'Выкуп с 1688 и Taobao'],
+            ['У вас есть ссылка на товар с 1688, Taobao или Alibaba', 'Выкуп с 1688 и Taobao'],
             ['Вам нужно закупить оптовую партию — у фабрики или у оптового продавца, которых нашли вы или найдём мы, — и привезти её в Ташкент', 'Оптовые закупки в Китае'],
           ],
           note: 'Какую бы услугу вы ни выбрали, вы работаете с одним менеджером по одному договору. В услугах «Поиск товаров и производителей» и «Выкуп с 1688 и Taobao» комиссия — от 3% (ориентировочно, 8 сентября 2026 г.), а в оптовых закупках — 1–3% в зависимости от суммы заказа (18 ноября 2026 г.).',
@@ -472,7 +472,7 @@ const content: ServiceContentSource = {
           head: ['Your situation', 'The service'],
           rows: [
             ['You know the product but not who makes it', 'Product & supplier sourcing'],
-            ['You have a product link from 1688, Taobao, Pinduoduo or Alibaba', 'Buying from 1688 & Taobao'],
+            ['You have a product link from 1688, Taobao or Alibaba', 'Buying from 1688 & Taobao'],
             ['You want a wholesale batch bought — from a factory or a wholesale seller, one you found or one we find — and brought to Tashkent', 'Wholesale buying in China'],
           ],
           note: 'Whichever service you choose, you work with one manager under one contract. The commission starts at 3% for product sourcing and for buying from 1688 and Taobao (estimate, September 8, 2026); for wholesale buying it is 1–3%, by order value (November 18, 2026).',

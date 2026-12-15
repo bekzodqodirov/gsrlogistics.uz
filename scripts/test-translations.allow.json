@@ -59,9 +59,9 @@
     {
       "path": "src/data/services/zh/sourcing.content.ts:content.sections[2].table.rows[3][0]",
       "locale": "zh",
-      "source": "Taobao / Pinduoduo",
-      "value": "淘宝 / 拼多多",
-      "reason": "The platforms' own Chinese names (GLOSSARY §3), the names Chinese readers know them by; the paragraph above the table already says 淘宝和拼多多."
+      "source": "Taobao",
+      "value": "淘宝",
+      "reason": "The platform's own Chinese name (GLOSSARY §3), the name Chinese readers know it by; the paragraph above the table already says 淘宝是零售平台."
     },
     {
       "path": "src/data/services/zh/sourcing.content.ts:content.sections[2].table.rows[4][0]",
@@ -76,13 +76,6 @@
       "source": "Taobao / Tmall",
       "value": "淘宝 / 天猫",
       "reason": "The platforms' own Chinese names (GLOSSARY §3); the same table row's note already says 天猫为官方店铺；淘宝看卖家评分和评价. The site name Alibaba.com in the row below stays Latin."
-    },
-    {
-      "path": "src/data/services/zh/buying.content.ts:content.sections[2].table.rows[2][0]",
-      "locale": "zh",
-      "source": "Pinduoduo",
-      "value": "拼多多",
-      "reason": "The platform's own Chinese name (GLOSSARY §3); the paragraph above the table already says 拼多多最便宜."
     },
     {
       "path": "src/data/services/zh/cars.content.ts:content.hero.facts[1].value",

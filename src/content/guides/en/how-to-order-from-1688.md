@@ -15,7 +15,7 @@ faq:
   - q: "How long does a 1688 order take to reach Tashkent?"
     a: "By truck roughly 25–40 days: the seller ships in 1–3 days, the goods reach the Yiwu warehouse in 2–5 days, inspection and consolidation take 1–3 days, the road 15–25 days, customs 1–2 working days. By air 12–20 days. Made-to-order goods (with an MOQ) add 7–15 days."
   - q: "Which is cheaper, 1688 or Taobao?"
-    a: "1688 is cheaper — it is a wholesale market, and the price applies from a minimum lot of 10–50 pieces. Taobao is retail, 20–40% more expensive, but it also sells single pieces. Pinduoduo has the lowest retail prices, but quality and seller vetting are weaker. The GSR buying service, though, takes only orders with a total volume of at least 1 m³, whichever platform they come from: we do not take single items or small orders."
+    a: "1688 is cheaper — it is a wholesale market, and the price applies from a minimum lot of 10–50 pieces. Taobao is retail, 20–40% more expensive, but it also sells single pieces. The GSR buying service, though, takes only orders with a total volume of at least 1 m³, whichever platform they come from: we do not take single items or small orders."
 sources:
   - title: "1688.com — Alibaba Group’s wholesale marketplace for China’s domestic market"
     url: "https://www.1688.com/"
@@ -39,22 +39,22 @@ sources:
 
 1688 (1688.com) is Alibaba Group’s wholesale marketplace for China’s domestic market: factory prices, minimum order quantities (MOQ) from 2–100 pieces, Chinese language only and Chinese payment systems only. You cannot pay it from Uzbekistan directly, so orders go through an agent. GSR Logistics buys the goods for you — yuan at the Central Bank rate plus a commission from 3% — receives them at the Yiwu warehouse, inspects them and trucks them to Tashkent in 15–25 days. From order to Tashkent takes roughly 25–40 days in total.
 
-## What is 1688, and how is it different from Taobao and Pinduoduo?
+## What is 1688, and how is it different from Taobao?
 
 1688 is "the inside of Alibaba". Alibaba.com serves foreign buyers in English and dollars; 1688 serves Chinese shops and resellers: the same factories, but prices 20–40% lower because there is no export markup and no middleman.
 
-| Criterion | 1688 | Taobao | Pinduoduo |
-|---|---|---|---|
-| Who it is for | Wholesalers, shops, resellers | Retail buyers | Retail buyers, budget segment |
-| Price | Factory price, the lowest | 20–40% above 1688 | Below Taobao, quality varies |
-| Minimum order | 2–100 pcs (起批量), often tiered: 10 / 100 / 1,000 pcs | 1 pc | 1 pc |
-| Language | Chinese only | Chinese only | Chinese only |
-| Seller | Factory (工厂) or trading company | Shop or private seller | Small sellers |
-| Payment | Alipay, Chinese card, corporate account | Alipay, occasionally foreign Visa | Chinese systems only |
-| Delivery inside China | Usually paid (5–30 yuan), free on large lots | Mostly free | Free |
-| Good for | Lots, private label, marketplaces | Samples, small quantities | Cheap small items |
+| Criterion | 1688 | Taobao |
+|---|---|---|
+| Who it is for | Wholesalers, shops, resellers | Retail buyers |
+| Price | Factory price, the lowest | 20–40% above 1688 |
+| Minimum order | 2–100 pcs (起批量), often tiered: 10 / 100 / 1,000 pcs | 1 pc |
+| Language | Chinese only | Chinese only |
+| Seller | Factory (工厂) or trading company | Shop or private seller |
+| Payment | Alipay, Chinese card, corporate account | Alipay, occasionally foreign Visa |
+| Delivery inside China | Usually paid (5–30 yuan), free on large lots | Mostly free |
+| Good for | Lots, private label, marketplaces | Samples, small quantities |
 
-Bottom line: order the lot on 1688. Pinduoduo is only for cheap goods where quality matters little. The GSR buying service takes only orders with a total volume of at least 1 m³, whichever platform they come from (1688, Taobao, Pinduoduo or Alibaba). We do not take single items or small orders.
+Bottom line: order the lot on 1688. The GSR buying service takes only orders with a total volume of at least 1 m³, whichever platform they come from (1688, Taobao or Alibaba). We do not take single items or small orders.
 
 ## Account and app: what do you need?
 
@@ -109,13 +109,11 @@ One case costs about UZS 19,770 — before customs. *Estimate · Updated Decembe
 
 **Customs is separate.** 1,500 identical items are a commercial lot: it is cleared in the name of a legal entity or a sole proprietor, duty is paid by HS code plus 12% VAT, and a customs declaration (GTD) is issued — only then can the goods be sold legally on Uzum or in a shop. An order for personal use falls under the courier allowance of $200 per month; the excess is charged at 30% (minimum $3/kg), and from January 1, 2027 at 20% (minimum $2/kg). Your manager calculates this in advance — see [Customs clearance](/en/services/customs/) and the guide [Uzbekistan customs duties 2026](/en/guides/uzbekistan-customs-duties-2026/).
 
-## Taobao and Pinduoduo: what is different?
+## Taobao: what is different?
 
 **Taobao** is the retail market: goods from the same factories as 1688, but by the piece and at a higher price. It suits samples, small orders (5–20 pcs) and rare items. Seller chat (旺旺) works the same way as on 1688; delivery inside China is mostly free. Some shops accept a foreign Visa card, but the delivery address still has to be in China — that is, the receiving address.
 
-**Pinduoduo** has the lowest retail prices, often apparently below 1688. But the sellers are small, quality varies from lot to lot, returns are difficult, and goods that do not match the picture are common. It works for cheap small items (stationery, accessories, household goods); for a private label or a marketplace, 1688 is more reliable.
-
-On all three platforms GSR Logistics works the same way: link → quote → payment in UZS → purchase in yuan → Yiwu warehouse → Tashkent. The condition is the same too: the order’s total volume must be at least 1 m³ — we do not buy single items or small orders on Taobao or Pinduoduo either.
+On both platforms GSR Logistics works the same way: link → quote → payment in UZS → purchase in yuan → Yiwu warehouse → Tashkent. The condition is the same too: the order’s total volume must be at least 1 m³ — we do not buy single items or small orders on Taobao either.
 
 ## Common mistakes
 
