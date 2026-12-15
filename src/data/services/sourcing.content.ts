@@ -58,7 +58,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Zavoddan toʻgʻridan-toʻgʻri yoki 1688 orqali?',
         body: [
-          'Manbani tovar va miqdorga qarab tanlaymiz. 1688 — ulgurji bozor, u yerda ham zavodlar, ham vositachilar sotadi; toʻgʻridan-toʻgʻri zavod — katta va takrorlanadigan partiyalar uchun; Taobao va Pinduoduo — chakana savdo saytlari: sotuvchilar u yerda donalab ham sotadi, lekin biz orqali buyurtmaning umumiy hajmi kamida 1 m³ boʻlishi kerak. Quyidagi jadval asosiy farqlarni koʻrsatadi.',
+          'Manbani tovar va miqdorga qarab tanlaymiz. 1688 — ulgurji bozor, u yerda ham zavodlar, ham vositachilar sotadi; toʻgʻridan-toʻgʻri zavod — katta va takrorlanadigan partiyalar uchun; Taobao — chakana savdo sayti: sotuvchilar u yerda donalab ham sotadi, lekin biz orqali buyurtmaning umumiy hajmi kamida 1 m³ boʻlishi kerak. Quyidagi jadval asosiy farqlarni koʻrsatadi.',
         ],
         table: {
           caption: 'Tovar manbalarini taqqoslash',
@@ -67,7 +67,7 @@ const content: ServiceContentSource = {
             ['Zavod (ishlab chiqaruvchi)', 'oʻz brendi, doimiy partiyalar, texnik tovar', '300–1 000 dona yoki 1 model', 'eng past', 'shartnoma, namuna, zavod tekshiruvi shart'],
             ['1688 (ulgurji sayt)', 'doʻkon va marketpleys sotuvchilari', '2–50 dona', 'past', 'sotuvchi reytingi va qaytarish tarixi tekshiriladi'],
             ['Ivu Futian bozori', 'mayda tovarlar, aksessuar, oʻyinchoq, sovgʻa', '1 quti (odatda 100–500 dona)', 'past', 'tovarni joyida koʻrish mumkin'],
-            ['Taobao / Pinduoduo', 'chakana, keng tanlov', '1 dona', 'oʻrtacha', 'sifat turlicha — Ivuda tekshiruv tavsiya etiladi'],
+            ['Taobao', 'chakana, keng tanlov', '1 dona', 'oʻrtacha', 'sifat turlicha — Ivuda tekshiruv tavsiya etiladi'],
             ['Alibaba', 'eksport shartnomasi, USD toʻlov, katta partiya', '500 dona dan', 'oʻrtacha', 'Trade Assurance, ingliz tilida muloqot'],
           ],
           note: 'MOQ va narxlar tovar turiga qarab farq qiladi; jadvaldagi raqamlar — manbalarning oʻz odatiy diapazoni. Biz orqali buyurtmaning umumiy hajmi esa, manba qaysi boʻlishidan qatʼi nazar, kamida 1 m³ boʻlishi kerak: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi (markirovka) ostida yigʻiladi va birga hisoblanadi. Aniq taklifni soʻrovingizdan keyin beramiz.',
@@ -214,7 +214,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Напрямую с фабрики или через 1688?',
         body: [
-          'Источник выбираем под товар и объём. 1688 — оптовая площадка, где продают и фабрики, и посредники; прямая фабрика — для крупных и повторяющихся партий; Taobao и Pinduoduo — розничные площадки: продавцы там отпускают и поштучно, но заказ через нас должен быть общим объёмом от 1 м³. Основные отличия — в таблице.',
+          'Источник выбираем под товар и объём. 1688 — оптовая площадка, где продают и фабрики, и посредники; прямая фабрика — для крупных и повторяющихся партий; Taobao — розничная площадка: продавцы там отпускают и поштучно, но заказ через нас должен быть общим объёмом от 1 м³. Основные отличия — в таблице.',
         ],
         table: {
           caption: 'Сравнение источников товара',
@@ -223,7 +223,7 @@ const content: ServiceContentSource = {
             ['Фабрика (производитель)', 'свой бренд, регулярные партии, технический товар', '300–1 000 шт. или 1 модель', 'самая низкая', 'нужны договор, образец, проверка фабрики'],
             ['1688 (оптовая площадка)', 'магазины и продавцы маркетплейсов', '2–50 шт.', 'низкая', 'проверяем рейтинг продавца и историю возвратов'],
             ['Рынок Футянь в Иу', 'мелкий товар, аксессуары, игрушки, подарки', '1 коробка (обычно 100–500 шт.)', 'низкая', 'товар можно увидеть на месте'],
-            ['Taobao / Pinduoduo', 'розница, широкий выбор', '1 шт.', 'средняя', 'качество разное — рекомендуем проверку в Иу'],
+            ['Taobao', 'розница, широкий выбор', '1 шт.', 'средняя', 'качество разное — рекомендуем проверку в Иу'],
             ['Alibaba', 'экспортный контракт, оплата в USD, крупная партия', 'от 500 шт.', 'средняя', 'Trade Assurance, общение на английском'],
           ],
           note: 'MOQ и цены зависят от вида товара; цифры в таблице — обычные диапазоны самих источников. Общий объём заказа через нас — из любого источника — от 1 м³: места от разных продавцов собираются в пункте приёма в Иу под одним GS-кодом (маркировкой) и считаются вместе. Точное предложение подготовим после вашего запроса.',
@@ -370,7 +370,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Direct from the factory or via 1688?',
         body: [
-          'We choose the source to fit the product and the volume. 1688 is a wholesale marketplace where both factories and traders sell; a direct factory suits large, repeat orders; Taobao and Pinduoduo are retail sites where sellers also sell single pieces, but an order through us must still total at least 1 m³. The table shows the main differences.',
+          'We choose the source to fit the product and the volume. 1688 is a wholesale marketplace where both factories and traders sell; a direct factory suits large, repeat orders; Taobao is a retail site where sellers also sell single pieces, but an order through us must still total at least 1 m³. The table shows the main differences.',
         ],
         table: {
           caption: 'Comparing sourcing channels',
@@ -379,7 +379,7 @@ const content: ServiceContentSource = {
             ['Factory (manufacturer)', 'own brand, repeat batches, technical goods', '300–1,000 pcs or 1 model', 'lowest', 'contract, sample and factory check required'],
             ['1688 (wholesale marketplace)', 'shops and marketplace sellers', '2–50 pcs', 'low', 'we check seller rating and return history'],
             ['Futian market, Yiwu', 'small goods, accessories, toys, gifts', '1 carton (usually 100–500 pcs)', 'low', 'goods can be seen on the spot'],
-            ['Taobao / Pinduoduo', 'retail, wide choice', '1 pc', 'medium', 'quality varies — inspection in Yiwu recommended'],
+            ['Taobao', 'retail, wide choice', '1 pc', 'medium', 'quality varies — inspection in Yiwu recommended'],
             ['Alibaba', 'export contract, USD payment, large batch', 'from 500 pcs', 'medium', 'Trade Assurance, English-language communication'],
           ],
           note: 'MOQ and prices depend on the product; the figures are each source’s own typical ranges. An order through us, from any source, must total at least 1 m³: pieces from different sellers are gathered at the Yiwu receiving point under one GS code (shipping mark) and counted together. We prepare an exact offer after your request.',

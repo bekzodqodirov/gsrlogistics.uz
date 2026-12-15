@@ -15,7 +15,7 @@ faq:
   - q: "1688-dan buyurtma Toshkentga necha kunda keladi?"
     a: "Avto bilan taxminan 25–40 kun: sotuvchi 1–3 kunda joʻnatadi, Ivu omboriga 2–5 kunda yetadi, tekshiruv va konsolidatsiya 1–3 kun, yoʻl 15–25 kun, bojxona 1–2 ish kuni. Avia bilan 12–20 kun. Buyurtmaga tayyorlanadigan tovar (MOQ bilan) 7–15 kun qoʻshadi."
   - q: "1688 va Taobao qaysi biri arzon?"
-    a: "1688 arzon — bu ulgurji bozor, narx 10–50 donadan boshlanadigan minimal partiya uchun. Taobao — chakana, narx 20–40% yuqori, lekin 1 donadan ham sotadi. Pinduoduo eng arzon chakana narxlarni beradi, lekin sifat va sotuvchi tekshiruvi zaif. GSR orqali sotib olish esa — faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar: bitta dona yoki mayda buyurtmalarni olmaymiz."
+    a: "1688 arzon — bu ulgurji bozor, narx 10–50 donadan boshlanadigan minimal partiya uchun. Taobao — chakana, narx 20–40% yuqori, lekin 1 donadan ham sotadi. GSR orqali sotib olish esa — faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar: bitta dona yoki mayda buyurtmalarni olmaymiz."
 sources:
   - title: "1688.com — Alibaba guruhining Xitoy ichki ulgurji savdo maydonchasi"
     url: "https://www.1688.com/"
@@ -39,22 +39,22 @@ sources:
 
 1688 (1688.com) — bu Alibaba guruhining Xitoy ichki bozori uchun ulgurji savdo maydonchasi: zavod narxi, minimal partiya (MOQ) 2–100 dona, faqat xitoy tili va faqat Xitoy toʻlov tizimlari. Oʻzbekistondan unga toʻgʻridan-toʻgʻri toʻlab boʻlmaydi, shuning uchun buyurtma vositachi orqali beriladi. GSR Logistics tovarni siz uchun sotib oladi — yuan Markaziy bank kursi boʻyicha + 3% dan komissiya, — Ivu omborida qabul qiladi, tekshiradi va avto bilan 15–25 kunda Toshkentga yetkazadi. Buyurtmadan Toshkentgacha jami taxminan 25–40 kun.
 
-## 1688 nima va Taobao, Pinduoduodan farqi?
+## 1688 nima va Taobaodan farqi?
 
 1688 — «Alibabaning ichki tomoni». Alibaba.com xorijiy xaridorlar uchun ingliz tilida va dollarda ishlaydi, 1688 esa xitoylik doʻkon va sotuvchilar uchun: oʻsha zavodlar, lekin narx 20–40% past, chunki eksport ustamasi va vositachi yoʻq. Bu — Uzum, Instagram doʻkoni yoki Abu Sahiy rastasi uchun tovar olishning eng arzon manbai.
 
-| Mezon | 1688 | Taobao | Pinduoduo |
-|---|---|---|---|
-| Kim uchun | Ulgurji xaridor, doʻkon, reseller | Chakana xaridor | Chakana xaridor, arzon segment |
-| Narx | Zavod narxi, eng past | 1688-dan 20–40% yuqori | Taobaodan past, sifat beqaror |
-| Minimal partiya | 2–100 dona (起批量), koʻpincha narx pogʻonali: 10 / 100 / 1 000 dona | 1 dona | 1 dona |
-| Til | Faqat xitoy | Faqat xitoy | Faqat xitoy |
-| Sotuvchi | Zavod (工厂) yoki savdo kompaniyasi | Doʻkon, xususiy sotuvchi | Kichik sotuvchi |
-| Toʻlov | Alipay, xitoy karta, korporativ hisob | Alipay, baʼzan xorijiy Visa | Faqat xitoy tizimlari |
-| Xitoy ichida yetkazish | Odatda pullik (5–30 yuan), katta partiyada bepul | Koʻpincha bepul | Bepul |
-| Nimaga mos | Partiya uchun, brend yaratish, marketpleys | Namuna, kam sonli buyurtma | Arzon mayda tovarlar |
+| Mezon | 1688 | Taobao |
+|---|---|---|
+| Kim uchun | Ulgurji xaridor, doʻkon, reseller | Chakana xaridor |
+| Narx | Zavod narxi, eng past | 1688-dan 20–40% yuqori |
+| Minimal partiya | 2–100 dona (起批量), koʻpincha narx pogʻonali: 10 / 100 / 1 000 dona | 1 dona |
+| Til | Faqat xitoy | Faqat xitoy |
+| Sotuvchi | Zavod (工厂) yoki savdo kompaniyasi | Doʻkon, xususiy sotuvchi |
+| Toʻlov | Alipay, xitoy karta, korporativ hisob | Alipay, baʼzan xorijiy Visa |
+| Xitoy ichida yetkazish | Odatda pullik (5–30 yuan), katta partiyada bepul | Koʻpincha bepul |
+| Nimaga mos | Partiya uchun, brend yaratish, marketpleys | Namuna, kam sonli buyurtma |
 
-Xulosa: partiyani 1688-dan bering. Pinduoduo — faqat arzon, sifatga talab past tovarlar uchun. GSR orqali sotib olish xizmati esa faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar (1688, Taobao, Pinduoduo yoki Alibaba). Bitta dona yoki mayda buyurtmalarni olmaymiz.
+Xulosa: partiyani 1688-dan bering. GSR orqali sotib olish xizmati esa faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar (1688, Taobao yoki Alibaba). Bitta dona yoki mayda buyurtmalarni olmaymiz.
 
 ## Akkaunt va ilova: nima kerak?
 
@@ -110,13 +110,11 @@ Bitta gʻilof taxminan 19 770 soʻmga tushadi — bojxonasiz. *Taxminiy narx · 
 
 **Bojxona alohida.** 1 500 dona bir xil tovar — tijorat partiyasi: u yuridik shaxs yoki YaTT nomiga rasmiylashtiriladi, boj TN VED kodi boʻyicha va QQS 12% toʻlanadi, GTD beriladi — shundagina tovarni Uzumda yoki doʻkonda rasman sotish mumkin. Shaxsiy foydalanish uchun buyurtmada kuryer limiti 200 $/oy; undan oshgan qismidan 30% (kamida 3 $/kg), 2027-yil 1-yanvardan 20% (kamida 2 $/kg). Hisobni menejer oldindan beradi — [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/) va [Bojxona toʻlovlari 2026](/qollanma/bojxona-tolovlari-2026/).
 
-## Taobao va Pinduoduo: nimasi boshqacha?
+## Taobao: nimasi boshqacha?
 
 **Taobao** — chakana bozor, oʻsha 1688 zavodlarining tovari, lekin dona-dona va qimmatroq. Namuna olish, kam sonli (5–20 dona) buyurtma, noyob tovar uchun qulay. Sotuvchi bilan yozishish (旺旺 chat) 1688-dagidek ishlaydi; Xitoy ichida yetkazish koʻpincha bepul. Baʼzi doʻkonlar xorijiy Visa kartasini qabul qiladi, lekin yetkazish manzili baribir Xitoy ichida boʻlishi kerak — yaʼni qabul manzili.
 
-**Pinduoduo** — eng arzon chakana narx, koʻpincha 1688-dan ham past koʻrinadi. Lekin: sotuvchi mayda, sifat bir partiyadan boshqasiga farq qiladi, qaytarish murakkab, rasm bilan tovar mos kelmasligi tez-tez uchraydi. Arzon mayda tovarlar (kanselyariya, aksessuar, uy-roʻzgʻor) uchun boʻladi; brend yaratish va marketpleys uchun 1688 ishonchliroq.
-
-Uchala platformada ham GSR Logistics bir xil sxemada ishlaydi: havola → hisob → soʻmda toʻlov → yuanda xarid → Ivu ombori → Toshkent. Shart ham bir xil: buyurtmaning umumiy hajmi kamida 1 m³ boʻlishi kerak — Taobao yoki Pinduoduodan ham bitta dona yoki mayda buyurtmani sotib olmaymiz.
+Ikkala platformada ham GSR Logistics bir xil sxemada ishlaydi: havola → hisob → soʻmda toʻlov → yuanda xarid → Ivu ombori → Toshkent. Shart ham bir xil: buyurtmaning umumiy hajmi kamida 1 m³ boʻlishi kerak — Taobaodan ham bitta dona yoki mayda buyurtmani sotib olmaymiz.
 
 ## Koʻp uchraydigan xatolar
 
