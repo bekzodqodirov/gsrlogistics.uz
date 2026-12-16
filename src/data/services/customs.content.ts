@@ -34,6 +34,7 @@ const content: ServiceContentSource = {
         heading: 'Uchta yoʻl: kim import qiluvchi boʻladi?',
         body: [
           'Xitoydan yuk olib kelishda eng muhim savol — bojxona oldida kim import qiluvchi (deklarant) sifatida turadi. Shunga qarab toʻlovlar, hujjatlar va javobgarlik farq qiladi. Biz uchala variantda ham ishlaymiz va suhbat boshidayoq qaysi biri sizga mos kelishini aytamiz.',
+          'GSRning oʻz bojxona brokeri bor. 2- va 3-modelda deklaratsiyani (GTD) bojxonaga oʻz brokerimiz topshiradi — boshqa broker qidirishingiz va unga alohida toʻlashingiz shart emas. Hujjatlar, TN VED kodi va deklaratsiya uchun bitta kompaniya javob beradi.',
         ],
         table: {
           caption: 'Rasmiylashtiruvning uch modeli',
@@ -115,7 +116,7 @@ const content: ServiceContentSource = {
           { title: 'Tovar roʻyxatini yuborasiz', text: 'Nomi, soni, narxi, materiali va foto. Biz TN VED kodini tanlaymiz, boj, QQS va yigʻimni hisoblab, uchta model boʻyicha taqqoslab beramiz.' },
           { title: 'Modelni tanlaymiz', text: 'Shaxsiy foydalanish — posilka; doʻkon uchun — GSR shartnomasi yoki sizning shartnomangiz. Kerak boʻlsa, EEISVOda shartnoma roʻyxatdan oʻtishida yordam beramiz.' },
           { title: 'Hujjatlarni tayyorlaymiz', text: 'Yetkazib beruvchidan toʻgʻri invoys, qadoqlash roʻyxati va kelib chiqish sertifikatini olamiz; sertifikat va SES kerak boʻlsa, namunani oldindan yuboramiz.' },
-          { title: 'Deklaratsiya topshiriladi', text: 'Yuk Xorgosdan oʻtib Yallamaga kelganda elektron GTD topshiriladi, toʻlovlar hisob-varaq boʻyicha toʻlanadi.' },
+          { title: 'Deklaratsiya topshiriladi', text: 'Yuk Xorgosdan oʻtib Yallamaga kelganda elektron GTDni oʻz bojxona brokerimiz topshiradi, toʻlovlar hisob-varaq boʻyicha toʻlanadi.' },
           { title: 'Yuk chiqariladi', text: 'Bojxona yukni erkin muomalaga chiqaradi; siz GTD (3-model) yoki elektron hisob-faktura (2-model) olasiz. Yuk Toshkent omboriga keladi.' },
         ],
       },
@@ -147,6 +148,7 @@ const content: ServiceContentSource = {
       { q: 'Bojxona rasmiylashtiruvi necha kun oladi?', a: 'Hujjatlar toʻliq boʻlsa, Bojxona kodeksi boʻyicha yuk 1 ish kuni ichida chiqariladi; amalda Yallamada 2–5 kun ketadi, chunki navbat va tekshiruv boʻlishi mumkin. Dastlabki deklaratsiya vaqtni qisqartiradi va yigʻimni 20% kamaytiradi.' },
       { q: 'Bojxona toʻlovlarini kim va qachon toʻlaydi?', a: 'Import qiluvchi toʻlaydi: posilkada — siz, kuryer kvitansiyasi boʻyicha; GSR shartnomasida — biz, summa narxga kiradi; oʻz shartnomangizda — firmangiz, GTD boʻyicha yuk chiqarilishidan oldin. Summani har doim yuk joʻnatilishidan oldin hisoblab beramiz.' },
       { q: 'Yigʻma yuk narxiga bojxona kiradimi?', a: 'Ha, avto kargo tarifi kompaniya hujjatlari bilan rasmiylashtiruvni oʻz ichiga oladi. Oʻz shartnomangiz bilan import qilsangiz, boj va QQS alohida hisoblanadi — kalkulyator yoki menejer orqali oldindan bilib olasiz.' },
+      { q: 'Sizning oʻz bojxona brokeringiz bormi?', a: 'Ha, GSRning oʻz bojxona brokeri bor. GSR shartnomasi yoki sizning shartnomangiz boʻyicha rasmiylashtiruvda deklaratsiyani (GTD) bojxonaga oʻz brokerimiz topshiradi, shuning uchun boshqa brokerga alohida murojaat qilish va toʻlash shart emas. Oʻzbekiston orqali tranzit yukining tranzit deklaratsiyasini ham oʻz brokerimiz topshiradi.' },
     ],
     related: ['truck', 'transit', 'equipment'],
     guideKeys: ['customs-2026', 'prohibited-goods', 'shipping-from-china', 'glossary'],
@@ -182,6 +184,7 @@ const content: ServiceContentSource = {
         heading: 'Три схемы: кто выступает импортёром?',
         body: [
           'Главный вопрос при ввозе из Китая — кто стоит перед таможней в роли импортёра (декларанта). От этого зависят платежи, документы и ответственность. Мы работаем по всем трём схемам и в начале разговора говорим, какая подходит именно вам.',
+          'У GSR свой таможенный брокер. По схемам 2 и 3 декларацию (ГТД) подаёт в таможню наш собственный брокер — искать стороннего брокера и платить ему отдельно не нужно. За документы, код ТН ВЭД и декларацию отвечает одна компания.',
         ],
         table: {
           caption: 'Три модели оформления',
@@ -263,7 +266,7 @@ const content: ServiceContentSource = {
           { title: 'Вы присылаете список товаров', text: 'Наименование, количество, цена, материал и фото. Мы подбираем код ТН ВЭД, считаем пошлину, НДС и сбор и сравниваем три схемы.' },
           { title: 'Выбираем схему', text: 'Для личного пользования — посылка; для магазина — контракт GSR или ваш собственный. При необходимости помогаем зарегистрировать контракт в ЕЭИСВО.' },
           { title: 'Готовим документы', text: 'Получаем от поставщика правильный инвойс, упаковочный лист и сертификат происхождения; если нужны сертификат и СЭС, заранее отправляем образец.' },
-          { title: 'Подаём декларацию', text: 'Когда груз прошёл Хоргос и прибыл на Ялламу, подаётся электронная ГТД, платежи вносятся по счёту.' },
+          { title: 'Подаём декларацию', text: 'Когда груз прошёл Хоргос и прибыл на Ялламу, наш собственный таможенный брокер подаёт электронную ГТД, платежи вносятся по счёту.' },
           { title: 'Груз выпущен', text: 'Таможня выпускает товар в свободное обращение; вы получаете ГТД (схема 3) или электронный счёт-фактуру (схема 2). Груз приходит на склад в Ташкенте.' },
         ],
       },
@@ -295,6 +298,7 @@ const content: ServiceContentSource = {
       { q: 'Сколько дней занимает растаможка?', a: 'При полном пакете документов по Таможенному кодексу груз выпускается в течение 1 рабочего дня; на практике на посту Яллама уходит 2–5 дней из-за очереди и досмотра. Предварительная декларация сокращает срок и снижает сбор на 20%.' },
       { q: 'Кто и когда платит таможенные платежи?', a: 'Платит импортёр: при посылке — вы по квитанции курьера; по контракту GSR — мы, сумма входит в цену; по вашему контракту — ваша компания до выпуска груза по ГТД. Сумму мы всегда считаем до отправки груза.' },
       { q: 'Входит ли таможня в цену сборного груза?', a: 'Да, тариф авто карго включает оформление по документам компании. Если вы импортируете по собственному контракту, пошлина и НДС считаются отдельно — узнать их заранее можно в калькуляторе или у менеджера.' },
+      { q: 'У вас есть свой таможенный брокер?', a: 'Да, у GSR свой таможенный брокер. При оформлении по договору GSR или по вашему контракту декларацию (ГТД) подаёт в таможню наш собственный брокер, поэтому отдельно искать брокера и платить ему не нужно. Транзитную декларацию на грузы, которые идут через Узбекистан, тоже подаёт наш брокер.' },
     ],
     related: ['truck', 'transit', 'equipment'],
     guideKeys: ['customs-2026', 'prohibited-goods', 'shipping-from-china', 'glossary'],
@@ -330,6 +334,7 @@ const content: ServiceContentSource = {
         heading: 'Three models: who is the importer of record?',
         body: [
           'The key question when importing from China is who faces customs as the importer of record (the declarant). It determines the payments, the paperwork and the liability. We work under all three models and tell you at the start of the conversation which one fits your case.',
+          'GSR has its own customs broker. Under models 2 and 3 our own broker files the declaration (GTD) with customs — you do not need to find an outside broker or pay one separately. One company answers for the documents, the HS code and the declaration.',
         ],
         table: {
           caption: 'The three clearance models',
@@ -411,7 +416,7 @@ const content: ServiceContentSource = {
           { title: 'You send the product list', text: 'Name, quantity, price, material and photos. We pick the HS code, calculate duty, VAT and the fee, and compare the three models.' },
           { title: 'We choose the model', text: 'Personal use — a parcel; shop stock — GSR’s contract or your own. If needed, we help register the contract in EEISVO.' },
           { title: 'We prepare the documents', text: 'We obtain a correct invoice, packing list and certificate of origin from the supplier; if a certificate and SES are required, a sample is sent ahead.' },
-          { title: 'The declaration is filed', text: 'Once the cargo has passed Khorgos and reached the Yallama post, the electronic GTD is filed and payments are made against the invoice.' },
+          { title: 'The declaration is filed', text: 'Once the cargo has passed Khorgos and reached the Yallama post, our own customs broker files the electronic GTD and payments are made against the invoice.' },
           { title: 'The cargo is released', text: 'Customs releases the goods for free circulation; you receive the GTD (model 3) or an electronic invoice (model 2). The cargo arrives at the Tashkent warehouse.' },
         ],
       },
@@ -443,6 +448,7 @@ const content: ServiceContentSource = {
       { q: 'How many days does clearance take?', a: 'With a complete file the Customs Code requires release within 1 working day; in practice the Yallama post takes 2–5 days because of queues and inspection. A preliminary declaration shortens the wait and cuts the fee by 20%.' },
       { q: 'Who pays the customs payments, and when?', a: 'The importer of record: for a parcel — you, against the courier’s receipt; under GSR’s contract — we do, and the amount is built into the price; under your own contract — your company, before release against the GTD. We always calculate the amount before the cargo ships.' },
       { q: 'Is customs included in the consolidated-cargo price?', a: 'Yes, the truck-cargo rate includes clearance under the company’s documents. If you import under your own contract, duty and VAT are calculated separately — you can find them out in advance in the calculator or from your manager.' },
+      { q: 'Do you have your own customs broker?', a: 'Yes, GSR has its own customs broker. When cargo is cleared under GSR’s contract or under your own contract, our own broker files the declaration (GTD) with customs, so you do not need to hire and pay a separate broker. Our broker also files the transit declaration for cargo crossing Uzbekistan.' },
     ],
     related: ['truck', 'transit', 'equipment'],
     guideKeys: ['customs-2026', 'prohibited-goods', 'shipping-from-china', 'glossary'],
