@@ -84,10 +84,11 @@ const airRows = [
   { label: p.air.rows.battery, value: p.air.truckOnly, muted: true },
   { label: p.air.rows.liquid, value: p.air.truckOnly, muted: true },
 ];
-/* The table form repeats a "$" sign on both ends ("2 800 $–5 500 $"); zh/fa write their currency word once. */
+/* A container without a published price (tariffs.json null) reads "on request". The table form repeats a "$" sign on both ends ("2 800 $–5 500 $"); zh/fa write their currency word once. */
+const containerPrice = (r: number[] | null) => (r ? fmtUsdRange(r[0], r[1], lang, { each: true }) : b.onRequest);
 const railRows = [
-  { label: p.rail.c20, value: fmtUsdRange(T.rail.container20ft[0], T.rail.container20ft[1], lang, { each: true }) },
-  { label: p.rail.c40, value: fmtUsdRange(T.rail.container40ft[0], T.rail.container40ft[1], lang, { each: true }) },
+  { label: p.rail.c20, value: containerPrice(T.rail.container20ft) },
+  { label: p.rail.c40, value: containerPrice(T.rail.container40ft) },
 ];
 const extrasRows = [
   { label: p.inclusions.extras.photo, value: `${usd(T.extras.photoReportUsd)}${sep(lang)}${p.inclusions.perReceipt}` },
@@ -110,12 +111,14 @@ const fromAfter = fromPosition(lang) === 'after';
 const tilePrefix = fromAfter ? '' : c.strings.from;
 const tileValue = (v: number, unit: string) => (unit.trimStart().startsWith(usdMark(lang)) ? n(v) : usd(v));
 const tileUnit = (unit: string) => (fromAfter && !unit.includes(c.strings.from) ? withFrom(unit, lang, c.strings.from) : unit);
-const tile = (label: string, v: number, unit: string, days: number[]) => ({ label, value: tileValue(v, unit), unit: tileUnit(unit), sub: fmtRange(days[0], days[1], b.units.days, lang) });
+const tile = (label: string, v: number, unit: string, days: number[]) => ({ label, prefix: tilePrefix, words: false, value: tileValue(v, unit), unit: tileUnit(unit), sub: fmtRange(days[0], days[1], b.units.days, lang) });
 const tiles = [
   tile(p.tiles.truck, truckFrom, p.tiles.fromM3, T.truck.days),
   tile(p.tiles.air, airFrom, p.tiles.fromKg, T.air.days),
   tile(p.tiles.lcl, T.truck.perKgAboveDensity, p.tiles.fromKg, T.truck.days),
-  tile(p.tiles.rail, T.rail.container20ft[0], p.tiles.fromContainer, T.rail.days),
+  T.rail.container20ft
+    ? tile(p.tiles.rail, T.rail.container20ft[0], p.tiles.fromContainer, T.rail.days)
+    : { ...tile(p.tiles.rail, 0, '', T.rail.days), prefix: '', value: b.onRequest, unit: '', words: true },
 ];
 
 /* ---------- Worked examples (computed) ---------- */
@@ -179,7 +182,7 @@ const tgLead = leadAttrs('cargo', 'narx', pricingLabel);
         <ul class="tiles" role="list">
           {tiles.map((x) => (
             <li class="tile">
-              <p class="tile-value">{tilePrefix && <span class="num-prefix">{tilePrefix}</span>}<span class="tnum">{x.value}</span>{x.unit && <span class="num-unit">{x.unit}</span>}</p>
+              <p class:list={['tile-value', x.words && 'tile-words']}>{x.prefix && <span class="num-prefix">{x.prefix}</span>}<span class="tnum">{x.value}</span>{x.unit && <span class="num-unit">{x.unit}</span>}</p>
               <p class="tile-label">{x.label}</p>
               <p class="caption tile-sub tnum">{c.strings.approx} {x.sub}</p>
             </li>
@@ -377,6 +380,7 @@ const tgLead = leadAttrs('cargo', 'narx', pricingLabel);
   .tile { padding-block: 24px 20px; padding-inline: 0 24px; display: grid; gap: 6px; min-width: 0; }
   .tile + .tile { border-inline-start: 1px solid var(--border-soft); padding-inline-start: 24px; }
   .tile-value { display: flex; align-items: baseline; flex-wrap: wrap; font-size: clamp(1.75rem, 2vw + 1rem, 2.5rem); line-height: 1; font-weight: 700; letter-spacing: -0.03em; color: var(--fg); }
+  .tile-words { font-size: clamp(1.25rem, 1vw + 0.9rem, 1.625rem); line-height: 1.2; letter-spacing: -0.02em; align-content: end; }
   .num-prefix { font-size: var(--text-small); font-weight: 500; letter-spacing: 0; color: var(--muted); margin-inline-end: 6px; }
   .tile-label { font-size: var(--text-small); font-weight: 500; color: var(--fg-2); }
   .tile-sub { margin-top: -2px; }
