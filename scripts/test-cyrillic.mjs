@@ -596,6 +596,7 @@ const PUBLISHED_SLUGS = {
     qollanma: 'қўлланма',
     maxfiylik: 'махфийлик',
     ishlarimiz: 'ишларимиз',
+    'kompaniyalar-uchun': 'компаниялар-учун',
   },
   service: {
     'avto-kargo': 'авто-карго',
