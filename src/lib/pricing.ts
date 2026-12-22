@@ -36,7 +36,8 @@ export interface Tariffs {
   };
   /** Second truck origin, Kashgar: its own density rates; days null until the owner gives them. */
   truckKashgar: { lclPerM3ByDensity: DensityBand[]; perKgAboveDensity: number; days: number[] | null };
-  rail: { container20ft: number[]; container40ft: number[]; days: number[] };
+  /** Container prices: [from, to] in USD, or null while the owner quotes them only on request. */
+  rail: { container20ft: number[] | null; container40ft: number[] | null; days: number[] };
   extras: { photoReportUsd: number; repackPerKg: number; inspectionPerKg: number; insurancePct: number; sourcingCommissionPct: number; freeStorageDaysChina: number; freeStorageDaysTashkent: number; wholesale: { updated: string; commissionPct: number[]; tierUpToUsd: number[]; minOrderUsd: number } };
   regions: { toBranchFree: boolean; doorDeliverySom: number[]; tashkentDoorFreeFromKg: number };
 }
@@ -60,7 +61,7 @@ export function tariffsForOrigin(t: Tariffs, origin: Origin = 'yiwu'): Tariffs {
 export type Category = 'standard' | 'brand' | 'commercial' | 'battery' | 'liquid';
 export type Container = '20ft' | '40ft';
 export type RuleCode = 'air-per-kg' | 'truck-lcl' | 'truck-per-kg' | 'rail-20ft' | 'rail-40ft';
-export type NoteCode = 'volumetric-applied' | 'min-kg-applied' | 'no-volume' | 'switched-to-truck' | 'range';
+export type NoteCode = 'volumetric-applied' | 'min-kg-applied' | 'no-volume' | 'switched-to-truck' | 'range' | 'on-request';
 
 export interface Dims { l: number; w: number; h: number } // centimetres
 export interface CargoInput { kg: number; dims?: Dims; m3?: number; category?: Category }
@@ -78,6 +79,8 @@ export interface Estimate {
   /** null when the transit time is not published (a truck origin without days). */
   days: [number, number] | null;
   notes: NoteCode[];
+  /** No published price (container prices, tariffs.json null): `rate` and `total` are 0 and must not be printed. */
+  onRequest?: boolean;
   category?: Category;
   actualKg?: number;
   volumetricKg?: number;
@@ -203,8 +206,10 @@ export function estimateTruck(input: CargoInput, t: Tariffs): Estimate {
 
 export function estimateRail(container: Container, t: Tariffs): Estimate {
   const range = container === '40ft' ? t.rail.container40ft : t.rail.container20ft;
+  const rule: RuleCode = container === '40ft' ? 'rail-40ft' : 'rail-20ft';
+  if (!range) return { mode: 'rail', rule, rate: 0, unit: 'container', total: 0, onRequest: true, days: pair(t.rail.days), notes: ['on-request'], container };
   const [lo, hi] = pair(range);
-  return { mode: 'rail', rule: container === '40ft' ? 'rail-40ft' : 'rail-20ft', rate: lo, unit: 'container', total: lo, totalMax: hi, days: pair(t.rail.days), notes: ['range'], container };
+  return { mode: 'rail', rule, rate: lo, unit: 'container', total: lo, totalMax: hi, days: pair(t.rail.days), notes: ['range'], container };
 }
 
 export interface EstimateInput extends CargoInput { mode: Mode; container?: Container }
@@ -230,6 +235,8 @@ export interface BreakdownStrings {
   units: { kg: string; m3: string; cm: string; kgm3: string; perKg: string; perM3: string; days: string; container: string };
   labels: { chargeable: string; density: string; rule: string; rate: string; days: string; volumetric: string; volume: string; total: string; totalSom: string; range: string };
   approx: string;
+  /** Stands in for a price that is only quoted on request. */
+  onRequest: string;
   containers: Record<Container, string>;
 }
 
@@ -257,15 +264,15 @@ export function formatBreakdown(e: Estimate, lang: Locale, s: BreakdownStrings, 
   // (s.units.perKg, perM3) carry their own leading "/".
   const usdRange = (lo: number, hi: number) => fmtUsdRange(lo, hi, lang);
   const somRange = (lo: number, hi: number) => fmtSomRange(lo, hi, lang);
-  const rateStr = e.unit === 'kg' ? `${usd(e.rate)}${s.units.perKg}` : e.unit === 'm3' ? `${usd(e.rate)}${s.units.perM3}` : usdRange(e.rate, e.totalMax ?? e.rate);
+  const rateStr = e.onRequest ? s.onRequest : e.unit === 'kg' ? `${usd(e.rate)}${s.units.perKg}` : e.unit === 'm3' ? `${usd(e.rate)}${s.units.perM3}` : usdRange(e.rate, e.totalMax ?? e.rate);
   const vars = {
     rate: rateStr, density: n(e.densityKgM3 ?? 0, 0), kg: n(e.chargeableKg ?? 0), m3: n(e.chargeableM3 ?? e.m3 ?? 0, 2),
     minKg: n(t.air.minKg), minM3: n(t.truck.minM3), volumetric: n(e.volumetricKg ?? 0), divisor: n(e.mode === 'air' ? t.air.volumetricDivisor : t.truck.volumetricDivisor, 0),
     perKgDensity: n(t.truck.perKgFromDensityKgM3, 0), perKgRate: usd(t.truck.perKgAboveDensity),
     category: s.categories[e.category ?? 'standard'], container: s.containers[e.container ?? '20ft'],
   };
-  const total = e.totalMax ? usdRange(e.total, e.totalMax) : `≈ ${usd(e.total)}`;
-  const totalSom = e.totalMax ? somRange(e.total * t.usdToSom, e.totalMax * t.usdToSom) : `≈ ${fmtSom(e.total * t.usdToSom, lang)}`;
+  const total = e.onRequest ? s.onRequest : e.totalMax ? usdRange(e.total, e.totalMax) : `≈ ${usd(e.total)}`;
+  const totalSom = e.onRequest ? '' : e.totalMax ? somRange(e.total * t.usdToSom, e.totalMax * t.usdToSom) : `≈ ${fmtSom(e.total * t.usdToSom, lang)}`;
   const days = e.days ? fmtRange(e.days[0], e.days[1], s.units.days, lang) : '';
   const rows: Breakdown['rows'] = [];
   if (e.mode !== 'rail') {
@@ -276,7 +283,7 @@ export function formatBreakdown(e: Estimate, lang: Locale, s: BreakdownStrings, 
   } else {
     rows.push({ label: s.labels.range, value: s.containers[e.container ?? '20ft'] });
   }
-  rows.push({ label: s.labels.rate, value: rateStr });
+  if (!e.onRequest) rows.push({ label: s.labels.rate, value: rateStr });
   if (days) rows.push({ label: s.labels.days, value: `${s.approx} ${days}` });
   return {
     total, totalSom, days, rate: rateStr,

@@ -1,0 +1,154 @@
+---
+/**
+ * Request form of the "for companies" page. The site stores nothing and sends nothing by itself: "Telegram" hands
+ * one summary line to the chat flow of ContactPicker.astro (the "gsr:lead" event, cargo team, topic
+ * "kompaniya"), and "e-mail" opens the visitor's own mail program with the same answers, for those who
+ * need to attach a file. Any country's phone number is accepted; nine bare digits are read as Uzbek.
+ * Without JS the form is a GET to the company's Telegram chat, like LeadForm.astro. Props: { lang }.
+ */
+import { pick, langMeta, type Locale } from '@/i18n/config';
+import { contact } from '@/i18n/contact';
+import { companies } from '@/i18n/companies';
+import { pagePath } from '@/i18n/routes';
+import { site, telegramChat } from '@/lib/site';
+import Icon from '@/components/ui/Icon.astro';
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = pick(lang, companies).form;
+const f = pick(lang, contact).form;
+const textDir = langMeta[lang].dir === 'rtl' ? 'auto' : undefined;
+const [consentBefore, consentAfter] = f.consent.split('{link}');
+const cfg = JSON.stringify({
+  email: site.email,
+  subject: t.emailSubject,
+  labels: { company: t.company, tin: t.tin.replace(/\s*[（(].*$/, ''), name: f.draft.name, phone: f.draft.phone, volume: t.volume, text: t.cargo },
+  errors: { company: t.errCompany, name: f.errors.name, phone: t.errPhone, text: f.errors.cargo, consent: f.errors.consent },
+});
+---
+<form class="company-form" id="sorov" method="get" action={telegramChat()} data-company-form data-lang={lang} data-cfg={cfg} aria-labelledby="cf-title">
+  <div class="head">
+    <h2 id="cf-title" class="h2">{t.title}</h2>
+    <p class="lead">{t.lead}</p>
+  </div>
+  <div class="fields">
+    <div class="field">
+      <label for="cf-company">{t.company}</label>
+      <input class="input" id="cf-company" name="company" type="text" autocomplete="organization" required maxlength="60" dir={textDir} aria-describedby="cf-company-err" />
+      <p class="err" id="cf-company-err" hidden></p>
+    </div>
+    <div class="field">
+      <label for="cf-tin">{t.tin}</label>
+      <input class="input tnum" id="cf-tin" name="tin" type="text" inputmode="numeric" maxlength="20" dir={textDir} />
+    </div>
+    <div class="field">
+      <label for="cf-name">{f.name}</label>
+      <input class="input" id="cf-name" name="name" type="text" autocomplete="name" required maxlength="40" dir={textDir} aria-describedby="cf-name-err" />
+      <p class="err" id="cf-name-err" hidden></p>
+    </div>
+    <div class="field">
+      <label for="cf-phone">{f.phone}</label>
+      <input class="input tnum" id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required maxlength="24" aria-describedby="cf-phone-err" />
+      <p class="err" id="cf-phone-err" hidden></p>
+    </div>
+    <div class="field wide">
+      <label for="cf-volume">{t.volume}</label>
+      <select class="select" id="cf-volume" name="volume">
+        <option value="">{f.routePlaceholder}</option>
+        {t.volumes.map((v) => <option value={v}>{v}</option>)}
+      </select>
+    </div>
+    <div class="field wide">
+      <label for="cf-text">{t.cargo}</label>
+      <textarea class="textarea" id="cf-text" name="text" rows="4" required maxlength="140" dir={textDir} aria-describedby="cf-text-hint cf-text-err"></textarea>
+      <p class="hint" id="cf-text-hint">{t.cargoHint}</p>
+      <p class="err" id="cf-text-err" hidden></p>
+    </div>
+    <div class="field wide">
+      <label class="checkbox" for="cf-consent">
+        <input id="cf-consent" name="consent" type="checkbox" value="yes" required aria-describedby="cf-consent-err" />
+        <span>{consentBefore}<a href={pagePath(lang, 'privacy')} class="consent-link">{f.consentLink}</a>{consentAfter}</span>
+      </label>
+      <p class="err" id="cf-consent-err" hidden></p>
+    </div>
+    <div class="actions wide">
+      <button type="submit" class="btn btn-primary"><Icon name="telegram" size={18} />{f.submit}</button>
+      <a class="btn btn-secondary" href={`mailto:${site.email}?subject=${encodeURIComponent(t.emailSubject)}`} data-email><Icon name="mail" size={18} />{t.email}</a>
+    </div>
+    <noscript><p class="hint wide">{f.noJs}</p></noscript>
+  </div>
+</form>
+
+<style>
+  .company-form { display: grid; gap: 24px; }
+  .lead { margin-top: 12px; color: var(--muted); max-width: 62ch; text-wrap: pretty; }
+  .fields { display: grid; gap: 18px; }
+  .err { font-size: var(--text-small); color: #d93025; }
+  .company-form :global([aria-invalid='true']) { border-color: #d93025; }
+  :global([dir='rtl']) .company-form input[type='tel'] { text-align: right; }
+  .checkbox { cursor: pointer; }
+  .consent-link { text-decoration: underline; text-underline-offset: 3px; color: var(--fg); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  @media (max-width: 599px) { .actions :global(.btn) { width: 100%; } }
+  @media (min-width: 900px) { .fields { grid-template-columns: 1fr 1fr; align-items: start; } .wide { grid-column: 1 / -1; } }
+</style>
+
+<script>
+  import { colon, sep, toAsciiDigits } from '@/lib/format';
+  import type { Locale } from '@/i18n/config';
+
+  type Key = 'company' | 'tin' | 'name' | 'phone' | 'volume' | 'text';
+  interface Cfg { email: string; subject: string; labels: Record<Key, string>; errors: Record<string, string> }
+  interface LeadEventDetail { team: string; topic?: string; summary: string; trigger?: HTMLElement; handled?: boolean }
+
+  document.querySelectorAll<HTMLFormElement>('form[data-company-form]').forEach((form) => {
+    const cfg = JSON.parse(form.dataset.cfg || '{}') as Cfg;
+    const lang = (form.dataset.lang || 'uz') as Locale;
+    const el = (k: string) => form.elements.namedItem(k) as HTMLInputElement;
+    const val = (k: string) => el(k).value.replace(/\s+/g, ' ').trim();
+    /** One unbroken "+…" run: digits stay in order in an RTL message too. */
+    const phone = () => {
+      const raw = toAsciiDigits(el('phone').value).trim();
+      const d = raw.replace(/\D/g, '');
+      if (raw.startsWith('+')) return `+${d}`;
+      if (d.startsWith('00')) return `+${d.slice(2)}`;
+      return d.length === 9 ? `+998${d}` : `+${d}`;
+    };
+    const keys: Key[] = ['company', 'tin', 'name', 'phone', 'volume', 'text'];
+    const answer = (k: Key) => (k === 'phone' ? phone() : val(k));
+
+    form.noValidate = true;
+    const validate = () => {
+      let first: HTMLElement | undefined;
+      const check = (k: string, ok: boolean) => {
+        const box = form.querySelector<HTMLElement>(`#cf-${k}-err`)!;
+        box.textContent = ok ? '' : cfg.errors[k];
+        box.hidden = ok;
+        if (ok) el(k).removeAttribute('aria-invalid');
+        else { el(k).setAttribute('aria-invalid', 'true'); first ??= el(k); }
+      };
+      check('company', val('company').length >= 2);
+      check('name', val('name').length >= 2);
+      check('phone', /^\+[1-9]\d{8,14}$/.test(phone()));
+      check('text', val('text').length >= 5);
+      check('consent', el('consent').checked);
+      first?.focus();
+      return !first;
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!validate()) return;
+      const summary = keys.map(answer).filter(Boolean).join(sep(lang));
+      const detail: LeadEventDetail = { team: 'cargo', topic: 'kompaniya', summary, trigger: form.querySelector<HTMLElement>('[type="submit"]')! };
+      document.dispatchEvent(new CustomEvent('gsr:lead', { detail }));
+      if (!detail.handled) location.assign(`${form.action}?text=${encodeURIComponent(summary)}`);
+    });
+
+    // The mail link always opens; what has been typed so far goes into the draft.
+    form.querySelector<HTMLAnchorElement>('[data-email]')!.addEventListener('click', (e) => {
+      const body = keys.filter((k) => val(k)).map((k) => `${cfg.labels[k]}${colon(lang)}${answer(k)}`).join('\r\n');
+      (e.currentTarget as HTMLAnchorElement).href = `mailto:${cfg.email}?subject=${encodeURIComponent(cfg.subject)}&body=${encodeURIComponent(body)}`;
+    });
+  });
+</script>

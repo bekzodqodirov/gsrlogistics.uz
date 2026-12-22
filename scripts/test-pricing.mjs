@@ -136,11 +136,15 @@ test('example 6b: under 1 m³ the truck refuses, at 1 m³ it prices', () => {
   near(estimateAir({ kg: 0.3 }, tariffs).total, 0.5 * tariffs.air.perKg.standard, 'air minimum');
 });
 
-// 7. Rail
+// 7. Rail. PRICED: the same tariffs with container prices filled in, for the range formats
+const PRICED = { ...tariffs, rail: { ...tariffs.rail, container20ft: [2800, 5500], container40ft: [5200, 6800] } };
 test('example 7: 20ft / 40ft konteyner', () => {
   const a = estimateRail('20ft', tariffs);
-  assert.equal(a.total, tariffs.rail.container20ft[0]);
-  assert.equal(a.totalMax, tariffs.rail.container20ft[1]);
+  // owner, 2026-12-22: container prices keep changing, so the site prints none — "on request" instead
+  assert.deepEqual([tariffs.rail.container20ft, tariffs.rail.container40ft], [null, null]);
+  assert.deepEqual([a.rule, a.onRequest, a.notes, a.days], ['rail-20ft', true, ['on-request'], tariffs.rail.days]);
+  const p = estimateRail('20ft', PRICED);
+  assert.deepEqual([p.total, p.totalMax, p.onRequest, p.notes], [2800, 5500, undefined, ['range']]);
   const b = estimate({ mode: 'rail', kg: 0, container: '40ft' }, tariffs);
   assert.equal(b.rule, 'rail-40ft');
 });
@@ -163,10 +167,10 @@ test('formatBreakdown uz/en', () => {
     modes: { air: 'Avia', truck: 'Avto', rail: 'Temir yoʻl' },
     categories: { standard: 'Oddiy', brand: 'Brend', commercial: 'Seriya', battery: 'Batareyali', liquid: 'Suyuqlik' },
     rules: { 'air-per-kg': 'Avia · {category} · {rate}', 'truck-lcl': 'Zichlik {density} kg/m³ → m³ boʻyicha · {rate}', 'truck-per-kg': 'Zichlik {density} kg/m³ ≥ {perKgDensity} → kg boʻyicha · {rate}', 'rail-20ft': '20ft · {rate}', 'rail-40ft': '40ft · {rate}' },
-    notes: { 'volumetric-applied': 'Hajmiy vazn {volumetric} kg', 'min-kg-applied': 'Minimal {minKg} kg', 'no-volume': 'Hajm kiritilmagan', 'switched-to-truck': 'Avtoga oʻtkazildi', range: 'Oraliq' },
+    notes: { 'volumetric-applied': 'Hajmiy vazn {volumetric} kg', 'min-kg-applied': 'Minimal {minKg} kg', 'no-volume': 'Hajm kiritilmagan', 'switched-to-truck': 'Avtoga oʻtkazildi', range: 'Oraliq', 'on-request': 'Narx soʻrov boʻyicha.' },
     units: { kg: 'kg', m3: 'm³', cm: 'sm', kgm3: 'kg/m³', perKg: '/kg', perM3: '/m³', days: 'kun', container: 'konteyner' },
     labels: { chargeable: 'Hisoblangan vazn', density: 'Zichlik', rule: 'Qoida', rate: 'Tarif', days: 'Muddat', volumetric: 'Hajmiy vazn', volume: 'Hajm', total: 'Jami', totalSom: 'Soʻmda', range: 'Konteyner' },
-    approx: 'taxminan', containers: { '20ft': '20 fut', '40ft': '40 fut' },
+    approx: 'taxminan', onRequest: 'soʻrov boʻyicha', containers: { '20ft': '20 fut', '40ft': '40 fut' },
   };
   const uz = formatBreakdown(estimateTruck({ kg: 300, m3: 1.2 }, tariffs), 'uz', s, tariffs);
   assert.equal(uz.total.replace(/\s/g, ' '), '≈ 240 $');
@@ -175,10 +179,13 @@ test('formatBreakdown uz/en', () => {
   const en = formatBreakdown(estimateAir({ kg: 0.3 }, tariffs), 'en', s, tariffs);
   assert.equal(en.total, '≈ $4.50');
   assert.equal(en.rate, '$9/kg');
-  const rail = formatBreakdown(estimateRail('20ft', tariffs), 'uz', s, tariffs);
+  const rail = formatBreakdown(estimateRail('20ft', PRICED), 'uz', s, PRICED);
   assert.equal(rail.total.replace(/\s/g, ' '), '2 800–5 500 $');
   assert.ok(/soʻm$/.test(rail.totalSom) && rail.totalSom.split('soʻm').length === 2, 'som range prints the unit once');
-  assert.equal(formatBreakdown(estimateRail('20ft', tariffs), 'en', s, tariffs).total, '$2,800–5,500');
+  assert.equal(formatBreakdown(estimateRail('20ft', PRICED), 'en', s, PRICED).total, '$2,800–5,500');
+  const asked = formatBreakdown(estimateRail('20ft', tariffs), 'uz', s, tariffs);
+  assert.deepEqual([asked.total, asked.totalSom, asked.rate], [s.onRequest, '', s.onRequest]);
+  assert.ok(!/[$]|NaN/.test(JSON.stringify(asked)), 'no price, not even a zero');
 });
 
 // 10. Currency / plural / "from" formatting
@@ -432,7 +439,7 @@ test('formatBreakdown zh/fa', () => {
   };
   const zh = { ...base, units: { kg: 'kg', m3: 'm³', cm: 'cm', kgm3: 'kg/m³', perKg: '/kg', perM3: '/m³', days: '天', container: '集装箱' }, approx: '约' };
   const fa = { ...base, units: { kg: 'کیلوگرم', m3: 'متر\u00a0مکعب', cm: 'سانتی‌متر', kgm3: 'کیلوگرم بر\u00a0متر\u00a0مکعب', perKg: '/کیلوگرم', perM3: '/متر\u00a0مکعب', days: 'روز', container: 'کانتینر' }, approx: 'حدود' };
-  const truck = estimateTruck({ kg: 300, m3: 1.2 }, tariffs), air = estimateAir({ kg: 0.3 }, tariffs), rail = estimateRail('20ft', tariffs);
+  const truck = estimateTruck({ kg: 300, m3: 1.2 }, tariffs), air = estimateAir({ kg: 0.3 }, tariffs), rail = estimateRail('20ft', PRICED);
   const z = formatBreakdown(truck, 'zh', zh, tariffs);
   assert.equal(z.total, '≈ 240 美元');
   assert.equal(z.totalSom, '≈ 2,832,000 苏姆');
