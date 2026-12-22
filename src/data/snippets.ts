@@ -51,9 +51,9 @@ const snippets: Record<string, Entry> = {
     en: s('China to Tashkent cargo rates {year}: per m³ and kg', 'Cargo rates from China to Tashkent: consolidated truck from {truck}/m³, air from {air}/kg. The density table, what the price includes and how to pay.'),
   },
   calculator: {
-    uz: s('Kargo kalkulyatori: Xitoydan yuk narxi', 'Xitoydan Toshkentga yuk narxini hisoblang: vazn, hajm va tovar turini kiriting — avto, avia yoki konteyner uchun taxminiy narx va muddat chiqadi.'),
-    ru: s('Калькулятор карго: цена доставки из Китая', 'Рассчитайте доставку из Китая в Ташкент: укажите вес, объём и тип товара — получите примерную цену и срок для авто, авиа или контейнера.'),
-    en: s('Cargo calculator: China to Tashkent', 'Work out the cost of shipping from China to Tashkent: enter weight, volume and goods to get an estimate by truck, air or container, with timing.'),
+    uz: s('Kargo kalkulyatori: Xitoydan yuk narxi', 'Xitoydan Toshkentga yuk narxini hisoblang: vazn, hajm va tovar turini kiriting — avto yoki avia uchun taxminiy narx va muddat chiqadi.'),
+    ru: s('Калькулятор карго: цена доставки из Китая', 'Рассчитайте доставку из Китая в Ташкент: укажите вес, объём и тип товара — получите примерную цену и срок для авто или авиа.'),
+    en: s('Cargo calculator: China to Tashkent', 'Work out the cost of shipping from China to Tashkent: enter weight, volume and goods to get an estimate by truck or air, with timing.'),
   },
   tracking: {
     uz: s('Yukni kuzatish: Xitoydan kelayotgan yuk qayerda', 'Har bir qutingizga QR kod yopishtiriladi va har bosqichda skanerlanadi. Yukingiz qayerdaligini Telegram botda istalgan vaqtda koʻring.'),
