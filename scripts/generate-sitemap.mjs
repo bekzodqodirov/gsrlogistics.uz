@@ -14,7 +14,6 @@ const dist = process.argv[2] || 'dist';
 /** Every locale's home page ('/', '/ru/', '/kirill/', '/zh/', …), from the shared locale table. */
 const HOMES = new Set(LOCALE_CODES.map(homePath));
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : e.name === 'index.html' ? [path.join(d, e.name)] : []);
-const today = new Date().toISOString().slice(0, 10);
 const entries = [];
 for (const f of walk(dist)) {
   const html = fs.readFileSync(f, 'utf8');
@@ -22,7 +21,9 @@ for (const f of walk(dist)) {
   const canonical = (html.match(/<link rel="canonical" href="([^"]+)"/) || [])[1];
   if (!canonical) continue;
   const alts = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => ({ lang: m[1], href: m[2] }));
-  const mod = (html.match(/property="article:modified_time" content="([^"]+)"/) || [])[1] || today;
+  const mod = (html.match(/property="article:modified_time" content="([^"]+)"/) || [])[1];
+  // No date is better than the build date: a lastmod that moves on every deploy teaches Google to ignore all of them.
+  if (!mod) { console.error(`sitemap: ${canonical} declares no article:modified_time — pass dateModified to <Base>`); process.exit(1); }
   // Priority is judged on the DECODED path: the Cyrillic slugs arrive percent-encoded, so a regex
   // over the raw canonical would score every /kirill/ page 0.7 — the Cyrillic home included.
   const p = decodeURIComponent(new URL(canonical).pathname);
