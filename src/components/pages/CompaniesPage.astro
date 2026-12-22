@@ -1,0 +1,107 @@
+---
+/** /kompaniyalar-uchun/ — the offer, paperwork, first steps and request form for large B2B clients. Props: { lang }. */
+import { pick, type Locale } from '@/i18n/config';
+import { common } from '@/i18n/common';
+import { companies } from '@/i18n/companies';
+import { itemPath } from '@/i18n/routes';
+import { services, type ServiceKey } from '@/data/services';
+import { site, phoneUrl } from '@/lib/site';
+import { fmtDigits, fmtInt } from '@/lib/format';
+import Base from '@/layouts/Base.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import Eyebrow from '@/components/ui/Eyebrow.astro';
+import Button from '@/components/ui/Button.astro';
+import CompanyForm from '@/components/CompanyForm.astro';
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = pick(lang, companies);
+const c = pick(lang, common);
+const breadcrumbs = [{ name: c.breadcrumbHome, key: 'home' as const }, { name: t.navLabel, key: 'companies' as const }];
+/** The service page behind each offer card, in the order of `offer` in i18n/companies.ts. */
+const offerServices: ServiceKey[] = ['rail', 'truck', 'equipment', 'transit'];
+const offerHref = offerServices.map((key) => itemPath(lang, 'services', services.find((s) => s.key === key)!.slug));
+const { min, max } = site.containersPerMonth;
+const factValues = [`${min}–${max}`, `${site.clients}+`, `${site.foundingYear}`];
+---
+<Base lang={lang} title={t.seoTitle} description={t.seoDescription} pageKey="companies" breadcrumbs={breadcrumbs} dateModified="2026-12-22">
+  <article class="page">
+    <header class="hero">
+      <div class="container">
+        <Breadcrumbs lang={lang} items={[{ name: t.navLabel }]} />
+        <Eyebrow class="eyebrow-gap">{t.eyebrow}</Eyebrow>
+        <h1 class="display-2 measure-head">{t.h1}</h1>
+        <p class="intro answer">{t.intro}</p>
+        <div class="cluster hero-actions">
+          <Button href="#sorov" variant="primary">{t.form.title}</Button>
+          <Button href={phoneUrl} variant="secondary" icon="phone">{c.cta.call}</Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="facts-wrap">
+      <div class="container">
+        <ul class="facts" role="list">
+          {factValues.map((v, i) => (
+            <li><p class="fact-value tnum">{fmtDigits(v, lang)}</p><p class="caption">{t.facts[i]}</p></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <section class="section-sm">
+      <div class="container">
+        <h2 class="h2 mb">{t.offerHeading}</h2>
+        <ul class="offer" role="list">
+          {t.offer.map((o, i) => <li class="card item"><h3 class="h4"><a class="link" href={offerHref[i]}>{o.title}</a></h3><p class="fg2">{o.text}</p></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container two">
+        <div><h2 class="h2">{t.docsHeading}</h2><p class="muted docs-intro">{t.docsIntro}</p></div>
+        <ul class="docs" role="list">{t.docs.map((d) => <li>{d}</li>)}</ul>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <h2 class="h2 mb">{t.stepsHeading}</h2>
+        <ol class="steps" role="list">
+          {t.steps.map((s, i) => <li class="card item"><span class="idx tnum">{fmtInt(i + 1, lang, 2)}</span><h3 class="h4">{s.title}</h3><p class="fg2">{s.text}</p></li>)}
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-wrap"><CompanyForm lang={lang} /></div>
+    </section>
+  </article>
+</Base>
+<style>
+  .hero { padding-top: clamp(24px, 3vw, 40px); padding-bottom: clamp(24px, 4vw, 48px); }
+  .hero :global(.breadcrumbs-nav) { margin-bottom: clamp(24px, 4vw, 48px); }
+  .hero :global(.eyebrow-gap) { margin-bottom: 16px; }
+  .answer { margin-top: 20px; max-width: 62ch; }
+  .hero-actions { margin-top: 28px; }
+  .facts-wrap { background: var(--bg-3); border-block: 1px solid var(--border-soft); }
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding-block: 24px 20px; }
+  .facts li { display: grid; gap: 8px; align-content: start; min-width: 0; }
+  .fact-value { font-size: clamp(1.375rem, 1.6vw + 0.9rem, 2.25rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; color: var(--fg); }
+  @media (max-width: 599px) { .facts { gap: 14px; } }
+  .mb { margin-bottom: 28px; }
+  .offer { display: grid; gap: 16px; }
+  @media (min-width: 700px) { .offer { grid-template-columns: 1fr 1fr; } }
+  .item { display: grid; gap: 10px; align-content: start; }
+  .fg2 { color: var(--fg-2); text-wrap: pretty; }
+  .two { display: grid; gap: 24px; }
+  .docs-intro { margin-top: 12px; max-width: 40ch; }
+  @media (min-width: 900px) { .two { grid-template-columns: 5fr 7fr; gap: 48px; } }
+  .docs li { padding-block: 16px; border-top: 1px solid var(--border-soft); color: var(--fg-2); text-wrap: pretty; }
+  .docs li:last-child { border-bottom: 1px solid var(--border-soft); }
+  .steps { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+  .idx { font-size: var(--text-small); font-weight: 600; color: var(--fg); }
+  .steps li:first-child .idx { color: var(--accent-text); }
+  .form-wrap { max-width: var(--container-text); scroll-margin-top: 96px; }
+</style>

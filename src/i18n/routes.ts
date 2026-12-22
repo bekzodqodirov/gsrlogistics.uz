@@ -34,6 +34,8 @@ export const routeSlugs = {
   privacy: { uz: 'maxfiylik', ru: 'konfidencialnost', en: 'privacy', uzc: 'махфийлик', zh: 'privacy', fa: 'privacy' },
   // "Ishlarimizdan lavhalar" — the video and photo blocks (src/content/works/). `Ishlarimiz` → `Ишларимиз`.
   works: { uz: 'ishlarimiz', ru: 'nashi-raboty', en: 'our-work', uzc: 'ишларимиз', zh: 'our-work', fa: 'our-work' },
+  // Large B2B clients. `Kompaniyalar uchun` → `Компаниялар учун`.
+  companies: { uz: 'kompaniyalar-uchun', ru: 'dlya-kompaniy', en: 'for-companies', uzc: 'компаниялар-учун', zh: 'for-companies', fa: 'for-companies' },
 } as const satisfies Record<string, Localized<string>>;
 
 export type PageKey = keyof typeof routeSlugs;
