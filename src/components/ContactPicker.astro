@@ -127,10 +127,12 @@ const cfg = JSON.stringify({ endpoint: site.leadAssign, company: site.telegramCo
 </dialog>
 
 <script>
-  import { assign, isDirect, warm, type AssignConfig, type LeadTeam } from '@/lib/lead-client';
+  import { assign, isDirect, rememberSource, warm, type AssignConfig, type LeadTeam } from '@/lib/lead-client';
 
   interface LeadEventDetail { team: LeadTeam; topic?: string; summary: string; trigger?: HTMLElement; handled?: boolean }
   const dlg = document.getElementById('lead-picker') as HTMLDialogElement | null;
+
+  rememberSource();
 
   if (dlg && typeof dlg.showModal === 'function') {
     const cfg = JSON.parse(dlg.dataset.assign || '{}') as AssignConfig;

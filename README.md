@@ -61,6 +61,8 @@ Qaysi menejer boʻshroq ekanini **GSR tizimi** (`gsrwms.uz`) biladi. Sayt har bi
    ```
 4. Mijoz xabarni yuboradi va tizim oʻsha menejerga lidni oʻzi ochadi. Sayt hech narsani saqlamaydi va mijozga oʻzi yozmaydi.
 
+**Mijoz qayerdan keldi.** Instagram bio, reklama yoki kanaldagi havolaga `?utm_source=instagram` (yoki `facebook`, `telegram`, `google`, `yandex`, `olx`) qoʻshilsa, xabar oxirida «• Instagram» chiqadi va menejer manbani koʻradi. Boshqa qiymatlar eʼtiborga olinmaydi (`src/lib/lead-client.ts` → `leadSource`).
+
 Tizim javob bermasa (hali deploy qilinmagan, ishlamayapti, 1,5 soniyadan koʻp kutdi, cheklovdan oshdi) mijoz **kompaniya akkauntiga** (`@bekzodkodirov556`) oʻsha kodli xabar bilan tushadi, xato koʻrsatilmaydi.
 
 **Xarid soʻrovlari — toʻgʻridan-toʻgʻri** (egasi, 2026-11-18: «buyerlik zaproslar … @sarvar_715ag … shu accountga kelib tushsin», «Har doim Sarvarga»). `buying` jamoasining har bir soʻrovi — tovar topish, 1688/Taobaoʼdan sotib olish, ulgurji xarid, uskunalar importi, avtomobil importi sahifalaridagi tugmalar va soʻrovnomadagi «tovar sotib olish» javobi — GSR tizimiga soʻrov yubormaydi: Telegram darhol `@sarvar_715ag` akkauntida ochiladi. Xabar oʻsha-oʻsha: birinchi qatorda kod, ostida qisqa mazmun. JavaScriptsiz havolalar ham shu akkauntga olib boradi. Shu beshta sahifada xarid boʻlimining telefoni ham chiqadi: «Xarid boʻlimi: +998 93 580 92 92». Yuk va umumiy savollar avvalgidek GSR tizimidan, keyin kompaniya akkauntidan oʻtadi. GSR tizimida `buying` uchun mavzu (masalan, `xitoydan-optom`) roʻyxatdan oʻtkazish endi shart emas.
