@@ -15,7 +15,7 @@ faq:
   - q: "How long does a 1688 order take to reach Tashkent?"
     a: "By truck roughly 25–40 days: the seller ships in 1–3 days, the goods reach the Yiwu warehouse in 2–5 days, inspection and consolidation take 1–3 days, the road 15–25 days, customs 1–2 working days. By air 12–20 days. Made-to-order goods (with an MOQ) add 7–15 days."
   - q: "Which is cheaper, 1688 or Taobao?"
-    a: "1688 is cheaper — it is a wholesale market, and the price applies from a minimum lot of 10–50 pieces. Taobao is retail, 20–40% more expensive, but it also sells single pieces. The GSR buying service, though, takes only orders with a total volume of at least 1 m³, whichever platform they come from: we do not take single items or small orders."
+    a: "1688 is cheaper — it is a wholesale market, and the price applies from a minimum lot of 10–50 pieces. Taobao is retail, 20–40% more expensive, but it also sells single pieces. The GSR buying service, though, takes only orders with a total volume of at least 3 m³, whichever platform they come from: we do not take single items or small orders."
 sources:
   - title: "1688.com — Alibaba Group’s wholesale marketplace for China’s domestic market"
     url: "https://www.1688.com/"
@@ -54,7 +54,7 @@ sources:
 | Delivery inside China | Usually paid (5–30 yuan), free on large lots | Mostly free |
 | Good for | Lots, private label, marketplaces | Samples, small quantities |
 
-Bottom line: order the lot on 1688. The GSR buying service takes only orders with a total volume of at least 1 m³, whichever platform they come from (1688, Taobao or Alibaba). We do not take single items or small orders.
+Bottom line: order the lot on 1688. The GSR buying service takes only orders with a total volume of at least 3 m³, whichever platform they come from (1688, Taobao or Alibaba). We do not take single items or small orders.
 
 ## Account and app: what do you need?
 
@@ -88,32 +88,32 @@ Service terms are on the [Buying from 1688 / Taobao / Alibaba](/en/services/buyi
 
 ## How the price adds up: a worked example
 
-Order: 1,500 phone cases, 1688 price for 100+ pcs — 10 yuan.
+Order: 4,500 phone cases, 1688 price for 100+ pcs — 10 yuan.
 
 | Item | Calculation | Amount |
 |---|---|---|
-| Goods | 1,500 × 10 yuan | 15,000 yuan |
+| Goods | 4,500 × 10 yuan | 45,000 yuan |
 | Delivery inside China (seller → Yiwu) | seller’s rate | 60 yuan |
-| Commission 3% | 15,060 × 0.03 | 451.8 yuan |
-| Total in yuan | | 15,511.8 yuan |
-| In UZS (Central Bank rate 1,756.72 on September 8, 2026) | 15,511.8 × 1,756.72 | ≈ UZS 27,250,000 |
-| Freight, truck: 200 kg, 1 m³ → density 200 kg/m³ → $180/m³ | 1 × $180 | $180 |
+| Commission 3% | 45,060 × 0.03 | 1,351.8 yuan |
+| Total in yuan | | 46,411.8 yuan |
+| In UZS (Central Bank rate 1,756.72 on September 8, 2026) | 46,411.8 × 1,756.72 | ≈ UZS 81,530,000 |
+| Freight, truck: 600 kg, 3 m³ → density 200 kg/m³ → $180/m³ | 3 × $180 | $540 |
 | Photo report | | $1 |
-| Insurance 1% (declared value ≈ $2,310) | | ≈ $23.10 |
-| Freight total (UZS 11,800 per $) | ≈ $204.10 | ≈ UZS 2,408,000 |
-| **Total to the Tashkent warehouse** | | **≈ UZS 29,658,000** |
+| Insurance 1% (declared value ≈ $6,910) | | ≈ $69.10 |
+| Freight total (UZS 11,800 per $) | ≈ $610.10 | ≈ UZS 7,199,000 |
+| **Total to the Tashkent warehouse** | | **≈ UZS 88,729,000** |
 
-One case costs about UZS 19,770 — before customs. *Estimate · Updated December 10, 2026.*
+One case costs about UZS 19,720 — before customs. *Estimate · Updated December 10, 2026.*
 
-**Truck cargo is charged by volume.** The density of the shipment picks the rate: density = weight (kg) ÷ volume (m³). Light cargo starts at $130 per m³ (up to 100 kg/m³) and the rate climbs as the load gets denser — the top volumetric band starts at 701 kg/m³ and costs $340 per m³; at 1,000 kg/m³ and above the price switches to $0.55 per kg instead. That is why the same 200 kg costs $180 in 1 m³ but 2.5 × $130 = $325 in loosely packed cartons that take up 2.5 m³ (density 80 kg/m³) — tight packing saves money directly. Consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller. The 1 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code.
+**Truck cargo is charged by volume.** The density of the shipment picks the rate: density = weight (kg) ÷ volume (m³). Light cargo starts at $130 per m³ (up to 100 kg/m³) and the rate climbs as the load gets denser — the top volumetric band starts at 701 kg/m³ and costs $340 per m³; at 1,000 kg/m³ and above the price switches to $0.55 per kg instead. That is why the same 600 kg costs $540 in 3 m³ but 7.5 × $130 = $975 in loosely packed cartons that take up 7.5 m³ (density 80 kg/m³) — tight packing saves money directly. Consolidated truck cargo is accepted from 3 m³ — we do not carry anything smaller. The 3 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code.
 
-**Customs is separate.** 1,500 identical items are a commercial lot: it is cleared in the name of a legal entity or a sole proprietor, duty is paid by HS code plus 12% VAT, and a customs declaration (GTD) is issued — only then can the goods be sold legally on Uzum or in a shop. An order for personal use falls under the courier allowance of $200 per month; the excess is charged at 30% (minimum $3/kg), and from January 1, 2027 at 20% (minimum $2/kg). Your manager calculates this in advance — see [Customs clearance](/en/services/customs/) and the guide [Uzbekistan customs duties 2026](/en/guides/uzbekistan-customs-duties-2026/).
+**Customs is separate.** 4,500 identical items are a commercial lot: it is cleared in the name of a legal entity or a sole proprietor, duty is paid by HS code plus 12% VAT, and a customs declaration (GTD) is issued — only then can the goods be sold legally on Uzum or in a shop. An order for personal use falls under the courier allowance of $200 per month; the excess is charged at 30% (minimum $3/kg), and from January 1, 2027 at 20% (minimum $2/kg). Your manager calculates this in advance — see [Customs clearance](/en/services/customs/) and the guide [Uzbekistan customs duties 2026](/en/guides/uzbekistan-customs-duties-2026/).
 
 ## Taobao: what is different?
 
 **Taobao** is the retail market: goods from the same factories as 1688, but by the piece and at a higher price. It suits samples, small orders (5–20 pcs) and rare items. Seller chat (旺旺) works the same way as on 1688; delivery inside China is mostly free. Some shops accept a foreign Visa card, but the delivery address still has to be in China — that is, the receiving address.
 
-On both platforms GSR Logistics works the same way: link → quote → payment in UZS → purchase in yuan → Yiwu warehouse → Tashkent. The condition is the same too: the order’s total volume must be at least 1 m³ — we do not buy single items or small orders on Taobao either.
+On both platforms GSR Logistics works the same way: link → quote → payment in UZS → purchase in yuan → Yiwu warehouse → Tashkent. The condition is the same too: the order’s total volume must be at least 3 m³ — we do not buy single items or small orders on Taobao either.
 
 ## Common mistakes
 
@@ -123,7 +123,7 @@ On both platforms GSR Logistics works the same way: link → quote → payment i
 4. **Entering your own address.** 1688 does not deliver to Uzbekistan; the address is the receiving point your manager gives you, plus your GS code. The seller must write the GS code on every carton before dispatch: without it there is no way to tell whose cartons they are.
 5. **Planning battery goods by air.** Power banks, wireless earbuds, electronic toys — truck only. Plan the timeline accordingly.
 6. **Goods with brand logos.** Copies of Nike, Apple or Disney are seized at customs with no compensation. Ask for the unbranded (无标) version.
-7. **A big lot without a sample.** The first time, take 20–50 pieces of a new item rather than 1,000 and see the quality yourself. Through GSR, though, an order needs a total volume of at least 1 m³ — if necessary, add those 20–50 pieces to one order with other goods.
+7. **A big lot without a sample.** The first time, take 20–50 pieces of a new item rather than 1,000 and see the quality yourself. Through GSR, though, an order needs a total volume of at least 3 m³ — if necessary, add those 20–50 pieces to one order with other goods.
 8. **Paying outside the platform.** If the seller offers "cheaper via WeChat", decline: you lose the platform’s protection.
 9. **Ignoring the yuan rate.** An agent’s "no commission" offer often hides a 5–8% markup in the exchange rate. Ask for the rate and its date on the quote.
 

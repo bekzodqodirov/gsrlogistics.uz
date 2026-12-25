@@ -13,7 +13,7 @@ import type { ServiceContentSource } from './types';
  * factory for an additional fee, agreed separately. Machine tools, construction materials and any other goods are bought —
  * except clothing and medicines (and counterfeit or prohibited goods). Nothing more is said of them: no numbers of purchases
  * or clients, no partner factories, no promise. The terms (owner, 2026-11-18; tariffs.json extras.wholesale): commission 3%
- * of the order value up to $10,000, 2% up to $100,000 and 1% above; at least $3,000 in goods; an order of at least 1 m³;
+ * of the order value up to $10,000, 2% up to $100,000 and 1% above; at least $3,000 in goods; an order of at least 3 m³;
  * payment in the currency the client chooses, the yuan rate agreed with the client on the day of payment, the payment
  * stages of a factory order agreed with the factory, the sample and shipping inside China agreed for each order; the
  * freight of a wholesale batch is quoted for that batch and includes the standard receiving at the Yiwu warehouse and the
@@ -57,7 +57,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Kimga mos emas',
-          text: 'Ulgurji xarid xizmati orqali kiyim-kechak va dori-darmon sotib olinmaydi; xizmat bitta dona tovar uchun ham, tovar qiymati 3 000 $ dan kam yoki umumiy hajmi 1 m³ dan kam buyurtma uchun ham emas. GSR Logistics kontrafakt (soxta brend) tovarni qidirmaydi va tashimaydi — u Oʻzbekiston bojxonasida musodara qilinadi. GSR Logistics taqiqlangan tovarlar roʻyxatidagi mahsulotlarni ham sotib olmaydi.',
+          text: 'Ulgurji xarid xizmati orqali kiyim-kechak va dori-darmon sotib olinmaydi; xizmat bitta dona tovar uchun ham, tovar qiymati 3 000 $ dan kam yoki umumiy hajmi 3 m³ dan kam buyurtma uchun ham emas. GSR Logistics kontrafakt (soxta brend) tovarni qidirmaydi va tashimaydi — u Oʻzbekiston bojxonasida musodara qilinadi. GSR Logistics taqiqlangan tovarlar roʻyxatidagi mahsulotlarni ham sotib olmaydi.',
           tone: 'warn',
         },
       },
@@ -154,7 +154,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Optom bozorlardagi va 1688-dagi sotuvchilardan ham olib berasizmi?',
-        a: 'Ha. Sotuvchilardan ulgurji (optom) sotib olish — ulgurji xaridning ikki yoʻlidan ikkinchisi: GSR Logistics tovarni 1688-dagi ulgurji sotuvchilardan va ulgurji bozorlardagi (masalan, Ivu Futian bozoridagi) sotuvchilardan sotib oladi. Bir necha sotuvchidan kelgan tovar Ivudagi qabul punktida bitta GS kodi (markirovka) ostida yigʻiladi va 1 m³ minimum uchun birga hisoblanadi.',
+        a: 'Ha. Sotuvchilardan ulgurji (optom) sotib olish — ulgurji xaridning ikki yoʻlidan ikkinchisi: GSR Logistics tovarni 1688-dagi ulgurji sotuvchilardan va ulgurji bozorlardagi (masalan, Ivu Futian bozoridagi) sotuvchilardan sotib oladi. Bir necha sotuvchidan kelgan tovar Ivudagi qabul punktida bitta GS kodi (markirovka) ostida yigʻiladi va 3 m³ minimum uchun birga hisoblanadi.',
       },
       {
         q: 'HSK 6 sertifikati nima va u nechta xodimingizda bor?',
@@ -166,7 +166,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Xitoydan ulgurji xarid uchun eng kam buyurtma qancha?',
-        a: 'GSR Logistics orqali ulgurji xaridda eng kam buyurtma — 3 000 $ lik tovar. Kompaniya orqali beriladigan har bir buyurtmadagi kabi, tovarning umumiy hajmi ham kamida 1 m³ boʻlishi kerak: turli sotuvchilardan olingan tovar bitta GS kodi (markirovka) ostida yigʻilib, birga hisoblanadi. Zavodning yoki sotuvchining oʻz minimumini (MOQ) GSR Logistics emas, oʻsha zavod yoki sotuvchi belgilaydi. Bitta dona yoki mayda buyurtmalarni olmaymiz.',
+        a: 'GSR Logistics orqali ulgurji xaridda eng kam buyurtma — 3 000 $ lik tovar. Kompaniya orqali beriladigan har bir buyurtmadagi kabi, tovarning umumiy hajmi ham kamida 3 m³ boʻlishi kerak: turli sotuvchilardan olingan tovar bitta GS kodi (markirovka) ostida yigʻilib, birga hisoblanadi. Zavodning yoki sotuvchining oʻz minimumini (MOQ) GSR Logistics emas, oʻsha zavod yoki sotuvchi belgilaydi. Bitta dona yoki mayda buyurtmalarni olmaymiz.',
       },
       {
         q: 'Men qanday toʻlayman va sotuvchiga kim toʻlaydi?',
@@ -229,7 +229,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Кому не подойдёт',
-          text: 'Одежду и лекарства GSR Logistics оптом не закупает. Оптовая закупка также не подойдёт, если вам нужна одна штука, если стоимость товара в заказе меньше 3 000 $ или если общий объём товара меньше 1 м³. GSR Logistics не ищет и не возит контрафакт — на таможне Узбекистана его конфискуют — и не закупает товары из списка запрещённых.',
+          text: 'Одежду и лекарства GSR Logistics оптом не закупает. Оптовая закупка также не подойдёт, если вам нужна одна штука, если стоимость товара в заказе меньше 3 000 $ или если общий объём товара меньше 3 м³. GSR Logistics не ищет и не возит контрафакт — на таможне Узбекистана его конфискуют — и не закупает товары из списка запрещённых.',
           tone: 'warn',
         },
       },
@@ -326,7 +326,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Закупаете ли вы на оптовых рынках и у оптовых продавцов на 1688?',
-        a: 'Да. Оптовая закупка у продавцов — второй из двух способов оптовой закупки: GSR Logistics закупает у оптовых продавцов на 1688 и у продавцов на оптовых рынках, например на рынке Футянь в Иу. Товар от нескольких продавцов собирается в пункте приёма в Иу под одним GS-кодом (маркировкой), и весь объём вместе засчитывается в минимум 1 м³.',
+        a: 'Да. Оптовая закупка у продавцов — второй из двух способов оптовой закупки: GSR Logistics закупает у оптовых продавцов на 1688 и у продавцов на оптовых рынках, например на рынке Футянь в Иу. Товар от нескольких продавцов собирается в пункте приёма в Иу под одним GS-кодом (маркировкой), и весь объём вместе засчитывается в минимум 3 м³.',
       },
       {
         q: 'Что такое сертификат HSK 6 и у скольких ваших сотрудников он есть?',
@@ -338,7 +338,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Какая минимальная партия для оптовой закупки в Китае?',
-        a: 'Оптовая закупка через GSR Logistics — от 3 000 $ по стоимости товара. При этом, как и для любого заказа через компанию, общий объём товара должен быть от 1 м³: товар от разных продавцов собирается под одним GS-кодом (маркировкой) и считается вместе. Минимум фабрики или продавца (MOQ) устанавливают они сами, а не GSR Logistics. Единичные и мелкие заказы не берём.',
+        a: 'Оптовая закупка через GSR Logistics — от 3 000 $ по стоимости товара. При этом, как и для любого заказа через компанию, общий объём товара должен быть от 3 м³: товар от разных продавцов собирается под одним GS-кодом (маркировкой) и считается вместе. Минимум фабрики или продавца (MOQ) устанавливают они сами, а не GSR Logistics. Единичные и мелкие заказы не берём.',
       },
       {
         q: 'Как оплатить товар и кто платит продавцу?',
@@ -401,7 +401,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Not for',
-          text: 'Wholesale buying does not cover clothing or medicines, and it is not for a single item or for an order worth less than $3,000 in goods or under 1 m³ in total. GSR Logistics does not source or ship counterfeit goods — Uzbek customs confiscates them — and does not buy goods on the prohibited list.',
+          text: 'Wholesale buying does not cover clothing or medicines, and it is not for a single item or for an order worth less than $3,000 in goods or under 3 m³ in total. GSR Logistics does not source or ship counterfeit goods — Uzbek customs confiscates them — and does not buy goods on the prohibited list.',
           tone: 'warn',
         },
       },
@@ -498,7 +498,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Do you also buy from wholesale markets and from wholesale sellers on 1688?',
-        a: 'Yes. Buying wholesale from sellers is the second of the two routes of wholesale buying: GSR Logistics buys from wholesale sellers on 1688 and from sellers at wholesale markets such as the Futian market in Yiwu. Goods from several sellers are gathered at the Yiwu receiving point under one GS code (shipping mark) and counted together towards the 1 m³ minimum.',
+        a: 'Yes. Buying wholesale from sellers is the second of the two routes of wholesale buying: GSR Logistics buys from wholesale sellers on 1688 and from sellers at wholesale markets such as the Futian market in Yiwu. Goods from several sellers are gathered at the Yiwu receiving point under one GS code (shipping mark) and counted together towards the 3 m³ minimum.',
       },
       {
         q: 'What is an HSK 6 certificate, and how many of your employees hold one?',
@@ -510,7 +510,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'What is the smallest order?',
-        a: 'A wholesale purchase through GSR Logistics starts at $3,000 in goods. As with every order through the company, the goods must also total at least 1 m³: goods from different sellers are gathered under one GS code (shipping mark) and counted together. The factory’s or the seller’s own minimum (MOQ) is set by that factory or seller, not by GSR Logistics. We do not take single items or small orders.',
+        a: 'A wholesale purchase through GSR Logistics starts at $3,000 in goods. As with every order through the company, the goods must also total at least 3 m³: goods from different sellers are gathered under one GS code (shipping mark) and counted together. The factory’s or the seller’s own minimum (MOQ) is set by that factory or seller, not by GSR Logistics. We do not take single items or small orders.',
       },
       {
         q: 'How do I pay, and who pays the seller?',

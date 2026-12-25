@@ -142,7 +142,7 @@ The smallest lot is agreed with the manager; this guide gives no figure for it.
 
 Price and timing are on request: the manager calculates them for your cargo. The calculation depends on what the cargo is, its volume and weight, whether it travels as a full truck or as consolidated cargo, whether it goes to Hairatan or to Mazar-i-Sharif, and which documents and permits it needs.
 
-The tariffs, the calculator and the transit times on this site apply to the China → Tashkent direction only; the 1 m³ minimum published on this site applies to consolidated cargo from China to Tashkent. None of these applies to cargo for Afghanistan. The [China–Tashkent routes](/en/guides/china-tashkent-routes/) guide, too, describes how cargo travels from China to Tashkent, not to Afghanistan.
+The tariffs, the calculator and the transit times on this site apply to the China → Tashkent direction only; the 3 m³ minimum published on this site applies to consolidated cargo from China to Tashkent. None of these applies to cargo for Afghanistan. The [China–Tashkent routes](/en/guides/china-tashkent-routes/) guide, too, describes how cargo travels from China to Tashkent, not to Afghanistan.
 
 ## Can the cargo change trucks or wait in Tashkent?
 

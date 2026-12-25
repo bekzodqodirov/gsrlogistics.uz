@@ -15,7 +15,7 @@ faq:
   - q: "1688-dan buyurtma Toshkentga necha kunda keladi?"
     a: "Avto bilan taxminan 25–40 kun: sotuvchi 1–3 kunda joʻnatadi, Ivu omboriga 2–5 kunda yetadi, tekshiruv va konsolidatsiya 1–3 kun, yoʻl 15–25 kun, bojxona 1–2 ish kuni. Avia bilan 12–20 kun. Buyurtmaga tayyorlanadigan tovar (MOQ bilan) 7–15 kun qoʻshadi."
   - q: "1688 va Taobao qaysi biri arzon?"
-    a: "1688 arzon — bu ulgurji bozor, narx 10–50 donadan boshlanadigan minimal partiya uchun. Taobao — chakana, narx 20–40% yuqori, lekin 1 donadan ham sotadi. GSR orqali sotib olish esa — faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar: bitta dona yoki mayda buyurtmalarni olmaymiz."
+    a: "1688 arzon — bu ulgurji bozor, narx 10–50 donadan boshlanadigan minimal partiya uchun. Taobao — chakana, narx 20–40% yuqori, lekin 1 donadan ham sotadi. GSR orqali sotib olish esa — faqat umumiy hajmi kamida 3 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar: bitta dona yoki mayda buyurtmalarni olmaymiz."
 sources:
   - title: "1688.com — Alibaba guruhining Xitoy ichki ulgurji savdo maydonchasi"
     url: "https://www.1688.com/"
@@ -54,7 +54,7 @@ sources:
 | Xitoy ichida yetkazish | Odatda pullik (5–30 yuan), katta partiyada bepul | Koʻpincha bepul |
 | Nimaga mos | Partiya uchun, brend yaratish, marketpleys | Namuna, kam sonli buyurtma |
 
-Xulosa: partiyani 1688-dan bering. GSR orqali sotib olish xizmati esa faqat umumiy hajmi kamida 1 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar (1688, Taobao yoki Alibaba). Bitta dona yoki mayda buyurtmalarni olmaymiz.
+Xulosa: partiyani 1688-dan bering. GSR orqali sotib olish xizmati esa faqat umumiy hajmi kamida 3 m³ boʻlgan buyurtmalar uchun, sayt qaysi boʻlishidan qatʼi nazar (1688, Taobao yoki Alibaba). Bitta dona yoki mayda buyurtmalarni olmaymiz.
 
 ## Akkaunt va ilova: nima kerak?
 
@@ -89,32 +89,32 @@ Xizmat shartlari — [1688 / Taobao / Alibabadan sotib olish](/xizmatlar/sotib-o
 
 ## Narx qanday shakllanadi: hisoblangan misol
 
-Buyurtma: 1 500 dona telefon gʻilofi, 1688-da 100+ dona uchun narx 10 yuan.
+Buyurtma: 4 500 dona telefon gʻilofi, 1688-da 100+ dona uchun narx 10 yuan.
 
 | Modda | Hisob | Summa |
 |---|---|---|
-| Tovar | 1 500 × 10 yuan | 15 000 yuan |
+| Tovar | 4 500 × 10 yuan | 45 000 yuan |
 | Xitoy ichida yetkazish (sotuvchi → Ivu) | sotuvchi narxi | 60 yuan |
-| Komissiya 3% | 15 060 × 0,03 | 451,8 yuan |
-| Jami yuanda | | 15 511,8 yuan |
-| Soʻmda (MB kursi 1 756,72, 2026-yil 8-sentabr) | 15 511,8 × 1 756,72 | ≈ 27 250 000 soʻm |
-| Kargo, avto: 200 kg, 1 m³ → zichlik 200 kg/m³ → 180 $/m³ | 1 × 180 $ | 180 $ |
+| Komissiya 3% | 45 060 × 0,03 | 1 351,8 yuan |
+| Jami yuanda | | 46 411,8 yuan |
+| Soʻmda (MB kursi 1 756,72, 2026-yil 8-sentabr) | 46 411,8 × 1 756,72 | ≈ 81 530 000 soʻm |
+| Kargo, avto: 600 kg, 3 m³ → zichlik 200 kg/m³ → 180 $/m³ | 3 × 180 $ | 540 $ |
 | Foto-hisobot | | 1 $ |
-| Sugʻurta 1% (eʼlon qilingan qiymat ≈ 2 310 $) | | ≈ 23,1 $ |
-| Kargo jami (11 800 soʻm/$) | ≈ 204,1 $ | ≈ 2 408 000 soʻm |
-| **Toshkent omborigacha jami** | | **≈ 29 658 000 soʻm** |
+| Sugʻurta 1% (eʼlon qilingan qiymat ≈ 6 910 $) | | ≈ 69,1 $ |
+| Kargo jami (11 800 soʻm/$) | ≈ 610,1 $ | ≈ 7 199 000 soʻm |
+| **Toshkent omborigacha jami** | | **≈ 88 729 000 soʻm** |
 
-Bitta gʻilof taxminan 19 770 soʻmga tushadi — bojxonasiz. *Taxminiy narx · Yangilangan: 2026-yil 10-dekabr.*
+Bitta gʻilof taxminan 19 720 soʻmga tushadi — bojxonasiz. *Taxminiy narx · Yangilangan: 2026-yil 10-dekabr.*
 
-**Avto kargo hajm boʻyicha hisoblanadi.** Tarifni yukning zichligi tanlaydi: zichlik = vazn (kg) ÷ hajm (m³). Yengil yuk uchun narx 130 $/m³ dan boshlanadi (100 kg/m³ gacha) va zichlashgani sari koʻtariladi — eng yuqori hajm pogʻonasi 701 kg/m³ dan boshlanadi va 340 $/m³ turadi; 1 000 kg/m³ va undan zich yuk esa 0,55 $/kg boʻyicha hisoblanadi. Shuning uchun oʻsha 200 kg yuk 1 m³ da 180 $, lekin havo bilan toʻlgan qutilarda 2,5 m³ boʻlsa (zichlik 80 kg/m³), 2,5 × 130 = 325 $ turadi — qadoqni zich qilish toʻgʻridan-toʻgʻri pulni tejaydi. Yigʻma yuk (avto kargo) kamida 1 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz. 1 m³ — bitta partiyaning umumiy hajmi: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi.
+**Avto kargo hajm boʻyicha hisoblanadi.** Tarifni yukning zichligi tanlaydi: zichlik = vazn (kg) ÷ hajm (m³). Yengil yuk uchun narx 130 $/m³ dan boshlanadi (100 kg/m³ gacha) va zichlashgani sari koʻtariladi — eng yuqori hajm pogʻonasi 701 kg/m³ dan boshlanadi va 340 $/m³ turadi; 1 000 kg/m³ va undan zich yuk esa 0,55 $/kg boʻyicha hisoblanadi. Shuning uchun oʻsha 600 kg yuk 3 m³ da 540 $, lekin havo bilan toʻlgan qutilarda 7,5 m³ boʻlsa (zichlik 80 kg/m³), 7,5 × 130 = 975 $ turadi — qadoqni zich qilish toʻgʻridan-toʻgʻri pulni tejaydi. Yigʻma yuk (avto kargo) kamida 3 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz. 3 m³ — bitta partiyaning umumiy hajmi: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi.
 
-**Bojxona alohida.** 1 500 dona bir xil tovar — tijorat partiyasi: u yuridik shaxs yoki YaTT nomiga rasmiylashtiriladi, boj TN VED kodi boʻyicha va QQS 12% toʻlanadi, GTD beriladi — shundagina tovarni Uzumda yoki doʻkonda rasman sotish mumkin. Shaxsiy foydalanish uchun buyurtmada kuryer limiti 200 $/oy; undan oshgan qismidan 30% (kamida 3 $/kg), 2027-yil 1-yanvardan 20% (kamida 2 $/kg). Hisobni menejer oldindan beradi — [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/) va [Bojxona toʻlovlari 2026](/qollanma/bojxona-tolovlari-2026/).
+**Bojxona alohida.** 4 500 dona bir xil tovar — tijorat partiyasi: u yuridik shaxs yoki YaTT nomiga rasmiylashtiriladi, boj TN VED kodi boʻyicha va QQS 12% toʻlanadi, GTD beriladi — shundagina tovarni Uzumda yoki doʻkonda rasman sotish mumkin. Shaxsiy foydalanish uchun buyurtmada kuryer limiti 200 $/oy; undan oshgan qismidan 30% (kamida 3 $/kg), 2027-yil 1-yanvardan 20% (kamida 2 $/kg). Hisobni menejer oldindan beradi — [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/) va [Bojxona toʻlovlari 2026](/qollanma/bojxona-tolovlari-2026/).
 
 ## Taobao: nimasi boshqacha?
 
 **Taobao** — chakana bozor, oʻsha 1688 zavodlarining tovari, lekin dona-dona va qimmatroq. Namuna olish, kam sonli (5–20 dona) buyurtma, noyob tovar uchun qulay. Sotuvchi bilan yozishish (旺旺 chat) 1688-dagidek ishlaydi; Xitoy ichida yetkazish koʻpincha bepul. Baʼzi doʻkonlar xorijiy Visa kartasini qabul qiladi, lekin yetkazish manzili baribir Xitoy ichida boʻlishi kerak — yaʼni qabul manzili.
 
-Ikkala platformada ham GSR Logistics bir xil sxemada ishlaydi: havola → hisob → soʻmda toʻlov → yuanda xarid → Ivu ombori → Toshkent. Shart ham bir xil: buyurtmaning umumiy hajmi kamida 1 m³ boʻlishi kerak — Taobaodan ham bitta dona yoki mayda buyurtmani sotib olmaymiz.
+Ikkala platformada ham GSR Logistics bir xil sxemada ishlaydi: havola → hisob → soʻmda toʻlov → yuanda xarid → Ivu ombori → Toshkent. Shart ham bir xil: buyurtmaning umumiy hajmi kamida 3 m³ boʻlishi kerak — Taobaodan ham bitta dona yoki mayda buyurtmani sotib olmaymiz.
 
 ## Koʻp uchraydigan xatolar
 
@@ -124,7 +124,7 @@ Ikkala platformada ham GSR Logistics bir xil sxemada ishlaydi: havola → hisob 
 4. **Oʻz manzilingizni yozish.** 1688 Oʻzbekistonga yetkazmaydi; manzil — menejer bergan qabul manzili va sizning GS kodingiz. Sotuvchi joʻnatishdan oldin GS kodini har bir qutiga yozishi shart: kodsiz qutining kimniki ekanini aniqlab boʻlmaydi.
 5. **Batareyali tovarni aviaga rejalashtirish.** Power bank, simsiz quloqchin, elektr oʻyinchoq — faqat avto. Muddatni shunga qarab hisoblang.
 6. **Brend logotipli tovar.** Nike, Apple, Disney nusxalari bojxonada olib qoʻyiladi, pul qaytmaydi. Logotipsiz (无标) variantini soʻrang.
-7. **Namunasiz katta partiya.** Birinchi marta yangi tovardan 1 000 dona emas, 20–50 dona oling — sifatni oʻzingiz koʻrasiz. Lekin GSR orqali buyurtmaning umumiy hajmi kamida 1 m³ boʻlishi shart: zarur boʻlsa, bu 20–50 donani boshqa tovarlar bilan bitta buyurtmaga qoʻshing.
+7. **Namunasiz katta partiya.** Birinchi marta yangi tovardan 1 000 dona emas, 20–50 dona oling — sifatni oʻzingiz koʻrasiz. Lekin GSR orqali buyurtmaning umumiy hajmi kamida 3 m³ boʻlishi shart: zarur boʻlsa, bu 20–50 donani boshqa tovarlar bilan bitta buyurtmaga qoʻshing.
 8. **Platformadan tashqari toʻlov.** Sotuvchi «WeChat orqali arzonroq» desa — rad eting: platforma himoyasi yoʻqoladi.
 9. **Yuan kursini hisobga olmaslik.** Vositachining «foizsiz» taklifi koʻpincha kursdagi 5–8% ustamani yashiradi. Hisobda kurs va sanani soʻrang.
 

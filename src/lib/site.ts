@@ -29,9 +29,9 @@ export const site = {
    */
   containersPerMonth: { min: 50, max: 100 },
   clients: 400, // "400dan oshiq mijoz" — always written with the plus
-  phoneDisplay: '+998 95 018 33 33', // primary number from the Telegram channel
-  phoneE164: '+998950183333',
-  whatsapp: '998902405077', // WhatsApp runs on the SECOND number, not the primary one
+  phoneDisplay: '+998 90 240 50 77', // the main number (owner, 2026-12-26: «2405077 bolsin»)
+  phoneE164: '+998902405077',
+  whatsapp: '998902405077', // WhatsApp runs on the main number
   telegram: 'gsrlogistics', // public channel @gsrlogistics (GSR Group)
   /**
    * The company's own Telegram account (owner, 2026-09-26: "bu kompaniya username"). Every cargo and
@@ -121,8 +121,8 @@ export const site = {
   /** The existing Google Maps listing "GSR Logistics, Navoi Avenue 27" (its CID), verified 2026-10-03 — the owner still has to claim it. */
   googleMapsUrl: 'https://www.google.com/maps?cid=14536427051693213311',
   legalEntity: 'Imex services LLC', // TODO: add the STIR when the owner supplies it
-  phone2Display: '+998 90 240 50 77',
-  phone2E164: '+998902405077',
+  phone2Display: '+998 95 018 33 33', // the main number until 2026-12-26, now the second line
+  phone2E164: '+998950183333',
   /**
    * China receiving points, transcribed from the company's own address card. Whether each one is
    * owned or run by a partner is NOT established — copy says "Ivu ombori", never "our warehouse".

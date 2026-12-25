@@ -227,7 +227,7 @@ const cfg = JSON.stringify({ endpoint: site.leadAssign, company: site.telegramCo
         if (busy) return;
         // A page that names its own lead on <body> (an on-request service page: cargo to Afghanistan, transit documents,
         // the warehouse under customs control) has no use for the questions below — they sort China → Tashkent cargo
-        // ("under 1 m³ — air only"). There a general button is that page's button.
+        // ("under 3 m³ — air only"). There a general button is that page's button.
         const page = document.body.dataset;
         if (page.pageTeam && page.pageSummary) {
           void run({ team: page.pageTeam as LeadTeam, topic: page.pageTopic, summary: page.pageSummary, trigger: a });

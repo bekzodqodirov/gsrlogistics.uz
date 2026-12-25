@@ -46,7 +46,7 @@ export const zh: WhyStrings = {
     {
       glyph: 'calendar',
       title: '自 {year} 年起与中国合作',
-      text: '最初做寻找货源和代采购，后来开展拼货运输。无论是个人还是企业，无论货量是 1 m³ 还是一整个集装箱，我们都同样严谨。',
+      text: '最初做寻找货源和代采购，后来开展拼货运输。无论是个人还是企业，无论货量是 3 m³ 还是一整个集装箱，我们都同样严谨。',
       fact: '塔什干，{address} · 欢迎来访',
       link: 'contact',
       linkLabel: '地址与联系方式',

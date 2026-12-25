@@ -96,7 +96,7 @@ export function organizationNode(lang: Locale) {
     sameAs: [telegramUrl, telegramGroupUrl, instagramUrl, facebookUrl, site.yandexMapsUrl, site.googleMapsUrl].filter(Boolean),
     contactPoint: [
       { '@type': 'ContactPoint', telephone: site.phoneE164, contactType: 'sales', availableLanguage: ['uz', 'ru', 'en', 'zh'], url: site.telegramDirect },
-      { '@type': 'ContactPoint', name: 'WhatsApp', telephone: site.phone2E164, contactType: 'customer support', availableLanguage: ['uz', 'ru', 'en', 'zh'], url: whatsappUrl },
+      { '@type': 'ContactPoint', name: 'WhatsApp', telephone: site.phoneE164, contactType: 'customer support', availableLanguage: ['uz', 'ru', 'en', 'zh'], url: whatsappUrl },
       // The cargo-tracking bot is a real contact channel and the only one that is open at 3am: it
       // answers without a person, which is what makes the 24/7 hours below true.
       {
@@ -189,8 +189,8 @@ export interface ServiceOffer {
   /** A commission: the number is a percentage, so no currency is attached to it. */
   percent?: boolean;
   /**
-   * The smallest shipment the offer applies to, in m³ (consolidated cargo: owner, 2026-11-08, nothing
-   * under 1 m³ is carried by truck). Emitted as `eligibleQuantity`, so a reader of the graph learns the
+   * The smallest shipment the offer applies to, in m³ (consolidated cargo: owner, 2026-12-26, nothing
+   * under 3 m³ is carried by truck). Emitted as `eligibleQuantity`, so a reader of the graph learns the
    * minimum without parsing the page.
    */
   minM3?: number;

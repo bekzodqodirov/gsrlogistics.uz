@@ -41,7 +41,7 @@ export function nums(lang: Lang) {
    * printed in an answer can never drift from the calculator: kg ÷ m³ → density → rate → total.
    */
   const ex = (kg: number, m3: number) => {
-    // Owner, 2026-11-08: nothing under the minimum (1 m³) is carried by truck, so no example may sit below it.
+    // Owner, 2026-12-26: nothing under the minimum (3 m³) is carried by truck, so no example may sit below it.
     if (m3 < T.truck.minM3) throw new Error(`FAQ truck example ${kg} kg / ${m3} m³ is under the ${T.truck.minM3} m³ minimum`);
     const density = Math.round(kg / m3);
     const perKg = density >= T.truck.perKgFromDensityKgM3;
@@ -63,9 +63,9 @@ export function nums(lang: Lang) {
     truckDays: days(T.truck.days), airDays: days(T.air.days), railDays: days(T.rail.days), expressDays: days(T.truck.expressDays),
     threshold: n(T.truck.perKgFromDensityKgM3), divAir: n(T.air.volumetricDivisor),
     /** Worked examples, all straight from the density sheet: the smallest lot accepted, dense, light, denser-than-water. */
-    exMin: ex(240, 1), exDense: ex(300, 1.2), exLight: ex(180, 2), exHeavy: ex(1200, 1),
-    /** The same 300 kg loosely packed — paired with `exDense` to show what repacking is worth. */
-    exBulky: ex(300, 2),
+    exMin: ex(720, 3), exDense: ex(900, 3.6), exLight: ex(540, 6), exHeavy: ex(3600, 3),
+    /** The same 900 kg loosely packed — paired with `exDense` to show what repacking is worth. */
+    exBulky: ex(900, 6),
     photo: usd(T.extras.photoReportUsd), repack: usd(T.extras.repackPerKg), inspect: usd(T.extras.inspectionPerKg),
     ins: n(T.extras.insurancePct), comm: n(T.extras.sourcingCommissionPct),
     /** Wholesale buying (owner, 2026-11-18): the commission of each tier by order value, the two tier limits and the minimum order in goods. */
@@ -189,7 +189,7 @@ function uz(): FaqGroup[] {
       id: 'kompaniya', group: 'Kompaniya haqida',
       items: [
         { q: 'GSR Logistics ofisi qayerda va qachon ishlaydi?',
-          a: `Ofis: Toshkent, Shayxontohur tumani, Alisher Navoiy koʻchasi, 27 (Alisher Navoiy metrosi yonida). Ish vaqti: dushanba–shanba 9:00–19:00, yakshanba — dam olish kuni. Telefon +998 95 018 33 33, qoʻshimcha +998 90 240 50 77 (WhatsApp), e-mail b.e.kodirov@gmail.com, Telegram-kanal @gsrlogistics. Yuk holatini koʻrsatadigan bot @GSR_GROUP_AGENT_bot sutkaning istalgan vaqtida ishlaydi.` },
+          a: `Ofis: Toshkent, Shayxontohur tumani, Alisher Navoiy koʻchasi, 27 (Alisher Navoiy metrosi yonida). Ish vaqti: dushanba–shanba 9:00–19:00, yakshanba — dam olish kuni. Telefon +998 90 240 50 77 (WhatsApp), qoʻshimcha +998 95 018 33 33, e-mail b.e.kodirov@gmail.com, Telegram-kanal @gsrlogistics. Yuk holatini koʻrsatadigan bot @GSR_GROUP_AGENT_bot sutkaning istalgan vaqtida ishlaydi.` },
         { q: 'Kompaniya qanchalik katta — necha mijoz, oyiga necha konteyner?',
           a: `2018-yildan beri Xitoy bilan ishlaymiz; jamoaning yuk tashish sohasidagi tajribasi — 15 yil. Oyiga 50–100 konteyner Xitoydan Toshkentga keladi, 400+ mijozga xizmat koʻrsatganmiz. Yuridik shaxs — Imex services LLC; ijtimoiy tarmoqlarda GSR Group nomi bilan ham tanilganmiz.` },
         { q: 'Xitoydagi qabul manzillari sizning omboringizmi?',
@@ -330,7 +330,7 @@ function ru(): FaqGroup[] {
       id: 'kompaniya', group: 'О компании',
       items: [
         { q: 'Где офис GSR Logistics и когда он работает?',
-          a: `Офис: Ташкент, Шайхантахурский район, ул. Алишера Навои, 27 (рядом с метро «Алишер Навои»). Режим: понедельник–суббота 9:00–19:00, воскресенье — выходной. Телефон +998 95 018 33 33, дополнительный +998 90 240 50 77 (WhatsApp), e-mail b.e.kodirov@gmail.com, Telegram-канал @gsrlogistics. Бот со статусом груза @GSR_GROUP_AGENT_bot работает в любое время суток.` },
+          a: `Офис: Ташкент, Шайхантахурский район, ул. Алишера Навои, 27 (рядом с метро «Алишер Навои»). Режим: понедельник–суббота 9:00–19:00, воскресенье — выходной. Телефон +998 90 240 50 77 (WhatsApp), дополнительный +998 95 018 33 33, e-mail b.e.kodirov@gmail.com, Telegram-канал @gsrlogistics. Бот со статусом груза @GSR_GROUP_AGENT_bot работает в любое время суток.` },
         { q: 'Насколько крупная компания — сколько клиентов, сколько контейнеров в месяц?',
           a: `Работаем с Китаем с 2018 года; опыт команды в грузоперевозках — 15 лет. В месяц из Китая в Ташкент приходит 50–100 контейнеров, обслужено 400+ клиентов. Юридическое лицо — Imex services LLC; в соцсетях мы известны и как GSR Group.` },
         { q: 'Адреса приёма в Китае — это ваши склады?',
@@ -468,7 +468,7 @@ function en(): FaqGroup[] {
       id: 'company', group: 'About the company',
       items: [
         { q: 'Where is the GSR Logistics office and when is it open?',
-          a: `Office: 27 Alisher Navoiy Street, Shaykhantakhur district, Tashkent (next to the Alisher Navoiy metro station). Hours: Monday–Saturday 9:00–19:00, closed on Sunday. Phone +998 95 018 33 33, second line +998 90 240 50 77 (WhatsApp), e-mail b.e.kodirov@gmail.com, Telegram channel @gsrlogistics. The cargo-status bot @GSR_GROUP_AGENT_bot works at any hour.` },
+          a: `Office: 27 Alisher Navoiy Street, Shaykhantakhur district, Tashkent (next to the Alisher Navoiy metro station). Hours: Monday–Saturday 9:00–19:00, closed on Sunday. Phone +998 90 240 50 77 (WhatsApp), second line +998 95 018 33 33, e-mail b.e.kodirov@gmail.com, Telegram channel @gsrlogistics. The cargo-status bot @GSR_GROUP_AGENT_bot works at any hour.` },
         { q: 'How big is the company — how many clients, how many containers a month?',
           a: `We have worked with China since 2018; the team has 15 years of experience in freight. 50–100 containers a month arrive from China in Tashkent, and we have served 400+ clients. The legal entity is Imex services LLC; on social media we are also known as GSR Group.` },
         { q: 'Are the receiving addresses in China your own warehouses?',
@@ -607,7 +607,7 @@ function zh(): FaqGroup[] {
       id: 'company', group: '关于公司',
       items: [
         { q: 'GSR Logistics 办公室在哪里？什么时间营业？',
-          a: `办公室：塔什干沙伊汉塔胡尔区（Shaykhantakhur）阿利舍尔·纳沃伊街 27 号（紧邻阿利舍尔·纳沃伊地铁站）。工作时间：周一至周六 9:00–19:00（塔什干时间，UTC+5），周日休息。电话 +998 95 018 33 33，备用电话 +998 90 240 50 77（WhatsApp），电子邮箱 b.e.kodirov@gmail.com，Telegram 频道 @gsrlogistics。货物状态机器人 @GSR_GROUP_AGENT_bot 全天候工作。` },
+          a: `办公室：塔什干沙伊汉塔胡尔区（Shaykhantakhur）阿利舍尔·纳沃伊街 27 号（紧邻阿利舍尔·纳沃伊地铁站）。工作时间：周一至周六 9:00–19:00（塔什干时间，UTC+5），周日休息。电话 +998 90 240 50 77（WhatsApp），备用电话 +998 95 018 33 33，电子邮箱 b.e.kodirov@gmail.com，Telegram 频道 @gsrlogistics。货物状态机器人 @GSR_GROUP_AGENT_bot 全天候工作。` },
         { q: '公司规模多大——有多少客户，每月多少个集装箱？',
           a: `我们自 2018 年起与中国开展业务；团队在货运领域拥有 15 年经验。每月有 50–100 个集装箱从中国运抵塔什干，我们已服务 400+ 位客户。法人实体为 Imex services LLC；在社交媒体上，我们也使用 GSR Group 这一名称。` },
         { q: '中国的收货地址是你们自己的仓库吗？',
@@ -746,7 +746,7 @@ function fa(): FaqGroup[] {
       id: 'company', group: 'دربارهٔ شرکت',
       items: [
         { q: 'دفتر GSR Logistics کجاست و چه ساعاتی باز است؟',
-          a: `دفتر: تاشکند، منطقهٔ شیخانطهور، خیابان علیشیر نوایی، پلاک ۲۷ (کنار ایستگاه مترو «علیشیر نوایی»). ساعات کاری: همه روزه به‌جز یکشنبه، ۹:۰۰ تا ۱۹:۰۰ (به وقت تاشکند، UTC+5). تلفن +998 95 018 33 33، خط دوم +998 90 240 50 77 (واتساپ)، ایمیل b.e.kodirov@gmail.com، کانال تلگرام @gsrlogistics. ربات وضعیت بار @GSR_GROUP_AGENT_bot در هر ساعت از شبانه‌روز کار می‌کند.` },
+          a: `دفتر: تاشکند، منطقهٔ شیخانطهور، خیابان علیشیر نوایی، پلاک ۲۷ (کنار ایستگاه مترو «علیشیر نوایی»). ساعات کاری: همه روزه به‌جز یکشنبه، ۹:۰۰ تا ۱۹:۰۰ (به وقت تاشکند، UTC+5). تلفن +998 90 240 50 77 (واتساپ)، خط دوم +998 95 018 33 33، ایمیل b.e.kodirov@gmail.com، کانال تلگرام @gsrlogistics. ربات وضعیت بار @GSR_GROUP_AGENT_bot در هر ساعت از شبانه‌روز کار می‌کند.` },
         { q: 'شرکت چقدر بزرگ است — چند مشتری و چند کانتینر در ماه؟',
           a: `از سال ۲۰۱۸ با چین کار می‌کنیم؛ تیم ما ۱۵ سال تجربه در حمل بار دارد. ماهانه ۵۰ تا ۱۰۰ کانتینر از چین به تاشکند می‌رسد و تاکنون به بیش از ۴۰۰ مشتری خدمت داده‌ایم. شرکت ما با نام Imex services LLC ثبت شده است؛ در شبکه‌های اجتماعی با نام GSR Group هم شناخته می‌شویم.` },
         { q: 'آیا نشانی‌های تحویل در چین انبارهای خود شماست؟',

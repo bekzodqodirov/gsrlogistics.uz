@@ -59,7 +59,7 @@ const uz: CompaniesStrings = {
   offerHeading: 'Nima olib kelamiz?',
   offer: [
     { title: 'Butun konteyner (FCL)', text: '20 va 40 futlik konteyner temir yoʻl bilan, stansiyadan joʻnatilgach taxminan 20–35 kun. Narx soʻrov boʻyicha hisoblanadi.' },
-    { title: 'Muntazam yigʻma partiyalar', text: '1 m³ dan boshlab, bir nechta yetkazib beruvchidan bitta yuk. Ivudan Toshkentga taxminan 15–25 kun.' },
+    { title: 'Muntazam yigʻma partiyalar', text: '3 m³ dan boshlab, bir nechta yetkazib beruvchidan bitta yuk. Ivudan Toshkentga taxminan 15–25 kun.' },
     { title: 'Uskunalar va ishlab chiqarish liniyalari', text: 'Zavodni topish va tekshirishdan bojxona va oʻrnatishgacha — bitta shartnoma bilan.' },
     { title: 'Tranzit va Afgʻoniston', text: 'Oʻzbekiston orqali tranzit hujjatlari va Hayraton hamda Mozori Sharifgacha fura.' },
   ],
@@ -117,7 +117,7 @@ const ru: CompaniesStrings = {
   offerHeading: 'Что мы привозим?',
   offer: [
     { title: 'Целый контейнер (FCL)', text: '20- и 40-футовые контейнеры по железной дороге, ориентировочно 20–35 дней после отправки со станции. Цена рассчитывается по запросу.' },
-    { title: 'Регулярные сборные партии', text: 'От 1 м³, один груз от нескольких поставщиков. Из Иу в Ташкент ориентировочно 15–25 дней.' },
+    { title: 'Регулярные сборные партии', text: 'От 3 м³, один груз от нескольких поставщиков. Из Иу в Ташкент ориентировочно 15–25 дней.' },
     { title: 'Оборудование и производственные линии', text: 'От поиска и проверки завода до таможни и монтажа — по одному договору.' },
     { title: 'Транзит и Афганистан', text: 'Документы на транзит через Узбекистан и фура до Хайратона и Мазари-Шарифа.' },
   ],
@@ -175,7 +175,7 @@ const en: CompaniesStrings = {
   offerHeading: 'What do we bring?',
   offer: [
     { title: 'Whole container (FCL)', text: '20 ft and 40 ft containers by rail, roughly 20–35 days after departure from the station. The price is calculated on request.' },
-    { title: 'Regular consolidated shipments', text: 'From 1 m³, one shipment from several suppliers. Yiwu to Tashkent in roughly 15–25 days.' },
+    { title: 'Regular consolidated shipments', text: 'From 3 m³, one shipment from several suppliers. Yiwu to Tashkent in roughly 15–25 days.' },
     { title: 'Equipment and production lines', text: 'From finding and checking the factory to customs and installation, under one contract.' },
     { title: 'Transit and Afghanistan', text: 'Documents for transit through Uzbekistan, and trucks to Hairatan and Mazar-i-Sharif.' },
   ],

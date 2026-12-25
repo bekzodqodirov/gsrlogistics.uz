@@ -12,7 +12,7 @@ import type { ServiceContentSource } from './types';
  *   - two delivery points: Hairatan (the border, the Termez–Hairatan crossing; the client collects there) and
  *     Mazar-i-Sharif. No other Afghan place may be named;
  *   - price, transit time and the smallest lot are ON REQUEST. This page prints no price and no number of days,
- *     and no hero fact carries a digit. The only figures are the WhatsApp number and the 1 m³ minimum, named
+ *     and no hero fact carries a digit. The only figures are the WhatsApp number and the 3 m³ minimum, named
  *     once to say that it belongs to China → Tashkent;
  *   - in Uzbekistan: the transit declaration is filed by GSR's own customs broker ("our own customs broker":
  *     its legal name and register number are never printed — owner, 2026-11-12), CMR / TIR documents are
@@ -164,7 +164,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Minimal hajm bormi?',
-        a: 'Eng kichik partiya hajmi menejer bilan kelishiladi — bu sahifada son koʻrsatilmagan. Yigʻma yukda kichik partiyalar ham qabul qilinadi. Saytdagi 1 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.',
+        a: 'Eng kichik partiya hajmi menejer bilan kelishiladi — bu sahifada son koʻrsatilmagan. Yigʻma yukda kichik partiyalar ham qabul qilinadi. Saytdagi 3 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.',
       },
       {
         q: 'Tovarni Xitoydan topib, sotib olib bera olasizmi?',
@@ -324,7 +324,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Есть ли минимальный объём?',
-        a: 'Минимальный размер партии согласуется с менеджером — на этой странице цифры нет. В сборной фуре принимаем и небольшие партии. Минимум 1 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.',
+        a: 'Минимальный размер партии согласуется с менеджером — на этой странице цифры нет. В сборной фуре принимаем и небольшие партии. Минимум 3 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.',
       },
       {
         q: 'Можете ли вы найти и выкупить товар в Китае?',
@@ -484,7 +484,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Is there a minimum volume?',
-        a: 'The smallest lot is agreed with the manager — this page gives no figure. Small lots are accepted in a consolidated truck. The 1 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.',
+        a: 'The smallest lot is agreed with the manager — this page gives no figure. Small lots are accepted in a consolidated truck. The 3 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.',
       },
       {
         q: 'Can you find and buy the goods in China for me?',

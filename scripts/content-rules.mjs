@@ -583,7 +583,7 @@ const MODE_MSG = (lang) => `offers rail, wagon or air carriage to Afghanistan ($
  * reads one sentence.
  *
  *   afghanVolume    a volume figure (m³, cubic metres) within 60 characters of Afghanistan, Hairatan or
- *                   Mazar-i-Sharif. The 1 m³ minimum is China → Tashkent's: say so in a sentence of its own.
+ *                   Mazar-i-Sharif. The 3 m³ minimum is China → Tashkent's: say so in a sentence of its own.
  *   afghanPresence  an office, a branch, a representative, an employee, "our man", a terminal or a pick-up point IN
  *                   Afghanistan, Hairatan or Mazar-i-Sharif (always; also as "we have staff / a warehouse there",
  *                   «у нас есть склад», «omborimiz bor», 我们在…有仓库, «انبار داریم»), and partners, agents or brokers there — unless
@@ -600,7 +600,7 @@ const RU_CBM = cbm('м[³3]|куб');
 const EN_CBM = cbm('m[³3]|cbm\\b|cubic\\s+met(?:er|re)s?\\b');
 const ZH_CBM = cbm('m[³3]|立方|方(?![面向案式法便形])|cbm');
 const FA_CBM = cbm('متر[\\s\\p{Cf}]?مکعب|m[³3]');
-const VOLUME_MSG = (lang) => `a volume figure beside Afghanistan, Hairatan or Mazar-i-Sharif (${lang}) — the smallest lot on this direction is agreed with the manager; the 1 m³ minimum is China → Tashkent's (say so in a sentence of its own)`;
+const VOLUME_MSG = (lang) => `a volume figure beside Afghanistan, Hairatan or Mazar-i-Sharif (${lang}) — the smallest lot on this direction is agreed with the manager; the 3 m³ minimum is China → Tashkent's (say so in a sentence of its own)`;
 // `words` within `span` characters of `name`, in one sentence — unless the sentence denies it or asks (as mode() does)
 const nearName = (o) => {
   const stop = o.stop ?? '.!?;';
@@ -891,7 +891,7 @@ const ANYWHERE_MSG = (lang) => `delivery to all, any or other places in Afghanis
  * Any time, price, volume or area figure — in digits or in words, in any language of the site. For the pages of the
  * on-request services only (check-content.mjs → PAGE_CLAIMS): there no such figure may stand at all, whatever is
  * beside it — a hero fact «7–10 kun», a table cell, "storage up to 30 days", "2,000 m²" — unless its sentence names
- * the China → Tashkent route (REQUEST_FIGURE_OK: "the 1 m³ minimum … from China to Tashkent").
+ * the China → Tashkent route (REQUEST_FIGURE_OK: "the 3 m³ minimum … from China to Tashkent").
  */
 const LONG_TIME = [
   `(?<![\\d.,+-])(?:\\d{1,3}|${UZ_ONES})\\s+(?:oy|yil)(?:gacha|da|dan|ga|lik)?(?![a-zʻʼ])`,
@@ -1527,25 +1527,25 @@ export const CLAIM_RULES = [
     bad: ['بار گوانگجو را از طریق شرکا دریافت می‌کنیم', 'بار گوانگژو را از طریق شرکا دریافت می‌کنیم'],
     good: ['گوانگجو یک نشانی دریافت دارد'] },
 
-  /* — consolidated cargo: by truck only, from 1 m³; nothing smaller by truck, no single items — */
-  { id: 'zh.m3', msg: 'stale truck minimum 0.1 m³ (zh) — consolidated cargo starts at 1 m³',
-    re: /(?<![\d.,])0[.,]1\s?(?:立方米|立方|方|CBM|m³|m3)(?!\d)/iu,
-    bad: ['最低0.1立方米'],
-    good: ['拼货1立方米起'] },
-  { id: 'zh.small', msg: 'offers small orders or sub-minimum truck cargo (zh) — the minimum is 1 m³',
+  /* — consolidated cargo: by truck only, from 3 m³; nothing smaller by truck, no single items — */
+  { id: 'zh.m3', msg: 'stale truck minimum 0.1 or 1 m³ (zh) — consolidated cargo starts at 3 m³',
+    re: /(?<![\d.,])0[.,]1\s?(?:立方米|立方|方|CBM|m³|m3)(?!\d)|(?:至少|不少于|不得少于|不足|最低|拼货)\s?1\s?(?:立方米|m³)(?!\d)/iu,
+    bad: ['最低0.1立方米', '拼货 1 m³ 起收', '不足 1 m³ 的货物'],
+    good: ['拼货3立方米起'] },
+  { id: 'zh.small', msg: 'offers small orders or sub-minimum truck cargo (zh) — the minimum is 3 m³',
     // "1 件起" is an offer only when it is GSR's: 1688's own filter 一件代发 ("ships from 1 piece") is
     // quoted in the 1688 guide and is not one.
-    re: /(?:我们|我司|(?<![\w./@-])GSR|代购|代采购)[^。！？!?；;]{0,10}(?<![\d.,一二三四五六七八九十百千])(?:1|一)\s?件起(?:购|买|订|发|运)?|(?<![不非没无未][^。！？!?；;]{0,6})单件(?:起|也可|代购|起购|起运)|(?:不足|小于|低于|少于)\s?(?:1|一)\s?(?:立方米|立方|方|CBM|m³)(?![^。！？!?；;]{0,16}空运)[^。！？!?；;]{0,10}(?:也|亦|均)(?:可|能|收|接)|小(?:件|包裹|包)(?:也|亦)(?:可以|可|能够|能)?(?:拼|并入|加入|发)/iu,
-    bad: ['我们一件起购', '代采购 1 件起', '不足1立方米也可以', '小件也可以拼', '单件代购'],
-    good: ['一件代发（1 件起发）', '不足1立方米的货物请走空运', '卡车拼货1立方米起', '21 件起', '不接受单件代购', '不足 1 立方米的货物也可以走空运'] },
-  { id: 'fa.m3', msg: 'stale truck minimum 0.1 m³ (fa) — consolidated cargo starts at 1 m³',
-    re: /(?<![\d.,])0[.,]1\s?(?:متر[\s\p{Cf}]?مکعب|مترمکعب|m³|m3|CBM)(?!\d)/iu,
-    bad: ['حداقل ۰٫۱ متر مکعب'],
-    good: ['از ۱ متر مکعب'] },
-  { id: 'fa.small', msg: 'offers small orders or sub-minimum truck cargo (fa) — the minimum is 1 m³',
-    re: /(?:(?<!\p{Script=Arabic})از\s(?:یک|1)\s(?:عدد|قلم|دانه|تکه)(?!\p{Script=Arabic})[^.؟!?]{0,20}(?<!ن)می[\s\p{Cf}]?(?:خریم|پذیریم|گیریم|فرستیم)|(?:خرید\s(?:تکی|تک[\s\p{Cf}]?عددی|یک[\s\p{Cf}]?عددی)|بسته(?:\p{Cf}?های|\p{Cf}?ها)?\s(?:کوچک|خرد)\s(?:را\s)?(?:هم|نیز))(?![^.؟!?]{0,30}(?:نمی[\s\p{Cf}]|نه\s|ندار|نیست|ممنوع)))|(?:کمتر|کوچک[\s\p{Cf}]?تر)\sاز\s(?:یک|1)\sمتر[\s\p{Cf}]?مکعب(?![^.؟!?]{0,40}هوایی)[^.؟!?]{0,20}(?:هم|نیز)\s(?:می[\s\p{Cf}]?پذیریم|قبول\sمی[\s\p{Cf}]?کنیم|حمل\sمی[\s\p{Cf}]?کنیم)/iu,
-    bad: ['از یک عدد می‌خریم', 'کمتر از ۱ متر مکعب هم می‌پذیریم', 'خرید تکی انجام می‌دهیم'],
-    good: ['از ۱ متر مکعب', 'خرید تکی انجام نمی‌دهیم', 'بار کمتر از ۱ متر مکعب را فقط هوایی می‌فرستیم', '一件代发 (ارسال از ۱ عدد)', 'حداقل سفارش ۱ عدد'] },
+    re: /(?:我们|我司|(?<![\w./@-])GSR|代购|代采购)[^。！？!?；;]{0,10}(?<![\d.,一二三四五六七八九十百千])(?:1|一)\s?件起(?:购|买|订|发|运)?|(?<![不非没无未][^。！？!?；;]{0,6})单件(?:起|也可|代购|起购|起运)|(?:不足|小于|低于|少于)\s?(?:3|三)\s?(?:立方米|立方|方|CBM|m³)(?![^。！？!?；;]{0,16}空运)[^。！？!?；;]{0,10}(?:也|亦|均)(?:可|能|收|接)|小(?:件|包裹|包)(?:也|亦)(?:可以|可|能够|能)?(?:拼|并入|加入|发)/iu,
+    bad: ['我们一件起购', '代采购 1 件起', '不足3立方米也可以', '小件也可以拼', '单件代购'],
+    good: ['一件代发（1 件起发）', '不足3立方米的货物请走空运', '卡车拼货3立方米起', '21 件起', '不接受单件代购', '不足 3 立方米的货物也可以走空运'] },
+  { id: 'fa.m3', msg: 'stale truck minimum 0.1 or 1 m³ (fa) — consolidated cargo starts at 3 m³',
+    re: /(?<![\d.,])0[.,]1\s?(?:متر[\s\p{Cf}]?مکعب|مترمکعب|m³|m3|CBM)(?!\d)|(?:کمتر\sاز|دست[\s\p{Cf}]?کم|تجمیعی\sاز)\s1\sمتر[\s\p{Cf}]?مکعب/iu,
+    bad: ['حداقل ۰٫۱ متر مکعب', 'کمتر از ۱ متر مکعب', 'بار تجمیعی از ۱ متر مکعب'],
+    good: ['از ۳ متر مکعب'] },
+  { id: 'fa.small', msg: 'offers small orders or sub-minimum truck cargo (fa) — the minimum is 3 m³',
+    re: /(?:(?<!\p{Script=Arabic})از\s(?:یک|1)\s(?:عدد|قلم|دانه|تکه)(?!\p{Script=Arabic})[^.؟!?]{0,20}(?<!ن)می[\s\p{Cf}]?(?:خریم|پذیریم|گیریم|فرستیم)|(?:خرید\s(?:تکی|تک[\s\p{Cf}]?عددی|یک[\s\p{Cf}]?عددی)|بسته(?:\p{Cf}?های|\p{Cf}?ها)?\s(?:کوچک|خرد)\s(?:را\s)?(?:هم|نیز))(?![^.؟!?]{0,30}(?:نمی[\s\p{Cf}]|نه\s|ندار|نیست|ممنوع)))|(?:کمتر|کوچک[\s\p{Cf}]?تر)\sاز\s(?:سه|3)\sمتر[\s\p{Cf}]?مکعب(?![^.؟!?]{0,40}هوایی)[^.؟!?]{0,20}(?:هم|نیز)\s(?:می[\s\p{Cf}]?پذیریم|قبول\sمی[\s\p{Cf}]?کنیم|حمل\sمی[\s\p{Cf}]?کنیم)/iu,
+    bad: ['از یک عدد می‌خریم', 'کمتر از ۳ متر مکعب هم می‌پذیریم', 'خرید تکی انجام می‌دهیم'],
+    good: ['از ۳ متر مکعب', 'خرید تکی انجام نمی‌دهیم', 'بار کمتر از ۳ متر مکعب را فقط هوایی می‌فرستیم', '一件代发 (ارسال از ۱ عدد)', 'حداقل سفارش ۱ عدد'] },
 
   /* — rail takes whole containers only: no consolidated (LCL) cargo by rail — */
   { id: 'zh.fclOrLcl', msg: 'offers a choice of FCL or LCL (zh) — rail takes whole containers only',
@@ -1735,7 +1735,7 @@ export const CLAIM_RULES = [
       'Xitoydan Toshkentga 15–25 kun', 'Saytdagi tariflar, kalkulyator va muddatlar faqat Xitoy → Toshkent yoʻnalishiga tegishli.', 'Narx va muddat — soʻrov boʻyicha: menejer ularni yukingiz boʻyicha hisoblab beradi.',
       'Xizmat 11 — Afgʻoniston', 'WhatsApp (+998 00 000 00 00) yoki Telegramga yozing: yuk nima, hajmi yoki ogʻirligi qancha, hozir qayerda va qayerga borishi kerak — Hayratongami yoki Mozori Sharifgami.',
       'Yigʻma yuk 15–25 kun. Afgʻonistonga yuk — narx va muddat soʻrov boʻyicha.', 'Afgʻonistonga yuk tashishni 2026-yilda boshladik.',
-      'Saytdagi 1 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.',
+      'Saytdagi 3 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.',
       'Хитойдан Тошкентга 15–25 кун', 'Хизмат 11 — Афғонистон',
       // printed by the guides (2026-11): every rule must let these through
       'Soʻng fura Termizga boradi va Hayratonga oʻtadi. Bojxona kodeksining 218-moddasiga koʻra, bojxona nazorati ostida avtotransportda tashilayotgan tovarlar 10 kalendar kun ichida yetkazilishi kerak.', 'Mozori Sharif Hayratondan taxminan 80 km uzoqlikda joylashgan.', 'Сўнг фура Термизга боради ва Ҳайратонга ўтади. Божхона кодексининг 218-моддасига кўра, божхона назорати остида автотранспортда ташилаётган товарлар 10 календарь кун ичида етказилиши керак.', 'Мозори Шариф Ҳайратондан тахминан 80 км узоқликда жойлашган.'] },
@@ -1748,7 +1748,7 @@ export const CLAIM_RULES = [
     good: ['Сборный груз из Китая в Ташкент идёт 15–25 дней; по Афганистану срок считает менеджер.', 'Два направления: из Китая в Афганистан и из Узбекистана в Афганистан.',
       'Из Китая в Ташкент 15–25 дней', 'Тарифы, калькулятор и сроки на сайте относятся только к направлению Китай → Ташкент.', 'Цена и срок — по запросу: менеджер считает их под ваш груз.', 'Услуга 11 — Афганистан',
       'Напишите в WhatsApp (+998 00 000 00 00) или в Telegram: что за груз, какой у него объём или вес, где он сейчас и куда его везти — в Хайратон или в Мазари-Шариф.', 'Сборный груз 15–25 дней. Грузы в Афганистан — цена и срок по запросу.',
-      'Минимум 1 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.',
+      'Минимум 3 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.',
       // printed by the guides (2026-11): every rule must let these through
       'Затем фура едет в Термез и переезжает в Хайратон. По статье 218 Таможенного кодекса товары, перевозимые автотранспортом под таможенным контролем, должны быть доставлены в течение 10 календарных дней.', 'От Хайратона до Мазари-Шарифа около 80 км.'] },
   { id: 'en.afghanFigure', block: true, msg: FIGURE_MSG('en'),
@@ -1760,7 +1760,7 @@ export const CLAIM_RULES = [
     good: ['Consolidated cargo from China to Tashkent takes 15–25 days; for Afghanistan the manager calculates the time.', 'Two: from China to Afghanistan and from Uzbekistan to Afghanistan.', 'Today these are the two delivery points: Hairatan and Mazar-i-Sharif.',
       'From China to Tashkent in 15–25 days', 'The tariffs, the calculator and the transit times on this site apply to the China → Tashkent direction only.', 'Price and timing are on request: the manager calculates them for your cargo.', 'Service 11 — Afghanistan',
       'Message us on WhatsApp (+998 00 000 00 00) or Telegram: what the cargo is, its volume or weight, where it is now and where it has to go — Hairatan or Mazar-i-Sharif.',
-      'Consolidated truck cargo takes 15–25 days. Cargo to Afghanistan is quoted on request.', 'The 1 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.',
+      'Consolidated truck cargo takes 15–25 days. Cargo to Afghanistan is quoted on request.', 'The 3 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.',
       'Regulation No. 737 of 31 December 2022 applies to transit to Afghanistan',
       // printed by the guides (2026-11): every rule must let these through
       'The truck then drives to Termez and crosses to Hairatan. Under Article 218 of the Customs Code, goods carried by road under customs control must be delivered within 10 calendar days.', 'Mazar-i-Sharif is about 80 km from Hairatan.'] },
@@ -1773,7 +1773,7 @@ export const CLAIM_RULES = [
     good: ['两个方向：中国至阿富汗，以及乌兹别克斯坦至阿富汗。', '目前交货地点只有这两个：海拉顿和马扎里沙里夫。',
       '中国到塔什干 15–25 天', '本网站上的运价、运费计算器和时效仅适用于中国 → 塔什干方向。', '价格和时效按需报价：由客户经理按您的货物核算。', '服务 11 — 阿富汗',
       '通过 WhatsApp（+998 00 000 00 00）或 Telegram 告诉我们：货物品名、体积或重量、货物目前在哪里、要送到哪里——海拉顿还是马扎里沙里夫。', '汽运拼货约 15–25 天。发往阿富汗的货物按需报价。',
-      '更新日期：2026年11月12日 阿富汗货运', '周一至周六 9:00–19:00 周日休息 阿富汗货运', '根据2022年12月31日第737号决议办理发往阿富汗的过境手续', '本网站公布的 1 m³ 最低起运量，适用于从中国发往塔什干的拼货。',
+      '更新日期：2026年11月12日 阿富汗货运', '周一至周六 9:00–19:00 周日休息 阿富汗货运', '根据2022年12月31日第737号决议办理发往阿富汗的过境手续', '本网站公布的 3 m³ 最低起运量，适用于从中国发往塔什干的拼货。',
       // printed by the guides (2026-11): every rule must let these through
       '随后卡车开往铁尔梅兹，过境进入海拉顿。根据《海关法典》第 218 条，在海关监管下经公路运输的货物须在 10 个日历日内运抵。', '马扎里沙里夫距海拉顿约 80 公里。'] },
   { id: 'fa.afghanFigure', block: true, msg: FIGURE_MSG('fa'),
@@ -1784,7 +1784,7 @@ export const CLAIM_RULES = [
       'رسیدن بار به حیرتان ۱۰ روز تقویمی طول می‌کشد.'],
     good: ['بار تجمیعی از چین تا تاشکند ۱۵ تا ۲۵ روز در راه است؛ زمان حمل به افغانستان را کارشناس ما محاسبه می‌کند.', 'در دو مسیر: از چین به افغانستان و از ازبکستان به افغانستان.',
       'از چین تا تاشکند ۱۵ تا ۲۵ روز', 'تعرفه‌ها، ماشین‌حساب و زمان‌های حمل در این سایت فقط مربوط به مسیر چین ← تاشکند است.', 'قیمت و زمان با استعلام اعلام می‌شود: کارشناس ما آن‌ها را برای بار شما محاسبه می‌کند.', 'خدمت ۱۱ — افغانستان',
-      'در WhatsApp (+998 00 000 00 00) یا Telegram بنویسید: بار چیست، حجم یا وزن آن چقدر است، اکنون کجاست و باید به کجا برود — حیرتان یا مزار شریف.', 'بار تجمیعی ۱۵ تا ۲۵ روز. حمل بار به افغانستان با استعلام است.', 'حداقل ۱ متر مکعب که در این سایت آمده، مربوط به بار تجمیعی از چین به تاشکند است.',
+      'در WhatsApp (+998 00 000 00 00) یا Telegram بنویسید: بار چیست، حجم یا وزن آن چقدر است، اکنون کجاست و باید به کجا برود — حیرتان یا مزار شریف.', 'بار تجمیعی ۱۵ تا ۲۵ روز. حمل بار به افغانستان با استعلام است.', 'حداقل ۳ متر مکعب که در این سایت آمده، مربوط به بار تجمیعی از چین به تاشکند است.',
       // printed by the guides (2026-11): every rule must let these through
       'سپس کامیون به ترمذ می‌رود و از مرز به حیرتان می‌گذرد. طبق مادهٔ ۲۱۸ قانون گمرک، کالایی که تحت نظارت گمرک با حمل‌ونقل جاده‌ای برده می‌شود باید ظرف ۱۰ روز تقویمی تحویل شود.', 'مزار شریف حدود ۸۰ کیلومتر با حیرتان فاصله دارد.'] },
 
@@ -1837,32 +1837,32 @@ export const CLAIM_RULES = [
       // printed by the guides (2026-11): every rule must let these through
       'قطارهای کانتینری از چین تا حیرتان هم می‌آیند، اما ما با قطار بار نمی‌بریم: فقط با کامیون.'] },
 
-  /* — the Afghanistan direction: no volume figure (the 1 m³ minimum is China → Tashkent's) — */
+  /* — the Afghanistan direction: no volume figure (the 3 m³ minimum is China → Tashkent's) — */
   { id: 'uz.afghanVolume', block: true, msg: VOLUME_MSG('uz'),
     re: new RegExp(`${beside(AFGHAN[0], UZ_CBM, '.!?;')}|${beside(AFGHAN[1], UZC_CBM, '.!?;')}`, 'iu'),
-    bad: ['Afgʻonistonga yigʻma yuk 1 m³ dan qabul qilinadi', 'Afgʻonistonga minimal hajm 1 m³', 'Hayratongacha kamida 5 kub yuk olamiz', 'Mozori Sharifga 10 m3 dan', '2 kubdan boshlab Afgʻonistonga',
-      'Афғонистонга йиғма юк 1 м³ дан қабул қилинади', 'Ҳайратонгача камида 5 куб'],
-    good: ['Saytdagi 1 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.', 'Eng kichik partiya hajmi menejer bilan kelishiladi — bu sahifada son koʻrsatilmagan.', 'Yigʻma yuk 1 m³ dan. Afgʻonistonga yuk — soʻrov boʻyicha.',
-      'Xitoydan Toshkentga yigʻma yuk kamida 1 m³ dan qabul qilinadi', 'Сайтдаги 1 м³ минимум Хитойдан Тошкентга келадиган йиғма юкка тегишли.'] },
+    bad: ['Afgʻonistonga yigʻma yuk 3 m³ dan qabul qilinadi', 'Afgʻonistonga minimal hajm 3 m³', 'Hayratongacha kamida 5 kub yuk olamiz', 'Mozori Sharifga 10 m3 dan', '2 kubdan boshlab Afgʻonistonga',
+      'Афғонистонга йиғма юк 3 м³ дан қабул қилинади', 'Ҳайратонгача камида 5 куб'],
+    good: ['Saytdagi 3 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.', 'Eng kichik partiya hajmi menejer bilan kelishiladi — bu sahifada son koʻrsatilmagan.', 'Yigʻma yuk 3 m³ dan. Afgʻonistonga yuk — soʻrov boʻyicha.',
+      'Xitoydan Toshkentga yigʻma yuk kamida 3 m³ dan qabul qilinadi', 'Сайтдаги 3 м³ минимум Хитойдан Тошкентга келадиган йиғма юкка тегишли.'] },
   { id: 'ru.afghanVolume', block: true, msg: VOLUME_MSG('ru'),
     re: new RegExp(beside(AFGHAN[2], RU_CBM, '.!?;'), 'iu'),
-    bad: ['В Афганистан сборный груз от 1 м³', 'Минимальный объём в Афганистан — 1 м³', 'до Хайратона от 5 кубов', 'В Мазари-Шариф принимаем от 2 куб. м', 'в Афганистан от 3 кубометров'],
-    good: ['Минимум 1 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.', 'Минимальный размер партии согласуется с менеджером — на этой странице цифры нет.', 'Сборный груз — от 1 м³. Грузы в Афганистан — по запросу.',
-      'Сборный груз из Китая в Ташкент принимаем от 1 м³'] },
+    bad: ['В Афганистан сборный груз от 3 м³', 'Минимальный объём в Афганистан — 3 м³', 'до Хайратона от 5 кубов', 'В Мазари-Шариф принимаем от 2 куб. м', 'в Афганистан от 3 кубометров'],
+    good: ['Минимум 3 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.', 'Минимальный размер партии согласуется с менеджером — на этой странице цифры нет.', 'Сборный груз — от 3 м³. Грузы в Афганистан — по запросу.',
+      'Сборный груз из Китая в Ташкент принимаем от 3 м³'] },
   { id: 'en.afghanVolume', block: true, msg: VOLUME_MSG('en'),
     re: new RegExp(beside(AFGHAN[3], EN_CBM, '.!?;'), 'iu'),
-    bad: ['Consolidated cargo to Afghanistan from 1 m³', 'Minimum volume to Afghanistan: 1 m³', 'from 5 cbm to Hairatan', 'to Mazar-i-Sharif from 2 cubic metres', 'Afghanistan: lots from 3 m3'],
-    good: ['The 1 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.', 'The smallest lot is agreed with the manager — this page gives no figure.', 'Consolidated cargo is accepted from 1 m³. Cargo to Afghanistan is quoted on request.',
-      'Consolidated truck cargo from China to Tashkent is accepted from 1 m³ per shipment'] },
+    bad: ['Consolidated cargo to Afghanistan from 3 m³', 'Minimum volume to Afghanistan: 3 m³', 'from 5 cbm to Hairatan', 'to Mazar-i-Sharif from 2 cubic metres', 'Afghanistan: lots from 3 m3'],
+    good: ['The 3 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.', 'The smallest lot is agreed with the manager — this page gives no figure.', 'Consolidated cargo is accepted from 3 m³. Cargo to Afghanistan is quoted on request.',
+      'Consolidated truck cargo from China to Tashkent is accepted from 3 m³ per shipment'] },
   { id: 'zh.afghanVolume', block: true, msg: VOLUME_MSG('zh'),
     re: new RegExp(beside(AFGHAN[4], ZH_CBM, ZH_STOP), 'iu'),
-    bad: ['发往阿富汗的拼货 1 m³ 起运', '阿富汗方向最低起运量 1 立方米', '到海拉顿 5 方起', '送至马扎里沙里夫 2 立方起'],
-    good: ['本网站公布的 1 m³ 最低起运量，适用于从中国发往塔什干的拼货。', '最小起运量由客户经理与您商定——本页不列具体数字。', '拼货 1 m³ 起运。发往阿富汗的货物按需报价。', '中国到塔什干的拼货 1 m³ 起运'] },
+    bad: ['发往阿富汗的拼货 3 m³ 起运', '阿富汗方向最低起运量 3 立方米', '到海拉顿 5 方起', '送至马扎里沙里夫 2 立方起'],
+    good: ['本网站公布的 3 m³ 最低起运量，适用于从中国发往塔什干的拼货。', '最小起运量由客户经理与您商定——本页不列具体数字。', '拼货 3 m³ 起运。发往阿富汗的货物按需报价。', '中国到塔什干的拼货 3 m³ 起运'] },
   { id: 'fa.afghanVolume', block: true, msg: VOLUME_MSG('fa'),
     re: new RegExp(beside(AFGHAN[5], FA_CBM, `${FA_STOP}؛;`), 'iu'),
-    bad: ['بار تجمیعی به افغانستان از ۱ متر مکعب', 'حداقل حجم برای افغانستان ۱ متر مکعب است', 'تا حیرتان از ۵ متر مکعب', 'به مزار شریف از ۲ مترمکعب'],
-    good: ['حداقل ۱ متر مکعب که در این سایت آمده، مربوط به بار تجمیعی از چین به تاشکند است.', 'حداقل حجم محموله با کارشناس ما توافق می‌شود — در این صفحه رقمی نیامده است.', 'بار تجمیعی از ۱ متر مکعب. حمل بار به افغانستان با استعلام است.',
-      'بار تجمیعی از چین به تاشکند از ۱ متر مکعب پذیرفته می‌شود'] },
+    bad: ['بار تجمیعی به افغانستان از ۳ متر مکعب', 'حداقل حجم برای افغانستان ۳ متر مکعب است', 'تا حیرتان از ۵ متر مکعب', 'به مزار شریف از ۲ مترمکعب'],
+    good: ['حداقل ۳ متر مکعب که در این سایت آمده، مربوط به بار تجمیعی از چین به تاشکند است.', 'حداقل حجم محموله با کارشناس ما توافق می‌شود — در این صفحه رقمی نیامده است.', 'بار تجمیعی از ۳ متر مکعب. حمل بار به افغانستان با استعلام است.',
+      'بار تجمیعی از چین به تاشکند از ۳ متر مکعب پذیرفته می‌شود'] },
 
   /* — the Afghanistan direction: no office, branch or representative there — */
   { id: 'uz.afghanPresence', block: true, msg: PRESENCE_MSG('uz'),
@@ -2814,7 +2814,7 @@ export const WHOLESALE_PAGE_RULES = [
     good: ['Wholesale buying at GSR Logistics covers machine tools, construction materials and any other goods a client wants to buy wholesale from China, except clothing, medicines, counterfeit goods and goods on the prohibited list.',
       'Wholesale buying is not for clothing or medicines, for a single item or for an order worth less than $3,000 in goods.',
       'GSR Logistics buys machine tools, construction materials and any other goods a client wants to buy wholesale from China — for example phone accessories, spare parts, furniture, household goods and toys — except clothing and medicines.',
-      'Does not fit: clothing, medicines, a single item, an order under $3,000 in goods or under 1 m³ in total, counterfeit goods, goods on the prohibited list.', 'Machine tools, construction materials and other goods, except clothing and medicines.',
+      'Does not fit: clothing, medicines, a single item, an order under $3,000 in goods or under 3 m³ in total, counterfeit goods, goods on the prohibited list.', 'Machine tools, construction materials and other goods, except clothing and medicines.',
       'Clothing and medicines are not bought.', 'We do not buy clothing or medicines.'] },
   { id: 'zh.wholesaleCategory', msg: CATEGORY_MSG('zh'),
     re: new RegExp(ZH_CATEGORY_OK, 'iu'),
@@ -3013,7 +3013,7 @@ export function leakRuns(text, allowed = new Set()) {
 
 const LEAK_FIXTURES = {
   bad: ['Cargo from China to Tashkent in 15–25 days', 'Xitoydan Toshkentga yuk tashish uchun', 'Сборный груз из Китая в Ташкент', '途经 Xiʼan 和兰州', '查看 the status of your cargo here', 'MOQ 是 the smallest quantity a factory accepts', 'MOQ (the smallest quantity a factory accepts)'],
-  good: ['义乌（Yiwu）发往塔什干', 'GSR Logistics 的客户经理', 'Imex services LLC', '拼货（LCL）', 'حمل بار از چین به تاشکند با GSR Logistics', '每公斤 9 美元起，1 m³ 起', '海关编码（HS 编码，ТН ВЭД）', '写信给 @GSR_GROUP_AGENT_bot 或 b.e.kodirov@gmail.com', 'BYD · Zeekr · Li Auto', 'power bank', '起订量（MOQ，minimum order quantity）是工厂接受的最小数量', 'حداقل سفارش (MOQ, minimum order quantity)', '国际通用术语为 LCL（Less than Container Load，拼箱）'],
+  good: ['义乌（Yiwu）发往塔什干', 'GSR Logistics 的客户经理', 'Imex services LLC', '拼货（LCL）', 'حمل بار از چین به تاشکند با GSR Logistics', '每公斤 9 美元起，3 m³ 起', '海关编码（HS 编码，ТН ВЭД）', '写信给 @GSR_GROUP_AGENT_bot 或 b.e.kodirov@gmail.com', 'BYD · Zeekr · Li Auto', 'power bank', '起订量（MOQ，minimum order quantity）是工厂接受的最小数量', 'حداقل سفارش (MOQ, minimum order quantity)', '国际通用术语为 LCL（Less than Container Load，拼箱）'],
 };
 
 /** The street address: written out in full it is the official address, not untranslated text. */

@@ -56,7 +56,7 @@ const quick = [
    digits — over every digit set the script reads (lib/format.ts decimalPattern). */
 const decimal = { type: 'text', inputmode: 'decimal', autocomplete: 'off', pattern: decimalPattern(lang) } as const;
 /* Sample figures in the locale's own digits and decimal mark: "0,8" / "0.8" / "۰٫۸". */
-const placeholder = { kg: fmtInt(20, lang), dims: [50, 40, 30].map((v) => fmtInt(v, lang)), m3: fmtNumber(0.8, lang) };
+const placeholder = { kg: fmtInt(20, lang), dims: [50, 40, 30].map((v) => fmtInt(v, lang)), m3: fmtNumber(3.5, lang) };
 const modes = [
   { key: 'truck', icon: 'truck', label: t.calc.modes.truck, checked: true },
   { key: 'air', icon: 'plane', label: t.calc.modes.air, checked: false },
@@ -327,7 +327,7 @@ const uid = (s: string) => `${id}-${s}`;
       // The truck sheet prices a volume; weight alone cannot pick a density band.
       if (mode === 'truck' && !(m3 || dims)) { showEmpty(i18n.needVolume); return; }
 
-      // Owner, 2026-11-08: consolidated cargo under the minimum (1 m³) is not carried at all, so there
+      // Owner, 2026-12-26: consolidated cargo under the minimum (3 m³) is not carried at all, so there
       // is no truck price to show — say so, and point to air when the goods can fly.
       const origin = (el<HTMLSelectElement>('origin')?.value || 'yiwu') as Origin;
       const Tx = tariffsForOrigin(T, origin);

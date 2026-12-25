@@ -23,7 +23,7 @@ import { pagePath, itemPath, itemUrl, subFor } from '@/i18n/routes';
 import { services, serviceByKey, serviceSubs, type ServiceMeta } from '@/data/services';
 import type { ServiceContent, ServiceSection } from '@/data/services/types';
 import { guideSlugs } from '@/data/guides';
-import { site, phoneUrl, phone2Url, buyingPhoneUrl, whatsappChat } from '@/lib/site';
+import { site, phoneUrl, buyingPhoneUrl, whatsappChat } from '@/lib/site';
 import { BIDI_CONTROLS, leadAttrs, serviceTeam, telegramFor } from '@/lib/leads';
 import { colon, fmtDate, fmtInt, fmtNumRange, fmtUsd, sep } from '@/lib/format';
 import { faqNode, serviceNode } from '@/lib/schema';
@@ -89,16 +89,14 @@ const tgLead = leadAttrs(team, service.slug.uz, name);
  * message (see lib/leads.ts); the ZWNJ of Persian words is not one of them and stays.
  */
 const waHref = whatsappChat(cta.draft.replace(BIDI_CONTROLS, '').trim());
-/* The number printed under the buttons. On an on-request page it is the WhatsApp number the page's own text gives —
-   a trader saves the number he sees under the WhatsApp button, and the main line is not on WhatsApp. On the five
-   purchasing services (the buying team: sourcing, buying on 1688/Taobao, wholesale, equipment, cars) it is the
-   purchasing department's own line, labelled (owner, 2026-11-18: «Xarid boʻlimi: +998 93 580 92 92», «Ha, xarid
-   sahifalarida»), and the closing band's call button calls it. Elsewhere the main line, as before. */
-const shownPhone: { url: string; display: string; label?: string } = onRequest
-  ? { url: phone2Url, display: site.phone2Display }
-  : team === 'buying'
-    ? { url: buyingPhoneUrl, display: site.buyingPhoneDisplay, label: t.page.buyingPhoneLabel }
-    : { url: phoneUrl, display: site.phoneDisplay };
+/* The number printed under the buttons: the main line, which is also the WhatsApp number (owner, 2026-12-26) and
+   the one the on-request pages give in their text. On the five purchasing services (the buying team: sourcing,
+   buying on 1688/Taobao, wholesale, equipment, cars) it is the purchasing department's own line, labelled (owner,
+   2026-11-18: «Xarid boʻlimi: +998 93 580 92 92», «Ha, xarid sahifalarida»), and the closing band's call button
+   calls it. */
+const shownPhone: { url: string; display: string; label?: string } = team === 'buying'
+  ? { url: buyingPhoneUrl, display: site.buyingPhoneDisplay, label: t.page.buyingPhoneLabel }
+  : { url: phoneUrl, display: site.phoneDisplay };
 const daysFor: Partial<Record<string, [number, number]>> = { truck: tariffs.truck.days as [number, number], air: tariffs.air.days as [number, number], rail: tariffs.rail.days as [number, number] };
 const days = daysFor[service.key];
 /** A figure in ASCII or Persian digits (a fa fact reads "۱۵ تا ۲۵"). */
@@ -133,7 +131,7 @@ const breadcrumbs = [
    has one offer per tier, each with its own price, and the order values it applies to as eligibleTransactionVolume (from the
    $3,000 minimum in goods to the tier's upper limit).
    Every figure is read from tariffs.json, like the number line, the pricing page and the FAQ (one source for the figure).
-   Both services also carry the published order minimum (an order through us totals at least 1 m³) as eligibleQuantity. */
+   Both services also carry the published order minimum (an order through us totals at least 3 m³) as eligibleQuantity. */
 const wholesale = tariffs.extras.wholesale;
 if (wholesale.commissionPct.length !== wholesale.tierUpToUsd.length + 1) throw new Error(`tariffs.json extras.wholesale: ${wholesale.commissionPct.length} commission tiers need ${wholesale.commissionPct.length - 1} limits, found ${wholesale.tierUpToUsd.length}`);
 /** The tier a wholesale offer names, in the English of the JSON-LD: "orders up to $10,000", "orders over $10,000 up to $100,000", "orders over $100,000". */

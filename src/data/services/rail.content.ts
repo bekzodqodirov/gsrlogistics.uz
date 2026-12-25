@@ -4,7 +4,7 @@ import type { ServiceContentSource } from './types';
  * Temir yoʻl va konteyner (FCL) — long-form page content.
  * Owner, 2026-11-09: rail takes whole containers only (FCL: 20GP, 40GP, 40HQ and other types); there is no
  * consolidated cargo (LCL) by rail. A smaller lot that does not need a whole container goes by truck as consolidated cargo,
- * accepted from 1 m³ (owner, 2026-11-08) and priced on the truck page and in the calculator, not here.
+ * accepted from 3 m³ (owner, 2026-12-26) and priced on the truck page and in the calculator, not here.
  * Figures mirror src/data/tariffs.json (updated 2026-12-10): container prices are not published (owner, 2026-12-22), so they read "on request";
  * 20–35 days; extras 1 $/kg inspection, 1% insurance. Container capacities (20ft ≈ 33 m³, 40HQ ≈ 76 m³) are
  * ISO standard values. Keep in sync when tariffs change.
@@ -21,7 +21,7 @@ const content: ServiceContentSource = {
       eyebrow: 'Xizmat 03 — Temir yoʻl va konteyner',
       h1: 'Xitoydan Toshkentga temir yoʻl va konteyner tashish',
       intro:
-        'Temir yoʻl — katta va ogʻir partiyalar uchun eng tejamli yoʻl. 20 va 40 futlik konteyner narxi tez-tez oʻzgaradi, shuning uchun uni soʻrov boʻyicha aytamiz; yuk stansiyadan joʻnatilgach, taxminan 20–35 kunda keladi. Faqat butun konteynerni (FCL: 20GP, 40GP, 40HQ va boshqa turlar) Doʻstiq (Dostiq) yoki Oltinkoʻl (Altinkoʻl) orqali Qozogʻiston temir yoʻli bilan Toshkentga olib kelamiz; kichikroq partiya avto bilan yigʻma yuk sifatida, 1 m³ dan ketadi.',
+        'Temir yoʻl — katta va ogʻir partiyalar uchun eng tejamli yoʻl. 20 va 40 futlik konteyner narxi tez-tez oʻzgaradi, shuning uchun uni soʻrov boʻyicha aytamiz; yuk stansiyadan joʻnatilgach, taxminan 20–35 kunda keladi. Faqat butun konteynerni (FCL: 20GP, 40GP, 40HQ va boshqa turlar) Doʻstiq (Dostiq) yoki Oltinkoʻl (Altinkoʻl) orqali Qozogʻiston temir yoʻli bilan Toshkentga olib kelamiz; kichikroq partiya avto bilan yigʻma yuk sifatida, 3 m³ dan ketadi.',
       facts: [
         { label: 'Muddat, stansiyadan', value: '20–35 kun' },
         { label: '20 futlik konteyner', value: 'soʻrov boʻyicha' },
@@ -33,7 +33,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Temir yoʻl kimga toʻgʻri keladi?',
         body: [
-          'Temir yoʻl fura bilan raqobat qilmaydi — uni toʻldiradi. U butun konteyner oladigan katta partiyalar uchun: yuk ogʻir, zich va shoshilinch boʻlmasa, konteyner 1 kg hisobida avtodan arzon chiqishi mumkin. Kichikroq partiya avto bilan yigʻma yuk sifatida, 1 m³ dan ketadi. Temir yoʻl ob-havoga bogʻliq emas, Xorgosdagi fura navbatlaridan oʻtib ketadi va bitta konteynerga 20 tonnagacha yuk sigʻadi.',
+          'Temir yoʻl fura bilan raqobat qilmaydi — uni toʻldiradi. U butun konteyner oladigan katta partiyalar uchun: yuk ogʻir, zich va shoshilinch boʻlmasa, konteyner 1 kg hisobida avtodan arzon chiqishi mumkin. Kichikroq partiya avto bilan yigʻma yuk sifatida, 3 m³ dan ketadi. Temir yoʻl ob-havoga bogʻliq emas, Xorgosdagi fura navbatlaridan oʻtib ketadi va bitta konteynerga 20 tonnagacha yuk sigʻadi.',
           'Odatda temir yoʻl orqali quyidagilar keladi:',
         ],
         bullets: [
@@ -45,7 +45,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'FCL va LCL nima?',
-          text: 'FCL (Full Container Load) — butun konteyner faqat yukingiz uchun; narx konteyner boʻyicha. LCL (Less than Container Load) — yigʻma yuk: bir necha mijozning yuki birga jamlanib tashiladi. Bizda temir yoʻl orqali faqat butun konteyner (FCL) joʻnatiladi — temir yoʻlda yigʻma yuk qilinmaydi. Yigʻma yuk faqat avto (fura) bilan, 1 m³ dan qabul qilinadi.',
+          text: 'FCL (Full Container Load) — butun konteyner faqat yukingiz uchun; narx konteyner boʻyicha. LCL (Less than Container Load) — yigʻma yuk: bir necha mijozning yuki birga jamlanib tashiladi. Bizda temir yoʻl orqali faqat butun konteyner (FCL) joʻnatiladi — temir yoʻlda yigʻma yuk qilinmaydi. Yigʻma yuk faqat avto (fura) bilan, 3 m³ dan qabul qilinadi.',
           tone: 'info',
         },
       },
@@ -53,7 +53,7 @@ const content: ServiceContentSource = {
         heading: 'Konteyner narxi qanday hisoblanadi?',
         body: [
           'FCL narxi konteyner turi (20GP, 40GP yoki 40HQ), joʻnatish stansiyasi, yukning ogʻirligi va mavsumga bogʻliq. Xitoyning sharqiy shaharlaridan (Ivu, Shanxay, Guanchjou) uzoqroq, Urumchidan yaqinroq. Narx diapazoni keng, chunki temir yoʻl stavkalari har oy oʻzgaradi — yakuniy narxni soʻrov boʻyicha 1–2 kunda aytamiz.',
-          'Temir yoʻlda yigʻma yuk qilinmaydi — narx faqat butun konteyner uchun. Butun konteyner kerak boʻlmagan kichikroq partiya avto bilan yigʻma yuk sifatida ketadi: narx zichlik boʻyicha m³ hisobida, kamida 1 m³ dan — toʻliq jadval «Narxlar» sahifasida.',
+          'Temir yoʻlda yigʻma yuk qilinmaydi — narx faqat butun konteyner uchun. Butun konteyner kerak boʻlmagan kichikroq partiya avto bilan yigʻma yuk sifatida ketadi: narx zichlik boʻyicha m³ hisobida, kamida 3 m³ dan — toʻliq jadval «Narxlar» sahifasida.',
         ],
         table: {
           caption: 'Temir yoʻl tariflari, Xitoy → Toshkent',
@@ -147,7 +147,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Batareya va suyuqlik — konteynerda mumkin',
-          text: 'Aviaga olinmaydigan litiy batareyali texnika, suyuqlik, kosmetika va magnitlar butun temir yoʻl konteynerida qabul qilinadi — toʻgʻri qadoqlash va hujjat bilan. Butun konteyner kerak boʻlmagan kichikroq partiya avto bilan yigʻma yuk sifatida, 1 m³ dan ketadi. Tarkibini oldindan ayting: xavfli yuk sinfiga kirsa, alohida rasmiylashtiruv kerak.',
+          text: 'Aviaga olinmaydigan litiy batareyali texnika, suyuqlik, kosmetika va magnitlar butun temir yoʻl konteynerida qabul qilinadi — toʻgʻri qadoqlash va hujjat bilan. Butun konteyner kerak boʻlmagan kichikroq partiya avto bilan yigʻma yuk sifatida, 3 m³ dan ketadi. Tarkibini oldindan ayting: xavfli yuk sinfiga kirsa, alohida rasmiylashtiruv kerak.',
           tone: 'info',
         },
       },
@@ -182,7 +182,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'FCL va LCL nima?',
-        a: 'FCL — butun konteyner faqat yukingiz uchun, narx konteyner boʻyicha. LCL — yigʻma yuk: bir necha mijozning yuki birga jamlanib tashiladi. Bizda temir yoʻl orqali faqat butun konteyner (FCL) joʻnatiladi; yigʻma yuk esa faqat avto (fura) bilan, 1 m³ dan.',
+        a: 'FCL — butun konteyner faqat yukingiz uchun, narx konteyner boʻyicha. LCL — yigʻma yuk: bir necha mijozning yuki birga jamlanib tashiladi. Bizda temir yoʻl orqali faqat butun konteyner (FCL) joʻnatiladi; yigʻma yuk esa faqat avto (fura) bilan, 3 m³ dan.',
       },
       {
         q: 'Konteynerga qancha yuk sigʻadi?',
@@ -226,7 +226,7 @@ const content: ServiceContentSource = {
       eyebrow: 'Услуга 03 — Ж/д и контейнеры',
       h1: 'Ж/д и контейнерные перевозки из Китая в Ташкент',
       intro:
-        'Железная дорога — самый экономичный путь для крупных и тяжёлых партий. Цены на контейнеры 20 и 40 футов часто меняются, поэтому называем их по запросу; после отправки со станции груз идёт ориентировочно 20–35 дней. Возим только целые контейнеры (FCL: 20GP, 40GP, 40HQ и другие типы) через Достык или Алтынколь по казахстанской железной дороге в Ташкент; партия поменьше едет авто сборным грузом, от 1 м³.',
+        'Железная дорога — самый экономичный путь для крупных и тяжёлых партий. Цены на контейнеры 20 и 40 футов часто меняются, поэтому называем их по запросу; после отправки со станции груз идёт ориентировочно 20–35 дней. Возим только целые контейнеры (FCL: 20GP, 40GP, 40HQ и другие типы) через Достык или Алтынколь по казахстанской железной дороге в Ташкент; партия поменьше едет авто сборным грузом, от 3 м³.',
       facts: [
         { label: 'Срок от станции', value: '20–35 дней' },
         { label: 'Контейнер 20 футов', value: 'по запросу' },
@@ -238,7 +238,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Кому подходит железная дорога?',
         body: [
-          'Железная дорога не конкурирует с фурой — она её дополняет. Она — для крупных партий на целый контейнер: если груз тяжёлый, плотный и не срочный, контейнер может выйти дешевле авто в расчёте на килограмм. Партия поменьше едет авто сборным грузом, от 1 м³. Ж/д не зависит от погоды, обходит очереди фур на Хоргосе, а в один контейнер помещается до 20 тонн.',
+          'Железная дорога не конкурирует с фурой — она её дополняет. Она — для крупных партий на целый контейнер: если груз тяжёлый, плотный и не срочный, контейнер может выйти дешевле авто в расчёте на килограмм. Партия поменьше едет авто сборным грузом, от 3 м³. Ж/д не зависит от погоды, обходит очереди фур на Хоргосе, а в один контейнер помещается до 20 тонн.',
           'По железной дороге обычно везут:',
         ],
         bullets: [
@@ -250,7 +250,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Что такое FCL и LCL?',
-          text: 'FCL (Full Container Load) — целый контейнер только под ваш груз; цена за контейнер. LCL (Less than Container Load) — сборный груз: грузы нескольких клиентов везут вместе. У нас по железной дороге идут только целые контейнеры (FCL) — сборного груза по ж/д нет. Сборный груз принимаем только авто (фурой), от 1 м³.',
+          text: 'FCL (Full Container Load) — целый контейнер только под ваш груз; цена за контейнер. LCL (Less than Container Load) — сборный груз: грузы нескольких клиентов везут вместе. У нас по железной дороге идут только целые контейнеры (FCL) — сборного груза по ж/д нет. Сборный груз принимаем только авто (фурой), от 3 м³.',
           tone: 'info',
         },
       },
@@ -258,7 +258,7 @@ const content: ServiceContentSource = {
         heading: 'Как считается цена контейнера?',
         body: [
           'Цена FCL зависит от типа контейнера (20GP, 40GP или 40HQ), станции отправления, веса груза и сезона. Из восточных городов Китая (Иу, Шанхай, Гуанчжоу) дороже, из Урумчи — дешевле. Диапазон широкий, потому что ж/д ставки меняются каждый месяц — точную цену называем по запросу за 1–2 дня.',
-          'Сборный груз по железной дороге не возим — цена только за целый контейнер. Партия поменьше, которой не нужен целый контейнер, едет авто сборным грузом: цена по кубометрам в зависимости от плотности, от 1 м³ — полная таблица на странице «Цены».',
+          'Сборный груз по железной дороге не возим — цена только за целый контейнер. Партия поменьше, которой не нужен целый контейнер, едет авто сборным грузом: цена по кубометрам в зависимости от плотности, от 3 м³ — полная таблица на странице «Цены».',
         ],
         table: {
           caption: 'Тарифы ж/д, Китай → Ташкент',
@@ -352,7 +352,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Батареи и жидкости — в контейнере можно',
-          text: 'Технику с литиевыми батареями, жидкости, косметику и магниты, которые не берут на авиа, в целый ж/д контейнер принимаем — с правильной упаковкой и документами. Партия поменьше, которой не нужен целый контейнер, едет авто сборным грузом, от 1 м³. Скажите состав заранее: если товар относится к опасным грузам, нужно отдельное оформление.',
+          text: 'Технику с литиевыми батареями, жидкости, косметику и магниты, которые не берут на авиа, в целый ж/д контейнер принимаем — с правильной упаковкой и документами. Партия поменьше, которой не нужен целый контейнер, едет авто сборным грузом, от 3 м³. Скажите состав заранее: если товар относится к опасным грузам, нужно отдельное оформление.',
           tone: 'info',
         },
       },
@@ -387,7 +387,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'Что такое FCL и LCL?',
-        a: 'FCL — целый контейнер только под ваш груз, цена за контейнер. LCL — сборный груз: грузы нескольких клиентов везут вместе. У нас по железной дороге идут только целые контейнеры (FCL), а сборный груз — только авто (фурой), от 1 м³.',
+        a: 'FCL — целый контейнер только под ваш груз, цена за контейнер. LCL — сборный груз: грузы нескольких клиентов везут вместе. У нас по железной дороге идут только целые контейнеры (FCL), а сборный груз — только авто (фурой), от 3 м³.',
       },
       {
         q: 'Сколько груза помещается в контейнер?',
@@ -431,7 +431,7 @@ const content: ServiceContentSource = {
       eyebrow: 'Service 03 — Rail & containers',
       h1: 'Rail and container shipping from China to Tashkent',
       intro:
-        'Rail is the most economical route for large, heavy consignments. Prices for 20ft and 40ft containers change often, so we quote them on request; once dispatched from the station, a container arrives in roughly 20–35 days. We ship whole containers only (FCL: 20GP, 40GP, 40HQ and other types) through Dostyk or Altynkol on the Kazakh railway to Tashkent; smaller lots go by truck as consolidated cargo, from 1 m³.',
+        'Rail is the most economical route for large, heavy consignments. Prices for 20ft and 40ft containers change often, so we quote them on request; once dispatched from the station, a container arrives in roughly 20–35 days. We ship whole containers only (FCL: 20GP, 40GP, 40HQ and other types) through Dostyk or Altynkol on the Kazakh railway to Tashkent; smaller lots go by truck as consolidated cargo, from 3 m³.',
       facts: [
         { label: 'Transit from the station', value: '20–35 days' },
         { label: '20ft container', value: 'on request' },
@@ -443,7 +443,7 @@ const content: ServiceContentSource = {
       {
         heading: 'Who is rail for?',
         body: [
-          'Rail does not compete with the truck — it complements it. It is for large lots that take a whole container: when the consignment is heavy, dense and not urgent, a container can beat road per kilogram. A smaller lot goes by truck as consolidated cargo, from 1 m³. Rail is independent of the weather, bypasses the truck queues at Khorgos, and one container carries up to 20 tonnes.',
+          'Rail does not compete with the truck — it complements it. It is for large lots that take a whole container: when the consignment is heavy, dense and not urgent, a container can beat road per kilogram. A smaller lot goes by truck as consolidated cargo, from 3 m³. Rail is independent of the weather, bypasses the truck queues at Khorgos, and one container carries up to 20 tonnes.',
           'Typical rail shipments:',
         ],
         bullets: [
@@ -455,7 +455,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'What are FCL and LCL?',
-          text: 'FCL (Full Container Load) is a whole container for your cargo only, priced per container. LCL (Less than Container Load) is consolidated cargo: several clients’ goods travel together. By rail we ship whole containers (FCL) only — there is no consolidated cargo by rail. We accept consolidated cargo by truck only, from 1 m³.',
+          text: 'FCL (Full Container Load) is a whole container for your cargo only, priced per container. LCL (Less than Container Load) is consolidated cargo: several clients’ goods travel together. By rail we ship whole containers (FCL) only — there is no consolidated cargo by rail. We accept consolidated cargo by truck only, from 3 m³.',
           tone: 'info',
         },
       },
@@ -463,7 +463,7 @@ const content: ServiceContentSource = {
         heading: 'How is the container price calculated?',
         body: [
           'The FCL price depends on the container type (20GP, 40GP or 40HQ), the departure station, the cargo weight and the season. Eastern Chinese cities (Yiwu, Shanghai, Guangzhou) cost more than Urumqi. The range is wide because rail rates change every month — we confirm the exact price on request within 1–2 days.',
-          'We do not run consolidated cargo by rail — the price is for a whole container only. A smaller lot that does not need a whole container goes by truck as consolidated cargo, priced per cubic metre by density, from 1 m³ — the full table is on the Pricing page.',
+          'We do not run consolidated cargo by rail — the price is for a whole container only. A smaller lot that does not need a whole container goes by truck as consolidated cargo, priced per cubic metre by density, from 3 m³ — the full table is on the Pricing page.',
         ],
         table: {
           caption: 'Rail rates, China → Tashkent',
@@ -557,7 +557,7 @@ const content: ServiceContentSource = {
         ],
         callout: {
           title: 'Batteries and liquids are fine in a container',
-          text: 'Devices with lithium batteries, liquids, cosmetics and magnets that air cargo refuses are accepted in a whole rail container — with proper packaging and documents. A smaller lot that does not need a whole container goes by truck as consolidated cargo, from 1 m³. Tell us the contents in advance: if the goods count as dangerous cargo, separate paperwork is needed.',
+          text: 'Devices with lithium batteries, liquids, cosmetics and magnets that air cargo refuses are accepted in a whole rail container — with proper packaging and documents. A smaller lot that does not need a whole container goes by truck as consolidated cargo, from 3 m³. Tell us the contents in advance: if the goods count as dangerous cargo, separate paperwork is needed.',
           tone: 'info',
         },
       },
@@ -592,7 +592,7 @@ const content: ServiceContentSource = {
       },
       {
         q: 'What are FCL and LCL?',
-        a: 'FCL is a whole container for your cargo only, priced per container. LCL is consolidated cargo: several clients’ goods travel together. By rail we ship whole containers (FCL) only; consolidated cargo goes by truck only, from 1 m³.',
+        a: 'FCL is a whole container for your cargo only, priced per container. LCL is consolidated cargo: several clients’ goods travel together. By rail we ship whole containers (FCL) only; consolidated cargo goes by truck only, from 3 m³.',
       },
       {
         q: 'How much fits in a container?',

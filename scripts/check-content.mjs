@@ -300,10 +300,11 @@ const FORBIDDEN = [
   // ...and equally, we no longer receive Guangzhou cargo only "through partners": there is an address.
   [/(Guanchjou|Гуанчжоу|Guangzhou)[^.!?]{0,80}(hamkorlar orqali|через партнёров|through partners)/i, 'stale "through partners" claim for Guangzhou'],
   [/(hamkorlar orqali|через партнёров|through partners)[^.!?]{0,80}(Guanchjou|Гуанчжоу|Guangzhou)/i, 'stale "through partners" claim for Guangzhou'],
-  // Owner, 2026-11-08: consolidated cargo starts at 1 m³ and nothing smaller is carried by truck. The old
+  // Owner, 2026-12-26: consolidated cargo starts at 3 m³ (1 m³ until then) and nothing smaller is carried by truck. The old
   // 0,1 m³ billing floor and the small-order offers must not come back (the Cyrillic pages print м³).
-  [/(?<![\d.,])0[.,]1\s?(?:m³|м³|m3)(?!\d)/i, 'stale truck minimum 0,1 m³ — consolidated cargo starts at 1 m³'],
-  [/1 donadan olamiz|выкупаем от 1 шт|we buy from 1 piece|undan kichik joyni ham olamiz|место меньше мы примем|we take a smaller piece|Kichik posilkalarni ham yigʻma yukka|Small parcels join the consolidated/i, 'offers small orders or sub-minimum truck cargo — the minimum is 1 m³'],
+  [/(?<![\d.,])0[.,]1\s?(?:m³|м³|m3)(?!\d)/i, 'stale truck minimum 0,1 m³ — consolidated cargo starts at 3 m³'],
+  [/(?:kamida|камида|at least|accepted from|starts at|under|принимаем от|берём от|меньше|объёмом от)\s1\s?(?:m³|м³|m3)(?!\d)/i, 'stale truck minimum 1 m³ — consolidated cargo starts at 3 m³'],
+  [/1 donadan olamiz|выкупаем от 1 шт|we buy from 1 piece|undan kichik joyni ham olamiz|место меньше мы примем|we take a smaller piece|Kichik posilkalarni ham yigʻma yukka|Small parcels join the consolidated/i, 'offers small orders or sub-minimum truck cargo — the minimum is 3 m³'],
   // Owner, 2026-11-09: rail takes whole containers only (20GP, 40GP, 40HQ and other types); there is
   // no consolidated (LCL) cargo by rail, and consolidated cargo travels by truck only. The FCL/LCL
   // glossary definitions stay; what must not come back is an offer of rail LCL: a choice between FCL
@@ -358,7 +359,7 @@ const stoppedBy = (s, norm = normalize(s)) => [
  *                     our own warehouse" is the fact the page has to state.
  *   request.figure    no price, no time, no volume and no area is published for these services, so NO such figure
  *                     may stand on the page at all — a hero fact «7–10 kun», a table cell, "storage up to 30 days",
- *                     "2,000 m²" — unless its sentence names the China → Tashkent route («1 m³ … Xitoydan
+ *                     "2,000 m²" — unless its sentence names the China → Tashkent route («3 m³ … Xitoydan
  *                     Toshkentga»). The claim rules *.afghanFigure need the place name in the same sentence; a fact
  *                     tile or the next sentence has none. The cards of the related services are read too:
  *                     since 2026-11-12 a tariff service prints no number line on these pages.
@@ -480,14 +481,14 @@ const PAGE_CLAIMS = [
       '7–10 days Transit time', 'A full truck costs from $3,000.', 'Cargo can stay in the warehouse for up to 30 days.', 'Storage for up to three years.', 'The warehouse covers 2,000 m².', 'It is on the road for 5–7 days.',
       '7–10 天 时效', '整车运费 3000 美元起。', '货物可在仓库存放最长 30 天。', '最长可存放三年。', '仓库面积 2,000 平方米。',
       '۷ تا ۱۰ روز زمان حمل', 'کرایهٔ کامیون دربست از ۳٬۰۰۰ دلار.', 'بار تا ۳۰ روز در انبار می‌ماند.', 'نگهداری تا سه سال.', 'مساحت انبار ۲٬۰۰۰ متر مربع است.'],
-    good: ['Saytdagi 1 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.', 'Сайтдаги 1 м³ минимум Хитойдан Тошкентга келадиган йиғма юкка тегишли.', 'Минимум 1 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.',
-      'The 1 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.', '本网站公布的 1 m³ 最低起运量，适用于从中国发往塔什干的拼货。', 'حداقل ۱ متر مکعب که در این سایت آمده، مربوط به بار تجمیعی از چین به تاشکند است.',
+    good: ['Saytdagi 3 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.', 'Сайтдаги 3 м³ минимум Хитойдан Тошкентга келадиган йиғма юкка тегишли.', 'Минимум 3 м³, указанный на сайте, относится к сборному грузу из Китая в Ташкент.',
+      'The 3 m³ minimum published on this site applies to consolidated cargo from China to Tashkent.', '本网站公布的 3 m³ 最低起运量，适用于从中国发往塔什干的拼货。', 'حداقل ۳ متر مکعب که در این سایت آمده، مربوط به بار تجمیعی از چین به تاشکند است.',
       'Soʻrov boʻyicha Narx va muddat', 'Du–Sha 9:00–19:00', '+998 00 000 00 00', 'Yangilangan: 2026-yil 12-noyabr', 'Обновлено: 12 ноября 2026 г.', 'Updated: November 12, 2026', '更新日期：2026年11月12日', '周一至周六 9:00–19:00', 'همه روزه به‌جز یکشنبه، ۹:۰۰ تا ۱۹:۰۰', 'آخرین به‌روزرسانی: ۲۰۲۶/۱۱/۱۲',
       'Vazirlar Mahkamasining 2022-yil 31-dekabrdagi 737-son qaroriga koʻra', 'Under Article 119 of the Customs Code of Uzbekistan', '部长内阁第 737 号决议批准的条例（2026年11月现行版本）', 'طبق مصوبهٔ شمارهٔ ۷۳۷ هیئت وزیران ازبکستان مورخ ۲۰۲۲/۱۲/۳۱', 'Xizmat 11 — Afgʻoniston', '01',
       'Bugungi kunda yetkazish nuqtalari shu ikkita.', 'Today these are the two delivery points.', 'Saqlash muddati va narxini menejer yukingiz boʻyicha aytadi.'] },
   { id: 'guide.figure', pages: GUIDE_PAGE, re: REQUEST_FIGURE, ok: GUIDE_FIGURE_OK, units: 'sentences',
     msg: 'a time, a price, a volume or an area on a guide about the on-request services, in a sentence that names no source of law — a figure of the law passes beside its article, code, resolution, regulation or convention ("Under Article 218 of the Customs Code … within 10 days"), a figure of the China → Tashkent route in a sentence that names China and Tashkent; the company publishes no figure for these services',
-    bad: ['The truck is on the road for 5–7 days.', 'A full truck costs from $3,000.', 'We file the transit declaration within two hours.', 'Transit through Uzbekistan usually takes three days.', 'Cargo can stay in the warehouse for up to 30 days.', 'How long does it take? Usually 10–12 days.', 'The crossing takes about a week.', 'The warehouse covers 2,000 m².', 'Consolidated cargo is accepted from 1 m³.',
+    bad: ['The truck is on the road for 5–7 days.', 'A full truck costs from $3,000.', 'We file the transit declaration within two hours.', 'Transit through Uzbekistan usually takes three days.', 'Cargo can stay in the warehouse for up to 30 days.', 'How long does it take? Usually 10–12 days.', 'The crossing takes about a week.', 'The warehouse covers 2,000 m².', 'Consolidated cargo is accepted from 3 m³.',
       'Fura yoʻlda 5–7 kun boʻladi.', 'Butun fura narxi — 3 000 dollardan.', 'Tranzit deklaratsiyasini ikki soatda topshiramiz.', 'Oʻzbekiston orqali tranzit odatda uch kun davom etadi.', 'Ruxsatnoma 3 ish kunida tayyor boʻladi.', 'Фура йўлда 5–7 кун бўлади.', 'Транзит декларациясини икки соатда топширамиз.',
       'Фура в пути 5–7 дней.', 'Целая фура — от 3 000 долларов.', 'Транзитную декларацию подаём за два часа.', 'Транзит через Узбекистан обычно занимает три дня.', 'Разрешение готово за 3 рабочих дня.',
       '卡车在途 5–7 天。', '整车运费 3000 美元起。', '我们两小时内提交过境报关单。', '过境乌兹别克斯坦一般需要三天。',
@@ -506,7 +507,7 @@ const PAGE_CLAIMS = [
       'По статье 218 Таможенного кодекса товары, перевозимые автотранспортом под таможенным контролем, должны быть доставлены в течение 10 дней.', 'По Положению, утверждённому постановлением № 737, поданная заранее декларация аннулируется, если товары не предъявлены в течение 30 дней.',
       '根据《海关法典》第 218 条，在海关监管下经公路运输的货物须在 10 天内运抵。', '根据部长内阁第 737 号决议批准的条例，提前提交的报关单如货物未在 30 天内交验即予撤销。',
       'طبق مادهٔ ۲۱۸ قانون گمرک، کالایی که تحت نظارت گمرک با حمل‌ونقل جاده‌ای برده می‌شود باید ظرف ۱۰ روز تحویل شود.', 'طبق مقرراتی که با مصوبهٔ شمارهٔ ۷۳۷ هیئت وزیران تصویب شده، اظهارنامه‌ای که از پیش ثبت شده اگر کالا ظرف ۳۰ روز ارائه نشود باطل می‌شود.',
-      'The 15–25 days and the 1 m³ minimum published on this site belong to consolidated cargo from China to Tashkent, not to Afghanistan.', 'Saytdagi 15–25 kun va 1 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.', '15–25 дней и минимум 1 м³, указанные на сайте, относятся к сборному грузу из Китая в Ташкент.',
+      'The 15–25 days and the 3 m³ minimum published on this site belong to consolidated cargo from China to Tashkent, not to Afghanistan.', 'Saytdagi 15–25 kun va 3 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli.', '15–25 дней и минимум 3 м³, указанные на сайте, относятся к сборному грузу из Китая в Ташкент.',
       'Mazar-i-Sharif is about 80 km from Hairatan.', 'Afghanistan acceded to the CMR Convention in October 2020.', 'Resolution No. 737 of December 31, 2022', 'Updated: November 12, 2026 · 8 min · Author: GSR Logistics', 'Price and timing are on request: the manager calculates them for your cargo.',
       'Yangilangan: 2026-yil 12-noyabr · 8 daqiqa · Muallif: GSR Logistics', 'Янгиланган: 2026-йил 12-ноябрь · 8 дақиқа · Муаллиф: GSR Logistics', 'Обновлено: 12 ноября 2026 г. · 8 мин · Автор: GSR Logistics', '更新日期：2026年11月12日 · 8 分钟阅读 · 作者：GSR Logistics', 'آخرین به‌روزرسانی: ۲۰۲۶/۱۱/۱۲ • ۸ دقیقه مطالعه • نویسنده: GSR Logistics'] },
   { id: 'request.type', pages: GUARDED_PAGE, re: WAREHOUSE_TYPE, units: 'blocks',
