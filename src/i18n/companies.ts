@@ -21,6 +21,8 @@ export interface CompaniesStrings {
   offerHeading: string;
   /** In the order of `offerServices` in CompaniesPage.astro: rail, truck, equipment, transit. */
   offer: TitledText[];
+  /** One line under the offer cards pointing to the GSR FTL site (lib/site.ts ftlUrl): sentence, then the link text. */
+  ftlNote: { text: string; link: string };
   docsHeading: string;
   docsIntro: string;
   docs: string[];
@@ -61,6 +63,7 @@ const uz: CompaniesStrings = {
     { title: 'Uskunalar va ishlab chiqarish liniyalari', text: 'Zavodni topish va tekshirishdan bojxona va oʻrnatishgacha — bitta shartnoma bilan.' },
     { title: 'Tranzit va Afgʻoniston', text: 'Oʻzbekiston orqali tranzit hujjatlari va Hayraton hamda Mozori Sharifgacha fura.' },
   ],
+  ftlNote: { text: 'Butun fura va butun konteyner boʻyicha alohida sayt:', link: 'GSR FTL — ftl.gsrlogistics.uz' },
   docsHeading: 'Buxgalter va yurist uchun',
   docsIntro: 'Yuk oʻz firmangiz nomiga import qilinganda quyidagi hujjatlar tayyorlanadi.',
   docs: [
@@ -118,6 +121,7 @@ const ru: CompaniesStrings = {
     { title: 'Оборудование и производственные линии', text: 'От поиска и проверки завода до таможни и монтажа — по одному договору.' },
     { title: 'Транзит и Афганистан', text: 'Документы на транзит через Узбекистан и фура до Хайратона и Мазари-Шарифа.' },
   ],
+  ftlNote: { text: 'Для целых фур и целых контейнеров есть отдельный сайт:', link: 'GSR FTL — ftl.gsrlogistics.uz' },
   docsHeading: 'Для бухгалтера и юриста',
   docsIntro: 'Когда груз импортируется на вашу фирму, готовятся следующие документы.',
   docs: [
@@ -175,6 +179,7 @@ const en: CompaniesStrings = {
     { title: 'Equipment and production lines', text: 'From finding and checking the factory to customs and installation, under one contract.' },
     { title: 'Transit and Afghanistan', text: 'Documents for transit through Uzbekistan, and trucks to Hairatan and Mazar-i-Sharif.' },
   ],
+  ftlNote: { text: 'Whole trucks and whole containers have their own site:', link: 'GSR FTL — ftl.gsrlogistics.uz' },
   docsHeading: 'For your accountant and lawyer',
   docsIntro: 'When the cargo is imported in your company’s name, these documents are prepared.',
   docs: [

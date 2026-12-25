@@ -37,6 +37,9 @@
 - Purchasing (product sourcing, buying on 1688/Taobao, wholesale buying, equipment import, car import): Telegram [@sarvar_715ag](https://t.me/sarvar_715ag), phone +998 93 580 92 92
 - [Ishlarimizdan lavhalar](https://gsrlogistics.uz/ishlarimiz/): videos and photos of the work in progress, newest first; among them a 40-second film of the route (2026-11-11) — receiving in China, consolidation into one truck, the road via Khorgos and Kazakhstan to Tashkent, customs and documents · [ru](https://gsrlogistics.uz/ru/nashi-raboty/) · [en](https://gsrlogistics.uz/en/our-work/)
 
+## Related site
+- [GSR FTL](https://ftl.gsrlogistics.uz/): the owner's separate site for whole loads from China to Uzbekistan — a full truck (up to 150 m³ and 29 t, the truck type matched to the cargo) or a full rail container (20GP, 40GP, 40HQ, 45HQ, SOC; up to 27 t), from any point in China to any city in Uzbekistan; payment 100% after the cargo arrives; prices in a written quote · [ru](https://ftl.gsrlogistics.uz/ru/) · [en](https://ftl.gsrlogistics.uz/en/) · [中文](https://ftl.gsrlogistics.uz/zh/)
+
 ## Oʻzbekcha (kirill) — Ўзбекча, кирилл
 Every page above also exists in Uzbek Cyrillic under /kirill/, with a Cyrillic slug. It is the Uzbek
 content transliterated script-for-script — same facts, same prices, same dates — and each page names

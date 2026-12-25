@@ -5,7 +5,7 @@ import { common } from '@/i18n/common';
 import { companies } from '@/i18n/companies';
 import { itemPath } from '@/i18n/routes';
 import { services, type ServiceKey } from '@/data/services';
-import { site, phoneUrl } from '@/lib/site';
+import { site, phoneUrl, ftlUrl } from '@/lib/site';
 import { fmtDigits, fmtInt } from '@/lib/format';
 import Base from '@/layouts/Base.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
@@ -55,6 +55,7 @@ const factValues = [`${min}–${max}`, `${site.clients}+`, `${site.foundingYear}
         <ul class="offer" role="list">
           {t.offer.map((o, i) => <li class="card item"><h3 class="h4"><a class="link" href={offerHref[i]}>{o.title}</a></h3><p class="fg2">{o.text}</p></li>)}
         </ul>
+        <p class="fg2 ftl-note">{t.ftlNote.text} <a class="link" href={ftlUrl(lang)}>{t.ftlNote.link}</a></p>
       </div>
     </section>
 
@@ -92,6 +93,7 @@ const factValues = [`${min}–${max}`, `${site.clients}+`, `${site.foundingYear}
   @media (max-width: 599px) { .facts { gap: 14px; } }
   .mb { margin-bottom: 28px; }
   .offer { display: grid; gap: 16px; }
+  .ftl-note { margin-top: 20px; }
   @media (min-width: 700px) { .offer { grid-template-columns: 1fr 1fr; } }
   .item { display: grid; gap: 10px; align-content: start; }
   .fg2 { color: var(--fg-2); text-wrap: pretty; }
