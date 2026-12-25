@@ -14,8 +14,8 @@
  *   - the code is GSR- + 10 characters of a 32-letter alphabet from crypto.getRandomValues, minted
  *     once per click, the SAME string in lead= and in the message, reused (sessionStorage, 60 min)
  *     only for the same team;
- *   - the message: "Kod: GSR-…" on the first line, one summary line under it, nothing that could
- *     read as a second code.
+ *   - the message: "Kod: GSR-…" on the first line, one summary line under it (ending with the link the
+ *     visitor came by, when it is known — `leadSource`), nothing that could read as a second code.
  *
  * Until GSR deploys the endpoint every call ends in the fallback. That is expected, and there is
  * deliberately no switch and no memory of failures: routing starts the moment the endpoint answers.
@@ -142,10 +142,31 @@ export function oneLine(summary: string): string {
  * it. The code word stays ASCII on zh and fa ("Code"), so the first line is plain left-to-right text
  * whatever language the summary under it is in.
  */
-export function composeMessage(codeWord: string, code: string, summary: string): string {
+export function composeMessage(codeWord: string, code: string, summary: string, source = ''): string {
   const word = codeWord.replace(BIDI_CONTROLS, '').trim();
-  const line = oneLine(summary);
+  const line = [oneLine(summary), source].filter(Boolean).join(' • ');
   return line ? `${word}: ${code}\n${line}` : `${word}: ${code}`;
+}
+
+/**
+ * Which of GSR's own links brought the visitor: `?utm_source=instagram` on a link in the Instagram bio
+ * or an ad puts "Instagram" at the end of the message, so the manager sees where the client came from.
+ * Only the names below count, so nothing from the address bar reaches the message as typed. Kept for
+ * the tab (sessionStorage), because the visitor may open a few pages before writing.
+ */
+const SOURCES: Record<string, string> = { instagram: 'Instagram', facebook: 'Facebook', telegram: 'Telegram', google: 'Google', yandex: 'Yandex', olx: 'OLX' };
+const SOURCE_KEY = 'gsr_source';
+const knownSource = (v: string | null): string => (v && Object.hasOwn(SOURCES, v) ? v : '');
+
+/** Called once per page load; a page opened without a known utm_source keeps the one already remembered. */
+export function rememberSource(): void {
+  const source = knownSource(new URLSearchParams(location.search).get('utm_source')?.toLowerCase() ?? null);
+  if (!source) return;
+  try { sessionStorage.setItem(SOURCE_KEY, source); } catch { /* not remembered */ }
+}
+
+export function leadSource(): string {
+  try { return SOURCES[knownSource(sessionStorage.getItem(SOURCE_KEY))] ?? ''; } catch { return ''; }
 }
 
 export const telegramUrl = (username: string, text: string) => 'https://t.me/' + username + '?text=' + encodeURIComponent(text);
@@ -158,7 +179,7 @@ export async function assign(cfg: AssignConfig, req: LeadRequest): Promise<LeadR
   const direct = isDirect(cfg, req.team);
   const fromSystem = direct ? null : await askManager(cfg.endpoint, { team: req.team, code, topic: req.topic, lang: req.lang });
   const username = fromSystem || fallbackUsername(cfg, req.team);
-  const text = composeMessage(req.codeWord, code, req.summary);
+  const text = composeMessage(req.codeWord, code, req.summary, leadSource());
   return { username, text, url: telegramUrl(username, text), code, assigned: !!fromSystem, direct };
 }
 
