@@ -141,6 +141,8 @@ const brands: KeepLatin[] = [
   { latin: 'GSR Logistics', suffixable: true }, // the guides use the possessive: GSR Logistics-нинг
   // The name the brand also goes by on social media (schema.ts alternateName) — never `GSR Гроуп`.
   { latin: 'GSR Group', suffixable: true },
+  // The owner's site for whole trucks and containers (ftl.gsrlogistics.uz): a brand, never `GSR ФТЛ`.
+  { latin: 'GSR FTL', suffixable: true },
   // The legal entity, exactly as the owner spelled it: the footer prints it untransliterated, so the prose must match.
   { latin: 'Imex services LLC', suffixable: true },
   { latin: 'GSR', suffixable: true },
@@ -225,7 +227,7 @@ const codes: KeepLatin[] = [
 
   // Incoterms, shipping and container codes. International, always Latin, and what the
   // freight forwarder writes on the paperwork.
-  { latin: 'LCL' }, { latin: 'FCL' },
+  { latin: 'LCL' }, { latin: 'FCL' }, { latin: 'FTL' },
   { latin: '20ft' }, { latin: '40ft' },
   { latin: '20GP' }, { latin: '40GP' }, { latin: '40HQ' }, // ISO container types the owner names
   { latin: 'HC', exactCase: true }, // high cube container

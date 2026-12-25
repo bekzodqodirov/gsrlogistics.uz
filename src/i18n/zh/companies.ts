@@ -20,6 +20,7 @@ export const zh: CompaniesStrings = {
     { title: '设备与生产线', text: '从寻找和核查工厂到清关与安装，一份合同完成。' },
     { title: '过境运输与阿富汗', text: '办理经乌兹别克斯坦过境的单证，卡车运至海拉顿和马扎里沙里夫。' },
   ],
+  ftlNote: { text: '整车和整柜业务有单独的网站：', link: 'GSR FTL — ftl.gsrlogistics.uz' },
   docsHeading: '供财务和法务参考',
   docsIntro: '以贵公司名义进口货物时，将准备以下单证。',
   docs: [

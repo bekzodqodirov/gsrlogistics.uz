@@ -194,6 +194,14 @@ export const phone2Url = `tel:${site.phone2E164}`;
 export const buyingPhoneUrl = `tel:${site.buyingPhoneE164}`;
 export const whatsappUrl = `https://wa.me/${site.whatsapp}`;
 /**
+ * GSR FTL — the owner's separate site for whole trucks and whole containers (live 2026-12-25),
+ * with pages in Uzbek (/), Russian (/ru/), English (/en/) and Chinese (/zh/). Cyrillic readers get
+ * the Uzbek page and Persian readers the English one. Linked from the footer and /kompaniyalar-uchun/.
+ */
+export const ftlSite = 'https://ftl.gsrlogistics.uz';
+const ftlPaths: Record<string, string> = { ru: '/ru/', en: '/en/', zh: '/zh/', fa: '/en/' };
+export const ftlUrl = (lang: string): string => ftlSite + (ftlPaths[lang] ?? '/');
+/**
  * The day the hub pages (home, services index, FAQ) last changed in substance: their dateModified, modified-time meta
  * and sitemap lastmod. It is NOT the tariff date (tariffs.json `updated`, the one the price captions print) — a new
  * service group or FAQ group changes these pages without changing a tariff. Bump it with such a change.

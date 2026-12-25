@@ -4,7 +4,7 @@ import { pagePath, itemPath } from '@/i18n/routes';
 import { common } from '@/i18n/common';
 import { worksStrings } from '@/i18n/works';
 import { companies } from '@/i18n/companies';
-import { site, phoneUrl, phone2Url, whatsappUrl, telegramUrl, telegramGroupUrl, instagramUrl, facebookUrl, telegramChat } from '@/lib/site';
+import { site, ftlUrl, phoneUrl, phone2Url, whatsappUrl, telegramUrl, telegramGroupUrl, instagramUrl, facebookUrl, telegramChat } from '@/lib/site';
 import { approxLeads, endSentence, fmtInt, fmtRange, joinSentences, sep, sepMark } from '@/lib/format';
 import { services } from '@/data/services';
 import tariffs from '@/data/tariffs.json';
@@ -17,6 +17,15 @@ const t = pick(lang, common);
 /** The works page ("Ishlarimizdan lavhalar") sits in the company list right after About. */
 const worksLabel = pick(lang, worksStrings).navLabel;
 const companiesLabel = pick(lang, companies).navLabel;
+/** The sister site for whole trucks and containers, listed right after "For companies". Brand first, so a
+ * narrow column wraps the description and never splits "GSR FTL" (Persian keeps it last: right-to-left). */
+const ftlLabel = pick(lang, {
+  uz: 'GSR FTL: butun fura va konteyner',
+  ru: 'GSR FTL: целая фура и контейнер',
+  en: 'GSR FTL: full truck and container',
+  zh: 'GSR FTL：整车和整柜',
+  fa: 'کامیون و کانتینر کامل: GSR FTL',
+});
 const year = new Date().getFullYear();
 // Three words that live nowhere else. Written as one localized record rather than three inline
 // ternaries so the Cyrillic branch comes from `pick` like every other string on the page — a
@@ -64,7 +73,7 @@ const copyrightLine = joinSentences(copyright, t.footer.rights);
         <details class="footer-group" open>
           <summary><h2 class="footer-h">{t.footer.company}</h2><Icon name="chevron-down" size={16} /></summary>
           <ul role="list">
-            {t.nav.map((n) => <><li><a href={pagePath(lang, n.key)}>{n.label}</a></li>{n.key === 'about' && <><li><a href={pagePath(lang, 'companies')}>{companiesLabel}</a></li><li><a href={pagePath(lang, 'works')}>{worksLabel}</a></li></>}</>)}
+            {t.nav.map((n) => <><li><a href={pagePath(lang, n.key)}>{n.label}</a></li>{n.key === 'about' && <><li><a href={pagePath(lang, 'companies')}>{companiesLabel}</a></li><li><a href={ftlUrl(lang)}>{ftlLabel}</a></li><li><a href={pagePath(lang, 'works')}>{worksLabel}</a></li></>}</>)}
             <li><a href={pagePath(lang, 'privacy')}>{t.footer.privacy}</a></li>
           </ul>
         </details>
