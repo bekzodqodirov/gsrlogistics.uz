@@ -137,7 +137,7 @@ const markR = 'M0 50 L43.3 25 L43.3 -25 L22.3 -37.1 L-20 -12.7 L-20 5.77 L28.3 -
 <script>
   // Lazy-load the GSAP module only when the live journey is within one viewport of the fold, and run its setup
   // only once the main thread is idle (≤ 1.5 s wait) so a tap on the hero CTAs never lands inside it (INP).
-  // The observer itself is armed after `load`: with a one-viewport rootMargin it fires immediately on a
+  // The observer itself is armed after `load`, by the first scroll, touch, pointer or key: with a one-viewport rootMargin it fires immediately on a
   // 900px-tall screen, which put the 55 KB gz GSAP chunk on the critical path against the hero's own resources.
   const root = document.querySelector<HTMLElement>('[data-journey].is-live');
   if (root) {
@@ -154,8 +154,20 @@ const markR = 'M0 50 L43.3 25 L43.3 -25 L22.3 -37.1 L-20 -12.7 L-20 5.77 L28.3 -
       }, { rootMargin: '100% 0px 100% 0px' });
       io.observe(root);
     };
-    if (document.readyState === 'complete') observe();
-    else window.addEventListener('load', observe, { once: true });
+    // Armed by the first sign of a visitor, not by `load`: on a phone the section is within one viewport of
+    // the fold from the start, so every visit paid for GSAP's setup (about 450 ms of blocked main thread
+    // in Lighthouse) before anyone had scrolled. A page restored part-way down is armed at once.
+    const signs = ['scroll', 'wheel', 'touchstart', 'pointerdown', 'pointermove', 'keydown'] as const;
+    const arm = () => {
+      signs.forEach((e) => window.removeEventListener(e, arm));
+      observe();
+    };
+    const wait = () => {
+      if (window.scrollY > 0 || location.hash) observe();
+      else signs.forEach((e) => window.addEventListener(e, arm, { passive: true }));
+    };
+    if (document.readyState === 'complete') wait();
+    else window.addEventListener('load', wait, { once: true });
   }
 </script>
 

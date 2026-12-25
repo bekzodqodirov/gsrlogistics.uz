@@ -2,6 +2,7 @@
 import { langMeta, locales, type Locale } from '@/i18n/config';
 import { alternates, pageUrl, subFor, type PageKey } from '@/i18n/routes';
 import { site } from '@/lib/site';
+import { snippetFor } from '@/data/snippets';
 
 interface Props {
   lang: Locale;
@@ -22,6 +23,8 @@ const siteUrl = Astro.site ?? new URL(site.url);
 // canonical of /kirill/хизматлар/авто-карго/ would collapse to the services index.
 const canonical = pageUrl(siteUrl, lang, pageKey, subs && subFor(lang, pageKey, subs));
 const alts = alternates(siteUrl, pageKey, subs);
+/** Hand-written title and description (src/data/snippets.ts): printed as written, never cut. A noindex page borrows a route key, not its snippet. */
+const snippet = noindex ? undefined : snippetFor(lang, pageKey, subs?.uz);
 const ogImageAbs = new URL(ogImage, siteUrl).toString();
 /**
  * <title> must stay legible in a SERP (~580px) while the page keeps its long, question-shaped H1
@@ -112,6 +115,7 @@ function zhCut(text: string, budget: number, kind: 'title' | 'description'): str
 const fa = lang === 'fa';
 const titleBudget = lang === 'uzc' ? 56 : fa ? 58 : 62;
 const shortTitle = (() => {
+  if (snippet) return snippet.title;
   if (lang === 'zh') return zhCut(title, ZH_TITLE_EM, 'title');
   if (title.length <= titleBudget) return title;
   const m = title.match(new RegExp(`^(.{20,${titleBudget}}?[?:—${fa ? '؟' : ''}])\\s`));
@@ -120,12 +124,15 @@ const shortTitle = (() => {
   if (fa) return cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s|,:—،؛]+(?:GSR|\S{1,2})$/u, '').replace(/[,:—|،؛]$/, '').trim() + '…';
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s|,:—]+(?:GSR|\S{1,2})$/u, '').replace(/[,:—|]$/, '').trim() + '…';
 })();
+/** The longest title that still leaves room for " — GSR Logistics" inside 580px; Cyrillic letters are wider. */
+const brandRoom = fa ? 42 : lang === 'ru' || lang === 'uzc' ? 40 : 45;
 const fullTitle =
   lang === 'zh'
     ? shortTitle.includes(site.name) || emWidth(`${shortTitle}${ZH_BRAND_JOIN}${site.name}`) > ZH_TITLE_EM ? shortTitle : `${shortTitle}${ZH_BRAND_JOIN}${site.name}`
-    : shortTitle.includes(site.name) || shortTitle.length > (fa ? 42 : 48) ? shortTitle : `${shortTitle} — ${site.name}`;
+    : shortTitle.includes(site.name) || shortTitle.length > brandRoom ? shortTitle : `${shortTitle} — ${site.name}`;
 // Meta description: trim to ≤160 chars at a sentence/clause boundary (the page keeps the full text in its intro).
 const metaDescription = (() => {
+  if (snippet) return snippet.description;
   if (lang === 'zh') return zhCut(description, ZH_DESC_EM, 'description');
   if (description.length <= 160) return description;
   const cut = description.slice(0, 158);
@@ -141,18 +148,20 @@ const metaDescription = (() => {
 <meta name="description" content={metaDescription} />
 <meta name="msvalidate.01" content={site.verification.bing} />
 <meta name="yandex-verification" content={site.verification.yandex} />
-<link rel="canonical" href={canonical} />
+{/* A noindex page (the 404) borrows the home route: a canonical, hreflang or og:url there would call an error page the home page. */}
+{!noindex && <link rel="canonical" href={canonical} />}
 {noindex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />}
-{alts.map((a) => <link rel="alternate" hreflang={langMeta[a.lang].htmlLang} href={a.href} />)}
-{alts.find((a) => a.lang === 'uz') && <link rel="alternate" hreflang="x-default" href={alts.find((a) => a.lang === 'uz')!.href} />}
+{!noindex && alts.map((a) => <link rel="alternate" hreflang={langMeta[a.lang].htmlLang} href={a.href} />)}
+{!noindex && alts.find((a) => a.lang === 'uz') && <link rel="alternate" hreflang="x-default" href={alts.find((a) => a.lang === 'uz')!.href} />}
 <meta property="og:type" content={ogType} />
 <meta property="og:site_name" content={site.name} />
 <meta property="og:title" content={fullTitle} />
 <meta property="og:description" content={metaDescription} />
-<meta property="og:url" content={canonical} />
+{!noindex && <meta property="og:url" content={canonical} />}
 <meta property="og:image" content={ogImageAbs} />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={fullTitle} />
 <meta property="og:locale" content={langMeta[lang].ogLocale} />
 {locales.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={langMeta[l].ogLocale} />)}
 {publishedTime && <meta property="article:published_time" content={publishedTime} />}
@@ -161,3 +170,4 @@ const metaDescription = (() => {
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={metaDescription} />
 <meta name="twitter:image" content={ogImageAbs} />
+<meta name="twitter:image:alt" content={fullTitle} />

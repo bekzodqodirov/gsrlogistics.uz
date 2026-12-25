@@ -90,7 +90,7 @@ const lead = leadService
     })()
   : undefined;
 const breadcrumbs = [{ name: c.breadcrumbHome, key: 'home' as const }, { name: label, key: 'guides' as const }, { name: d.title, url }];
-const jsonLd = [articleNode(lang, { url, headline: d.title, description: d.description, datePublished: pub, dateModified: upd, image: lead && `${site.url}${lead.ogImage}` }), ...(d.faq.length ? [faqNode(d.faq)] : [])];
+const jsonLd = [articleNode(lang, { url, headline: d.title, description: d.description, datePublished: pub, dateModified: upd, image: `${site.url}${lead?.ogImage ?? `/og/${sourceOf(lang)}.png`}` }), ...(d.faq.length ? [faqNode(d.faq)] : [])];
 ---
 <Base lang={lang} title={d.title} description={d.description} pageKey="guides" subs={subs} ogType="article" breadcrumbs={breadcrumbs} jsonLd={jsonLd} datePublished={pub} dateModified={upd} ogImage={lead?.ogImage} mobileBarWhatsapp={lead?.waHref} pageLead={lead?.page}>
   <article class="page">
@@ -99,7 +99,7 @@ const jsonLd = [articleNode(lang, { url, headline: d.title, description: d.descr
         <Breadcrumbs lang={lang} items={[{ name: label, key: 'guides' }, { name: d.title }]} />
         <Eyebrow class="eyebrow-gap">{t.eyebrow}</Eyebrow>
         <h1 class="display-2 measure-head">{d.title}</h1>
-        <p class="caption meta-row tnum">{t.updated}{colon(lang)}{fmtDate(d.updatedDate, lang)}{sep(lang)}{minutes} {t.minutes}{sep(lang)}{t.author}{colon(lang)}{d.author}</p>
+        <p class="caption meta-row tnum">{t.updated}{colon(lang)}{fmtDate(d.updatedDate, lang)}{sep(lang)}{minutes} {t.minutes}{sep(lang)}{t.author}{colon(lang)}<a class="link" href={pagePath(lang, 'about')} rel="author">{d.author}</a></p>
         <p class="intro answer">{d.description}</p>
       </div>
     </header>

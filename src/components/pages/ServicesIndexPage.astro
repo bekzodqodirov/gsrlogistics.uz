@@ -41,7 +41,7 @@ const itemList = {
   itemListElement: services.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: pick(lang, s.name), url: itemUrl(site.url, lang, 'services', s.slug) })),
 };
 ---
-<Base lang={lang} title={t.index.seoTitle} description={t.index.seoDescription} pageKey="services" breadcrumbs={breadcrumbs} jsonLd={[itemList]} dateModified={laterDate(tariffs.updated, hubsUpdated)}>
+<Base lang={lang} title={t.index.seoTitle} description={t.index.seoDescription} pageKey="services" breadcrumbs={breadcrumbs} pageType="CollectionPage" jsonLd={[itemList]} dateModified={laterDate(tariffs.updated, hubsUpdated)}>
   <article class="page">
     <header class="hero">
       <div class="container">

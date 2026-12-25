@@ -74,6 +74,7 @@ const intro = content?.hero.intro ?? tpl(fb.intro, { short });
 const facts = (content?.hero.facts?.length ? content.hero.facts : fb.facts).slice(0, 4);
 const sections: ServiceSection[] = content?.sections ?? [{ heading: fb.sectionTitle, body: fb.sectionBody }];
 const faq = content?.faq ?? [];
+const faqLabel = c.nav.find((n) => n.key === 'faq')?.label;
 const relatedKeys = (content?.related?.length ? content.related : services.filter((s) => s.key !== service.key).slice(0, 3).map((s) => s.key)).filter((k) => k !== service.key).slice(0, 3);
 const related = relatedKeys.map((k) => serviceByKey(k)).filter(Boolean);
 const guides = (content?.guideKeys ?? []).map((k) => ({ key: k, slug: guideSlugs[k]?.[lang], title: t.guideTitles[k] })).filter((g) => g.slug && g.title);
@@ -302,6 +303,7 @@ const toneIcon = (tone?: 'info' | 'warn' | 'success') => (tone === 'success' ? '
                 </details>
               ))}
             </div>
+            {faqLabel && <p class="faq-all"><a class="link" href={pagePath(lang, 'faq')}>{faqLabel}</a></p>}
           </section>
         )}
       </div>
@@ -442,6 +444,7 @@ const toneIcon = (tone?: 'info' | 'warn' | 'success') => (tone === 'success' ? '
   .callout-title { font-weight: 600; color: var(--fg); margin-bottom: 4px; }
   .callout-text { font-size: var(--text-small); text-wrap: pretty; }
   .faq-list { margin-top: 8px; max-width: 70ch; }
+  .faq-all { margin-top: 20px; }
 
   .side { display: none; }
   .side-card { padding: 24px; display: grid; gap: 10px; }

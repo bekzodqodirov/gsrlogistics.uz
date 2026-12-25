@@ -170,6 +170,8 @@ Build oxirida `scripts/check-content.mjs` (`scripts/works-blocks.mjs` orqali) te
 
 `docs/SEO-PLAYBOOK.md` — egasi uchun toʻliq reja: Google Search Console, Bing Webmaster (IndexNow), Yandex Webmaster, Google Business Profile / Yandex Business / 2GIS kartochkalari, sharhlar, oylik narx yangilash, oylik AI-soʻrov testi. Sayt tomonidan tayyor: `robots.txt` (barcha AI-kraulerlarga ruxsat), `sitemap-index.xml` (hreflang bilan), `llms.txt` + `llms-full.txt`, JSON-LD (Organization/LocalBusiness, Service, FAQPage, Article, BreadcrumbList, VideoObject), OG rasmlar, IndexNow kaliti.
 
+Qidiruv natijasida chiqadigan sarlavha va tavsiflar `src/data/snippets.ts` faylida (narx va muddatlar `tariffs.json`dan olinadi). Unda yoʻq sahifa oʻz kontentidagi matnni ishlatadi. `scripts/test-seo.mjs` kesilgan yoki tugallanmagan tavsifni topsa, build toʻxtaydi; `scripts/generate-sitemap.mjs` esa har bir sahifadan aniq `dateModified` sanasini talab qiladi.
+
 Halollik qoidasi: saytda tasdiqlanmagan daʼvolar yoʻq (mijozlar soni, sertifikatlar, «bojsiz», «100% kafolat», «eng tez», «xalqaro kompaniya»; Oʻzbekiston va Afgʻonistondagi ikki nuqtadan boshqa yetkazish manzili; yangi yoʻnalishdagi narx va muddat; fors tilida gaplashadigan xodimlar). Yangi fakt qoʻshishdan oldin uni isbotlash mumkinligiga ishonch hosil qiling — AI-qidiruv tizimlari ham, mijozlar ham buni tekshiradi.
 
 ## Tuzilma
