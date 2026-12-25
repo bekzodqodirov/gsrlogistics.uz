@@ -142,7 +142,7 @@ Eng kichik partiya hajmi menejer bilan kelishiladi; bu qoʻllanmada u uchun son 
 
 Narx va muddat — soʻrov boʻyicha: menejer ularni yukingiz boʻyicha hisoblab beradi. Hisob yuk nima ekaniga, uning hajmi va ogʻirligiga, u butun furada yoki yigʻma yuk sifatida ketishiga, Hayratonga yoki Mozori Sharifga borishiga va qaysi hujjatlar hamda ruxsatnomalar kerakligiga bogʻliq.
 
-Saytdagi tariflar, kalkulyator va muddatlar faqat Xitoy → Toshkent yoʻnalishiga tegishli; saytdagi 1 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli. Bularning hech biri Afgʻonistonga boradigan yukka taalluqli emas. [Xitoydan Toshkentga yoʻnalishlar](/qollanma/xitoydan-toshkentga-yonalishlar/) qoʻllanmasi ham yukning Xitoydan Afgʻonistonga emas, Toshkentga qanday kelishini tasvirlaydi.
+Saytdagi tariflar, kalkulyator va muddatlar faqat Xitoy → Toshkent yoʻnalishiga tegishli; saytdagi 3 m³ minimum Xitoydan Toshkentga keladigan yigʻma yukka tegishli. Bularning hech biri Afgʻonistonga boradigan yukka taalluqli emas. [Xitoydan Toshkentga yoʻnalishlar](/qollanma/xitoydan-toshkentga-yonalishlar/) qoʻllanmasi ham yukning Xitoydan Afgʻonistonga emas, Toshkentga qanday kelishini tasvirlaydi.
 
 ## Yuk Toshkentda boshqa furaga oʻtishi yoki kutib turishi mumkinmi?
 

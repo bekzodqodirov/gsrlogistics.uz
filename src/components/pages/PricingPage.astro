@@ -124,8 +124,8 @@ const tiles = [
 /* ---------- Worked examples (computed) ---------- */
 const exampleEstimates = [
   estimateAir({ kg: 20, dims: { l: 50, w: 40, h: 30 }, category: 'commercial' }, T),
-  estimateTruck({ kg: 300, m3: 1.2, category: 'standard' }, T),
-  estimateTruck({ kg: 180, m3: 2, category: 'standard' }, T),
+  estimateTruck({ kg: 900, m3: 3.6, category: 'standard' }, T),
+  estimateTruck({ kg: 540, m3: 6, category: 'standard' }, T),
 ];
 const examples = p.examples.items.map((item, i) => ({ ...item, r: formatBreakdown(exampleEstimates[i], lang, b, T) }));
 

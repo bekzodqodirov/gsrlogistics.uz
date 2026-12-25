@@ -12,7 +12,7 @@ import { fa } from './fa/segments';
  * 1688/Taobao buying, sourcing the factory, equipment import, whole containers by rail. Nothing here
  * may describe a kind of client we have not been told about, promise a volume we have not
  * published, or restrict who may ship with us beyond the published minimum. The one figure, the
- * smallest consolidated shipment accepted (owner, 2026-11-08: 1 m³ — nothing smaller goes by truck), is
+ * smallest consolidated shipment accepted (owner, 2026-12-26: 3 m³ — nothing smaller goes by truck), is
  * templated as {min} and filled from tariffs.json in Segments.astro, so no number is typed here.
  *
  * It also has to avoid saying what the rest of the page already says: "bitta menejer, bitta

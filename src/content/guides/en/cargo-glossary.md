@@ -11,7 +11,7 @@ faq:
   - q: "Are “cargo” and “logistics” the same thing?"
     a: "No. In Uzbekistan “kargo” is the everyday name for the China-to-Uzbekistan shipping service, priced per kg by air and per m³ by truck. Logistics is the wider discipline: planning the route, warehouse, documents and customs."
   - q: "What happens if volumetric weight is higher than actual weight?"
-    a: "By air you pay for the larger one: a 20 kg box of 80×60×50 cm gives 240,000 ÷ 5,000 = 48 kg, so you pay for 48 kg. By truck volumetric weight does not set the price — density does, and one such box (0.24 m³) is not accepted by truck at all: consolidated cargo starts at 1 m³. Five of these boxes are 100 kg in 1.2 m³, a density of 100 ÷ 1.2 ≈ 83 kg/m³, which sits in the $130 per m³ band: 1.2 × 130 = $156 (indicative)."
+    a: "By air you pay for the larger one: a 20 kg box of 80×60×50 cm gives 240,000 ÷ 5,000 = 48 kg, so you pay for 48 kg. By truck volumetric weight does not set the price — density does, and one such box (0.24 m³) is not accepted by truck at all: consolidated cargo starts at 3 m³. Fifteen of these boxes are 300 kg in 3.6 m³, a density of 300 ÷ 3.6 ≈ 83 kg/m³, which sits in the $130 per m³ band: 3.6 × 130 = $468 (indicative)."
   - q: "What is a GTD and do I need one?"
     a: "GTD is the cargo customs declaration. It is issued when a legal entity or sole trader imports officially and is the basis for selling goods in a shop or on a marketplace. Small personal parcels do not get a GTD."
 sources:
@@ -34,22 +34,22 @@ This cargo glossary explains, in plain words, the 43 terms that managers, custom
 The everyday Uzbek name for the China-to-Uzbekistan shipping service (also searched as “kitay kargo”, “карго из Китая”). Priced in US dollars: per kg by air, and per m³ by truck depending on the density of the cargo (from $130 per m³). The service covers intake at the China warehouse, consolidation, the border and delivery to Tashkent.
 
 ### Consolidated cargo (LCL)
-Several clients’ goods travel in one truck. You pay only for your space, per m³, not for the whole container. Space in a truck starts at 1 m³ — we do not carry anything smaller by truck; it can go only by air (from 0.5 kg). We do not run consolidated cargo by rail: only whole containers go by train. GSR Logistics’ core service.
+Several clients’ goods travel in one truck. You pay only for your space, per m³, not for the whole container. Space in a truck starts at 3 m³ — we do not carry anything smaller by truck; it can go only by air (from 0.5 kg). We do not run consolidated cargo by rail: only whole containers go by train. GSR Logistics’ core service.
 
 ### Truck cargo
-Delivery by truck from China through Kazakhstan to Tashkent, roughly 15–25 days. The most economical option for heavy and bulky goods. Priced per m³ by the density of the cargo, from $130 per m³ (indicative). Accepted from 1 m³.
+Delivery by truck from China through Kazakhstan to Tashkent, roughly 15–25 days. The most economical option for heavy and bulky goods. Priced per m³ by the density of the cargo, from $130 per m³ (indicative). Accepted from 3 m³.
 
 ### Air cargo
 Delivery by plane, roughly 5–10 days. For urgent, light and high-value goods. Lithium batteries, liquids and magnets are not accepted by air.
 
 ### Rail cargo
-A container by train through the Dostyk/Altynkol crossing, roughly 20–35 days. For large lots — whole containers only (FCL): 20GP, 40GP, 40HQ and other types. A smaller lot that does not need a whole container goes by truck as consolidated cargo, from 1 m³.
+A container by train through the Dostyk/Altynkol crossing, roughly 20–35 days. For large lots — whole containers only (FCL): 20GP, 40GP, 40HQ and other types. A smaller lot that does not need a whole container goes by truck as consolidated cargo, from 3 m³.
 
 ### FCL (Full Container Load)
 A whole container for one client. A 20 ft container holds ≈ 33 m³, a 40 ft high-cube (40HQ) ≈ 76 m³. By rail GSR ships only whole containers: 20GP, 40GP, 40HQ and other types.
 
 ### LCL (Less than Container Load)
-The international name for consolidated cargo: a shipment that does not fill a whole container and travels with other clients’ goods. GSR carries consolidated cargo by truck only, from 1 m³; by rail, whole containers only (FCL).
+The international name for consolidated cargo: a shipment that does not fill a whole container and travels with other clients’ goods. GSR carries consolidated cargo by truck only, from 3 m³; by rail, whole containers only (FCL).
 
 ### Express cargo
 An accelerated truck lane: fewer stops, faster border. GSR’s fastest recorded deliveries took 12–13 days; the standard range is 15–25 days.
@@ -72,13 +72,13 @@ Weight on the scale, in kg.
 A “weight” calculated from the box dimensions: length × width × height (cm) ÷ 5,000 (air) or ÷ 6,000 (truck). By air you pay for the greater of actual and volumetric weight. By truck it no longer sets the price — density does; there volumetric weight is only a quick way to judge how bulky a shipment is.
 
 ### Density, kg/m³
-Weight divided by volume: 300 kg ÷ 2 m³ = 150 kg/m³. This is exactly where the truck price comes from: whichever band the density falls into sets the price of one m³. 150 kg/m³ sits in the $150 per m³ band, so 2 × 150 = $300; 240 kg in 1 m³ gives 240 kg/m³ and 1 × 200 = $200 (indicative).
+Weight divided by volume: 900 kg ÷ 6 m³ = 150 kg/m³. This is exactly where the truck price comes from: whichever band the density falls into sets the price of one m³. 150 kg/m³ sits in the $150 per m³ band, so 6 × 150 = $900; 720 kg in 3 m³ gives 240 kg/m³ and 3 × 200 = $600 (indicative).
 
 ### Cubic metre (m³)
 One cubic metre of volume. Truck cargo is priced in this unit — from $130 per m³ depending on density; only cargo denser than water (1,000 kg/m³ and above) is billed by the kilogram. Light, bulky goods (toys, plastics, furniture) land on the lowest bands.
 
 ### Minimum charge
-By air the minimum is 0.5 kg. By truck there is no minimum charge, only a minimum size: consolidated truck cargo is accepted from 1 m³ — we do not carry anything smaller, not even at the price of 1 m³. The 1 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code.
+By air the minimum is 0.5 kg. By truck there is no minimum charge, only a minimum size: consolidated truck cargo is accepted from 3 m³ — we do not carry anything smaller, not even at the price of 3 m³. The 3 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code.
 
 ### Rate ladder
 The steps in the price table. For truck cargo the steps go by density, not weight: up to 100 kg/m³ costs $130 per m³, 101–150 is $150, 151–200 is $180, 201–250 is $200, and so on up to $340 per m³ on the top volumetric step (from 701 kg/m³); at 1,000 kg/m³ and above the price is charged at $0.55 per kg. Air cargo is priced per kg.

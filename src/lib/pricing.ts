@@ -50,7 +50,7 @@ export const ORIGINS: Origin[] = ['yiwu', 'kashgar'];
 /**
  * The tariff as seen from one truck origin: Kashgar swaps in its own density rates, per-kg rate and
  * transit days (empty while the owner has not given them, so no figure is invented). Everything else
- * — the bands' limits, the 1 m³ minimum, air and rail — stays the same.
+ * — the bands' limits, the 3 m³ minimum, air and rail — stays the same.
  */
 export function tariffsForOrigin(t: Tariffs, origin: Origin = 'yiwu'): Tariffs {
   if (origin !== 'kashgar') return t;
@@ -99,7 +99,7 @@ export class VolumeRequiredError extends RangeError {
   constructor() { super('Truck cargo is priced per m³ by density; a volume is required'); this.name = 'VolumeRequiredError'; }
 }
 /**
- * Thrown by estimateTruck below `truck.minM3`. Owner, 2026-11-08: consolidated cargo under 1 m³ is not
+ * Thrown by estimateTruck below `truck.minM3`. Owner, 2026-12-26: consolidated cargo under 3 m³ is not
  * carried at all — not billed up to the minimum, as the sheet did with its old 0,1 m³ floor — so there
  * is no price to show. The calculator turns this into the "too small for truck, send it by air" note.
  */
@@ -247,7 +247,7 @@ export interface Breakdown {
   totalSom: string;
   /** "5–10 kun" */
   days: string;
-  /** e.g. "Zichlik 250 kg/m³ → 1,2 m³ × 200 $/m³" */
+  /** e.g. "Zichlik 250 kg/m³ → 3,6 m³ × 200 $/m³" */
   rule: string;
   rate: string;
   rows: Array<{ label: string; value: string }>;

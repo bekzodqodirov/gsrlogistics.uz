@@ -35,22 +35,22 @@ test('example 1: 20 kg telefon aksessuarlari, avia, seriya/tijorat', () => {
   assert.ok(!e.notes.includes('volumetric-applied'));
 });
 
-// 2. 300 kg shoes by truck, 1.2 m³ → 250 kg/m³ → band 201–250 → $200/m³
-test('example 2: 300 kg poyabzal, avto, 1,2 m³', () => {
-  const e = estimateTruck({ kg: 300, m3: 1.2 }, tariffs);
+// 2. 900 kg shoes by truck, 3.6 m³ → 250 kg/m³ → band 201–250 → $200/m³
+test('example 2: 900 kg poyabzal, avto, 3,6 m³', () => {
+  const e = estimateTruck({ kg: 900, m3: 3.6 }, tariffs);
   assert.equal(e.rule, 'truck-lcl');
   assert.equal(e.densityKgM3, 250);
   assert.equal(e.rate, 200);
-  near(e.total, 240, 'total');
+  near(e.total, 720, 'total');
 });
 
-// 3. 2 m³ toys, 180 kg → 90 kg/m³ → band ≤100 → $130/m³
-test('example 3: 2 m³ oʻyinchoq, LCL', () => {
-  const e = estimateTruck({ kg: 180, m3: 2 }, tariffs);
+// 3. 6 m³ toys, 540 kg → 90 kg/m³ → band ≤100 → $130/m³
+test('example 3: 6 m³ oʻyinchoq, LCL', () => {
+  const e = estimateTruck({ kg: 540, m3: 6 }, tariffs);
   assert.equal(e.rule, 'truck-lcl');
   assert.equal(e.unit, 'm3');
   assert.equal(e.rate, 130);
-  near(e.total, 260, 'total');
+  near(e.total, 780, 'total');
 });
 
 // 4. Air minimum weight
@@ -72,27 +72,27 @@ test('example 5: 5 kg, 60×50×40 sm, avia → hajmiy vazn 24 kg', () => {
 // 6. Truck ladder steps and dense lot
 test('example 6: avto ladder 20 kg / 60 kg / 500 kg zich', () => {
   // Every band of the owner's sheet, checked at the top of its range.
-  const band = (kg, m3) => estimateTruck({ kg, m3 }, tariffs).rate;
-  assert.equal(band(100, 1), 130);
-  assert.equal(band(150, 1), 150);
-  assert.equal(band(200, 1), 180);
-  assert.equal(band(250, 1), 200);
-  assert.equal(band(300, 1), 220);
-  assert.equal(band(350, 1), 250);
-  assert.equal(band(400, 1), 280);
-  assert.equal(band(450, 1), 300);
-  assert.equal(band(500, 1), 310);
-  assert.equal(band(700, 1), 320);
-  assert.equal(band(900, 1), 340);
+  const band = (density, m3 = 3) => estimateTruck({ kg: density * m3, m3 }, tariffs).rate;
+  assert.equal(band(100), 130);
+  assert.equal(band(150), 150);
+  assert.equal(band(200), 180);
+  assert.equal(band(250), 200);
+  assert.equal(band(300), 220);
+  assert.equal(band(350), 250);
+  assert.equal(band(400), 280);
+  assert.equal(band(450), 300);
+  assert.equal(band(500), 310);
+  assert.equal(band(700), 320);
+  assert.equal(band(900), 340);
   // Just inside a boundary still belongs to the lower band.
-  assert.equal(band(101, 1), 150);
-  assert.equal(band(201, 1), 200);
+  assert.equal(band(101), 150);
+  assert.equal(band(201), 200);
   // At and above 1000 kg/m³ the sheet bills per kilogram.
-  const heavy = estimateTruck({ kg: 1000, m3: 1 }, tariffs);
+  const heavy = estimateTruck({ kg: 3000, m3: 3 }, tariffs);
   assert.equal(heavy.rule, 'truck-per-kg');
   assert.equal(heavy.unit, 'kg');
   assert.equal(heavy.rate, 0.55);
-  near(heavy.total, 550, 'per-kg total');
+  near(heavy.total, 1650, 'per-kg total');
   // Weight alone cannot be priced: the sheet needs a volume.
   assert.throws(() => estimateTruck({ kg: 20 }, tariffs), /volume is required/i);
 });
@@ -100,38 +100,39 @@ test('example 6: avto ladder 20 kg / 60 kg / 500 kg zich', () => {
 // 6a. Owner, 2026-12-10: a second truck origin, Kashgar — the same bands at its own rates.
 test('example 6a: Kashgar origin rates', () => {
   const k = tariffsForOrigin(tariffs, 'kashgar');
-  const band = (kg, m3) => estimateTruck({ kg, m3 }, k).rate;
-  assert.deepEqual([100, 150, 200, 250, 300, 350, 400, 450, 500, 700, 900].map((d) => band(d, 1)), [90, 105, 120, 135, 150, 170, 190, 200, 210, 215, 220]);
-  const heavy = estimateTruck({ kg: 1200, m3: 1 }, k);
+  const band = (density, m3 = 3) => estimateTruck({ kg: density * m3, m3 }, k).rate;
+  assert.deepEqual([100, 150, 200, 250, 300, 350, 400, 450, 500, 700, 900].map((d) => band(d)), [90, 105, 120, 135, 150, 170, 190, 200, 210, 215, 220]);
+  const heavy = estimateTruck({ kg: 3600, m3: 3 }, k);
   assert.equal(heavy.rule, 'truck-per-kg');
-  near(heavy.total, 360, 'kashgar per-kg');
-  near(estimateTruck({ kg: 300, m3: 1.2 }, k).total, 162, 'kashgar 250 kg/m³');
+  near(heavy.total, 1080, 'kashgar per-kg');
+  near(estimateTruck({ kg: 900, m3: 3.6 }, k).total, 486, 'kashgar 250 kg/m³');
   // Yiwu is the default and is untouched
   assert.equal(tariffsForOrigin(tariffs), tariffs);
-  assert.equal(estimateTruck({ kg: 100, m3: 1 }, tariffsForOrigin(tariffs, 'yiwu')).rate, 130);
+  assert.equal(estimateTruck({ kg: 300, m3: 3 }, tariffsForOrigin(tariffs, 'yiwu')).rate, 130);
   // the minimum volume still applies
   assert.throws(() => estimateTruck({ kg: 10, m3: 0.5 }, k), BelowMinimumVolumeError);
   // days: printed only when the owner has given them
-  const e = estimateTruck({ kg: 300, m3: 1.2 }, k);
+  const e = estimateTruck({ kg: 900, m3: 3.6 }, k);
   if (tariffs.truckKashgar.days) assert.deepEqual(e.days, tariffs.truckKashgar.days);
   else assert.equal(e.days, null);
 });
 
-// 6b. Owner, 2026-11-08: consolidated cargo starts at 1 m³ and nothing smaller is carried by truck.
+// 6b. Owner, 2026-12-26: consolidated cargo starts at 3 m³ (1 m³ until then) and nothing smaller is carried by truck.
 // Below the minimum there is no price at all (the old sheet billed a 0,1 m³ floor), whatever the density.
-test('example 6b: under 1 m³ the truck refuses, at 1 m³ it prices', () => {
-  assert.equal(tariffs.truck.minM3, 1);
+test('example 6b: under 3 m³ the truck refuses, at 3 m³ it prices', () => {
+  assert.equal(tariffs.truck.minM3, 3);
   assert.throws(() => estimateTruck({ kg: 2, m3: 0.02 }, tariffs), BelowMinimumVolumeError);
   assert.throws(() => estimateTruck({ kg: 48, dims: { l: 50, w: 40, h: 30 } }, tariffs), BelowMinimumVolumeError);
   assert.throws(() => estimateTruck({ kg: 600, m3: 0.5 }, tariffs), BelowMinimumVolumeError); // dense, still too small
-  assert.throws(() => estimate({ mode: 'truck', kg: 30, m3: 0.99 }, tariffs), BelowMinimumVolumeError);
-  const e = estimateTruck({ kg: 100, m3: 1 }, tariffs);
+  assert.throws(() => estimate({ mode: 'truck', kg: 300, m3: 2.99 }, tariffs), BelowMinimumVolumeError);
+  assert.throws(() => estimateTruck({ kg: 240, m3: 1 }, tariffs), BelowMinimumVolumeError); // the old minimum
+  const e = estimateTruck({ kg: 300, m3: 3 }, tariffs);
   assert.equal(e.rule, 'truck-lcl');
-  assert.equal(e.chargeableM3, 1);
+  assert.equal(e.chargeableM3, 3);
   assert.deepEqual(e.notes, []);
-  near(e.total, 130, 'exactly the minimum');
-  const d = estimateTruck({ kg: 100, dims: { l: 100, w: 100, h: 100 } }, tariffs); // 1 m³ from dimensions
-  near(d.total, 130, 'dimensions at the minimum');
+  near(e.total, 390, 'exactly the minimum');
+  const d = estimateTruck({ kg: 300, dims: { l: 300, w: 100, h: 100 } }, tariffs); // 3 m³ from dimensions
+  near(d.total, 390, 'dimensions at the minimum');
   // Air keeps its own small-cargo minimum, untouched by the truck rule.
   near(estimateAir({ kg: 0.3 }, tariffs).total, 0.5 * tariffs.air.perKg.standard, 'air minimum');
 });
@@ -151,8 +152,8 @@ test('example 7: 20ft / 40ft konteyner', () => {
 
 // 8. Air-forbidden category switches to truck
 test('example 8: batareyali tovar avia → avto', () => {
-  // the truck sheet needs a volume of at least 1 m³, so the switched estimate has to carry one
-  const e = estimate({ mode: 'air', kg: 120, m3: 1.2, category: 'battery' }, tariffs);
+  // the truck sheet needs a volume of at least 3 m³, so the switched estimate has to carry one
+  const e = estimate({ mode: 'air', kg: 360, m3: 3.6, category: 'battery' }, tariffs);
   assert.equal(e.mode, 'truck');
   assert.equal(e.notes[0], 'switched-to-truck');
   assert.equal(e.rule, 'truck-lcl');
@@ -172,8 +173,8 @@ test('formatBreakdown uz/en', () => {
     labels: { chargeable: 'Hisoblangan vazn', density: 'Zichlik', rule: 'Qoida', rate: 'Tarif', days: 'Muddat', volumetric: 'Hajmiy vazn', volume: 'Hajm', total: 'Jami', totalSom: 'Soʻmda', range: 'Konteyner' },
     approx: 'taxminan', onRequest: 'soʻrov boʻyicha', containers: { '20ft': '20 fut', '40ft': '40 fut' },
   };
-  const uz = formatBreakdown(estimateTruck({ kg: 300, m3: 1.2 }, tariffs), 'uz', s, tariffs);
-  assert.equal(uz.total.replace(/\s/g, ' '), '≈ 240 $');
+  const uz = formatBreakdown(estimateTruck({ kg: 900, m3: 3.6 }, tariffs), 'uz', s, tariffs);
+  assert.equal(uz.total.replace(/\s/g, ' '), '≈ 720 $');
   assert.equal(uz.rule, 'Zichlik 250 kg/m³ → m³ boʻyicha · 200 $/m³');
   assert.ok(uz.totalSom.endsWith('soʻm'));
   const en = formatBreakdown(estimateAir({ kg: 0.3 }, tariffs), 'en', s, tariffs);
@@ -231,9 +232,9 @@ test('ruPlural, ruQuestions: the ru FAQ count agrees with its noun', () => {
 // 11. Dense-wholesale rule needs BOTH ≥ minKg and density ≥ minDensityKgM3
 test('dense rule: ≥100 kg and ≥300 kg/m³', () => {
   assert.equal(tariffs.truck.perKgFromDensityKgM3, 1000);
-  assert.equal(estimateTruck({ kg: 500, m3: 1 }, tariffs).rule, 'truck-lcl');        // 500 kg/m³ → $310/m³
-  assert.equal(estimateTruck({ kg: 500, m3: 2 }, tariffs).rule, 'truck-lcl');        // 250 kg/m³ → $200/m³
-  assert.equal(estimateTruck({ kg: 1200, m3: 1 }, tariffs).rule, 'truck-per-kg');    // 1200 kg/m³ → $0.55/kg
+  assert.equal(estimateTruck({ kg: 1500, m3: 3 }, tariffs).rule, 'truck-lcl');        // 500 kg/m³ → $310/m³
+  assert.equal(estimateTruck({ kg: 1500, m3: 6 }, tariffs).rule, 'truck-lcl');        // 250 kg/m³ → $200/m³
+  assert.equal(estimateTruck({ kg: 3600, m3: 3 }, tariffs).rule, 'truck-per-kg');    // 1200 kg/m³ → $0.55/kg
 });
 
 /* ─── src/lib/format.ts: the per-locale table, pinned in all six locales ─────────────────────────
@@ -439,23 +440,23 @@ test('formatBreakdown zh/fa', () => {
   };
   const zh = { ...base, units: { kg: 'kg', m3: 'm³', cm: 'cm', kgm3: 'kg/m³', perKg: '/kg', perM3: '/m³', days: '天', container: '集装箱' }, approx: '约' };
   const fa = { ...base, units: { kg: 'کیلوگرم', m3: 'متر\u00a0مکعب', cm: 'سانتی‌متر', kgm3: 'کیلوگرم بر\u00a0متر\u00a0مکعب', perKg: '/کیلوگرم', perM3: '/متر\u00a0مکعب', days: 'روز', container: 'کانتینر' }, approx: 'حدود' };
-  const truck = estimateTruck({ kg: 300, m3: 1.2 }, tariffs), air = estimateAir({ kg: 0.3 }, tariffs), rail = estimateRail('20ft', PRICED);
+  const truck = estimateTruck({ kg: 900, m3: 3.6 }, tariffs), air = estimateAir({ kg: 0.3 }, tariffs), rail = estimateRail('20ft', PRICED);
   const z = formatBreakdown(truck, 'zh', zh, tariffs);
-  assert.equal(z.total, '≈ 240 美元');
-  assert.equal(z.totalSom, '≈ 2,832,000 苏姆');
+  assert.equal(z.total, '≈ 720 美元');
+  assert.equal(z.totalSom, '≈ 8,496,000 苏姆');
   assert.equal(z.rate, '200 美元/m³');
-  assert.equal(z.rule, '250 kg/m³ → 1.2 m³ × 200 美元/m³');
+  assert.equal(z.rule, '250 kg/m³ → 3.6 m³ × 200 美元/m³');
   assert.equal(z.days, '15–25 天');
   assert.equal(formatBreakdown(air, 'zh', zh, tariffs).total, '≈ 4.50 美元');
   const zr = formatBreakdown(rail, 'zh', zh, tariffs);
   assert.deepEqual([zr.total, zr.totalSom], ['2,800–5,500 美元', '33,040,000–64,900,000 苏姆']);
   const f = formatBreakdown(truck, 'fa', fa, tariffs);
-  assert.equal(f.total, '≈ ۲۴۰ دلار');
-  assert.equal(f.totalSom, '≈ ۲٬۸۳۲٬۰۰۰ سوم');
+  assert.equal(f.total, '≈ ۷۲۰ دلار');
+  assert.equal(f.totalSom, '≈ ۸٬۴۹۶٬۰۰۰ سوم');
   assert.equal(f.rate, '۲۰۰ دلار/متر\u00a0مکعب');
-  assert.equal(f.rule, '۲۵۰ kg/m³ → ۱٫۲ m³ × ۲۰۰ دلار/متر\u00a0مکعب'); // the rule template is the translator's; the figures are Persian
+  assert.equal(f.rule, '۲۵۰ kg/m³ → ۳٫۶ m³ × ۲۰۰ دلار/متر\u00a0مکعب'); // the rule template is the translator's; the figures are Persian
   assert.equal(f.days, '۱۵ تا ۲۵ روز');
-  assert.deepEqual(f.rows.map((r) => r.value), ['۱٫۲ متر\u00a0مکعب', '۲۵۰ کیلوگرم بر\u00a0متر\u00a0مکعب', '۲۰۰ دلار/متر\u00a0مکعب', 'حدود ۱۵ تا ۲۵ روز']);
+  assert.deepEqual(f.rows.map((r) => r.value), ['۳٫۶ متر\u00a0مکعب', '۲۵۰ کیلوگرم بر\u00a0متر\u00a0مکعب', '۲۰۰ دلار/متر\u00a0مکعب', 'حدود ۱۵ تا ۲۵ روز']);
   assert.equal(formatBreakdown(air, 'fa', fa, tariffs).total, '≈ ۴٫۵ دلار');
   const fr = formatBreakdown(rail, 'fa', fa, tariffs);
   assert.deepEqual([fr.total, fr.totalSom], ['۲٬۸۰۰ تا ۵٬۵۰۰ دلار', '۳۳٬۰۴۰٬۰۰۰ تا ۶۴٬۹۰۰٬۰۰۰ سوم']);

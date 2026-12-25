@@ -13,8 +13,8 @@ export const zh: LeadStrings = {
     question: '货量大约多少？',
     draft: '您好！我想咨询货物运输。货量：{v}。',
     choices: [
-      { label: '1 m³ 以下——仅限空运', msg: '1 m³ 以下（空运）' },
-      { label: '1–5 m³', msg: '1–5 m³' },
+      { label: '3 m³ 以下——仅限空运', msg: '3 m³ 以下（空运）' },
+      { label: '3–5 m³', msg: '3–5 m³' },
       { label: '5 m³ 以上', msg: '5 m³ 以上' },
       { label: '暂不确定', msg: '暂不确定' },
     ],
