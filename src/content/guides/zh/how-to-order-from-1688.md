@@ -5,7 +5,7 @@ lang: zh
 translationKey: order-from-1688
 slug: how-to-order-from-1688
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [buying, sourcing, warehouse, "1688", wholesale]
 faq:
   - q: "可以直接从 1688 下单发到乌兹别克斯坦吗？"
@@ -23,15 +23,6 @@ sources:
   - title: "乌兹别克斯坦中央银行——人民币（CNY）官方汇率档案（1,756.72 苏姆）"
     url: "https://cbu.uz/uz/arkhiv-kursov-valyut/json/CNY/"
     date: "2026-09-08"
-  - title: "部长内阁第 244 号决议——个人免税入境额度（快递包裹 200 美元/月）"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Spot.uz — 5月1日起施行的海关规定：限额与 30% 的税费"
-    url: "https://www.spot.uz/ru/2025/04/23/customs-rules/"
-    date: "2025-04-23"
-  - title: "Gazeta.uz — 自 2027年1月1日起统一海关税费降至 20%（最低 2 美元/kg）"
-    url: "https://www.gazeta.uz/ru/2026/09/02/customs-payment/"
-    date: "2026-09-02"
   - title: "Spot.uz — 从中国发货的物流服务：佣金与运价一览"
     url: "https://www.spot.uz/oz/2026/07/16/delivery"
     date: "2026-07-16"
@@ -107,7 +98,7 @@ sources:
 
 **汽运按体积计费**。费率由货物密度决定：密度 = 重量（kg）÷ 体积（m³）。轻货 130 美元/m³ 起（密度 100 kg/m³ 以内），密度越大费率越高——最高一档体积费率从 701 kg/m³ 开始，为 340 美元/m³；密度达到 1,000 kg/m³ 及以上时，改按 0.55 美元/kg 计费。因此，同样 600 kg 的货物，装在 3 m³ 里运费为 540 美元；如果纸箱装得松散、占用 7.5 m³（密度 80 kg/m³），运费就是 7.5 × 130 = 975 美元——包装紧凑能直接省钱。汽运拼货 3 m³ 起收，体积更小的货物我们不承运。这 3 m³ 按一批货物的总体积计算：来自不同卖家的货件会在义乌收货点归入同一个 GS 客户代码。
 
-**海关税费另计**。4,500 件相同的商品属于商业批量：须以法人或个体工商户的名义清关，按海关编码（HS 编码）缴纳关税，另缴 12% 增值税，并出具报关单（GTD）——只有这样，商品才能在 Uzum 或实体店合法销售。个人自用的订单适用每月 200 美元的快递免税额度；超出部分按 30% 征收（最低 3 美元/kg），自 2027年1月1日起按 20% 征收（最低 2 美元/kg）。客户经理会提前为您算好——详见[清关](/zh/services/customs/)服务页面和《[2026 年乌兹别克斯坦海关税费](/zh/guides/uzbekistan-customs-duties-2026/)》指南。
+**海关税费另计**。4,500 件相同的商品属于商业批量：须以法人或个体工商户的名义清关，按海关编码（HS 编码）缴纳关税，另缴 12% 增值税，并出具报关单（GTD）——只有这样，商品才能在 Uzum 或实体店合法销售。客户经理会提前为您算好——详见[清关](/zh/services/customs/)服务页面和《[2026 年乌兹别克斯坦海关税费](/zh/guides/uzbekistan-customs-duties-2026/)》指南。
 
 ## 淘宝：有什么不同？
 

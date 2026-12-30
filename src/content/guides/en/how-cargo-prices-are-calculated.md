@@ -5,7 +5,7 @@ lang: en
 translationKey: cargo-pricing
 slug: how-cargo-prices-are-calculated
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [truck, air, customs, warehouse]
 faq:
   - q: "Is cargo priced per kilogram or per cubic metre?"
@@ -31,12 +31,6 @@ sources:
   - title: "Central Bank of the Republic of Uzbekistan — official US dollar rate"
     url: "https://cbu.uz/en/arkhiv-kursov-valyut/json/USD/"
     date: "2026-09-08"
-  - title: "Cabinet of Ministers Resolution No. 244 — duty-free import norms for individuals (lex.uz)"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Gazeta.uz — single customs payment drops to 20% from January 1, 2027 (UP-174)"
-    url: "https://www.gazeta.uz/ru/2026/09/02/customs-payment/"
-    date: "2026-09-02"
 ---
 
 The price of cargo from China comes down to three things: the mode (truck, air or rail), the volume of the cargo or its chargeable weight, and the density in kg/m³. As of December 2026, truck cargo starts at $130 per m³ — the density picks the exact rate — and air costs $9–12/kg. Below are the formulas, the density table, 5 worked examples and what the price includes.
@@ -150,7 +144,6 @@ The [Calculator](/en/calculator/) applies the same rules to your own cargo and s
 Customs clearance — documents, HS code, GTD — is our job and is included. Duty and VAT are paid to the state and depend on the goods code, so they are not part of the cargo tariff; we calculate them at the quote stage.
 
 - **Legal entities and sole traders:** duty 0–30% (clothing 20%, phones 5%, furniture 15%, computers 0%), VAT 12% on customs value plus duty, and a customs fee of 1 BRV for lots up to $10,000. For example, a $5,000 clothing lot: duty $1,000, VAT (5,000 + 1,000) × 12% = $720 — about $1,720 in total plus 1 BRV.
-- **Individuals:** since May 1, 2025 the courier-shipment limit is $200 per month, with 30% on the excess and a minimum of $3/kg (Cabinet of Ministers Resolution No. 244). Every shipment also carries a fee of 2% of BRV per kilogram (Resolution No. 55, from May 4, 2025). As Gazeta.uz reported on September 2, 2026, the rate becomes 20% and $2/kg from January 1, 2027.
 
 Goods for a shop or a marketplace are commercial cargo; they cannot be brought in "duty-free", and we make no such promise. Details: [Customs clearance](/en/services/customs/).
 

@@ -1,11 +1,11 @@
 ---
 title: "How do you ship cargo from China to Uzbekistan? The complete 2026 guide"
-description: "Three ways to ship from China to Uzbekistan (truck 15–25 days, air 5–10, rail 20–35), the Yiwu → Khorgos → Tashkent route, 7 steps from request to pickup, documents, customs limits and estimated prices as of December 2026."
+description: "Three ways to ship from China to Uzbekistan (truck 15–25 days, air 5–10, rail 20–35), the Yiwu → Khorgos → Tashkent route, 7 steps from request to pickup, documents, customs payments and estimated prices as of December 2026."
 lang: en
 translationKey: shipping-from-china
 slug: shipping-from-china-to-uzbekistan
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [truck, air, rail, customs, warehouse]
 faq:
   - q: "How many days does cargo take from China to Tashkent?"
@@ -15,16 +15,10 @@ faq:
   - q: "Do you take small shipments?"
     a: "Consolidated truck cargo is accepted from 3 m³ — we do not carry anything smaller. The 3 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code. Cargo under 3 m³ can go by air, from 0.5 kg — except batteries, magnets, liquids, cosmetics and perfume, which cannot fly, so under 3 m³ they cannot be shipped at all. With consolidated cargo you pay only for your space, not for a whole container; lots above 10 m³ get an individual rate."
   - q: "Who pays customs duties?"
-    a: "Commercial goods are cleared officially: the legal entity or sole trader pays duty (0–30% by HS code), 12% VAT and the customs fee as required by law. We prepare the documents, file the customs declaration (GTD) and calculate the payments in advance. Personal parcels are subject to the $200-per-month limit in force since May 1, 2025."
+    a: "Commercial goods are cleared officially: the legal entity or sole trader pays duty (0–30% by HS code), 12% VAT and the customs fee as required by law. We prepare the documents, file the customs declaration (GTD) and calculate the payments in advance."
   - q: "How do I know where my cargo is?"
     a: "Every shipment gets a GS code — your supplier writes it on every carton before dispatch. A photo report arrives in Telegram at warehouse intake, and your manager reports loading, the border crossing and arrival in Tashkent. On the Tracking page you can send your GS code and request the current status."
 sources:
-  - title: "Cabinet of Ministers Resolution No. 244 — duty-free import norms for individuals (lex.uz)"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Presidential Decree UP-174 'New Customs 2030': single customs payment 20% from January 1, 2027 (lex.uz)"
-    url: "https://lex.uz/docs/8444993"
-    date: "2026-08-27"
   - title: "Buxgalter.uz — new customs fee rates approved (Cabinet Resolution No. 55)"
     url: "https://buxgalter.uz/publish/doc/text205996_utverjdeny_novye_stavki_tamojennyh_sborov"
     date: "2025-01-31"
@@ -87,10 +81,6 @@ Air cargo flies from Guangzhou or Urumqi to Tashkent airport and is cleared at t
 
 ## Which documents are needed and what happens at customs?
 
-Customs distinguishes two regimes, and they must not be mixed.
-
-**Individuals, personal use.** Under Cabinet of Ministers Resolution No. 244 of April 19, 2025, from May 1, 2025 the limit for international courier shipments is $200 per calendar month, cumulative across all orders and tracked by personal ID (PINFL). The excess is subject to the single customs payment of 30%, minimum $3/kg. Decree UP-174 of August 27, 2026 lowers this to 20% and $2/kg from January 1, 2027 — a planned change, not yet in force. Large quantities of identical goods or repeated orders may be classed by customs as a commercial shipment.
-
 **Legal entities and sole traders, commercial goods.** The set: a contract registered in E-Contract (mandatory since May 19, 2025), invoice, packing list, CMR (road) or SMGS (rail) waybill, certificate of origin, a 10-digit HS (TN VED) code and, where required, a conformity certificate and a sanitary (SES) conclusion. Payments: duty by HS code at 0–30% (clothing 20%, phones 5%, computers 0%, furniture 15%), VAT 12%, and the customs fee of 1 BRV for values up to $10,000 (Cabinet Resolution No. 55 of January 31, 2025). The GTD is what allows the goods to be sold legally in a shop or on a marketplace.
 
 We prepare the documents, classify the goods and calculate the payments in advance; see the [Customs clearance](/en/services/customs/) page and the [Uzbekistan customs duties 2026](/en/guides/uzbekistan-customs-duties-2026/) guide.
@@ -122,7 +112,7 @@ The full method is in the guide [How cargo prices are calculated](/en/guides/how
 
 ## What cannot be shipped?
 
-Not accepted at all: explosives and flammables; plants, animals and perishables; cash, precious metals and stones, jewellery, antiques; payment instruments, securities, documents; drones (banned for individuals); anything prohibited by law.
+Not accepted at all: explosives and flammables; plants, animals and perishables; cash, precious metals and stones, jewellery, antiques; payment instruments, securities, documents; drones; anything prohibited by law.
 
 Truck only: lithium batteries and power banks, liquids, cosmetics and perfume, magnetic items — airlines refuse them, so under 3 m³ they cannot be shipped at all. Medicines, walkie-talkies and radio equipment require permits. The full list is in the [Prohibited goods](/en/guides/prohibited-goods/) guide.
 
@@ -138,7 +128,7 @@ In normal conditions a truck arrives in 15–25 days; the fastest deliveries in 
 ## Which mistakes should you avoid?
 
 - **An unknown "cargo" demanding full prepayment** — do not transfer money to channels without an office in Tashkent and a contract. Payment is settled in soums once the cargo has arrived in Tashkent.
-- **Commercial goods under a personal passport** — the $200 limit is not meant for shop stock; customs will class such a lot as commercial and apply penalties.
+- **Commercial goods under a personal passport** — customs will class such a lot as commercial and apply penalties.
 - **Judging cargo by weight alone** — by truck you pay for volume: thirty 60×50×40 cm boxes occupy 3.6 m³, and at 12 kg each (360 kg in total) that is a density of 100 kg/m³, so 3.6 × 130 = $468. Give your manager the dimensions, not only the weight.
 - **Valuable cargo without insurance** — 1% insurance covers the full value in case of loss or damage.
 - **An unchecked supplier** — that is what the photo report and warehouse inspection are for: defects are found before the goods leave China.

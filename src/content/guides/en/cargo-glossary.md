@@ -1,11 +1,11 @@
 ---
-title: "Cargo glossary: 43 terms from consolidation to GTD"
-description: "43 terms you meet when shipping from China to Uzbekistan — cargo, consolidated freight, volumetric weight, density, GS code, consolidation, GTD, HS code, FCL/LCL, CMR, Incoterms — short, precise definitions with numbers. As of December 2026."
+title: "Cargo glossary: 41 terms from consolidation to GTD"
+description: "41 terms you meet when shipping from China to Uzbekistan — cargo, consolidated freight, volumetric weight, density, GS code, consolidation, GTD, HS code, FCL/LCL, CMR, Incoterms — short, precise definitions with numbers. As of December 2026."
 lang: en
 translationKey: glossary
 slug: cargo-glossary
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [glossary, truck, customs, warehouse]
 faq:
   - q: "Are “cargo” and “logistics” the same thing?"
@@ -13,7 +13,7 @@ faq:
   - q: "What happens if volumetric weight is higher than actual weight?"
     a: "By air you pay for the larger one: a 20 kg box of 80×60×50 cm gives 240,000 ÷ 5,000 = 48 kg, so you pay for 48 kg. By truck volumetric weight does not set the price — density does, and one such box (0.24 m³) is not accepted by truck at all: consolidated cargo starts at 3 m³. Fifteen of these boxes are 300 kg in 3.6 m³, a density of 300 ÷ 3.6 ≈ 83 kg/m³, which sits in the $130 per m³ band: 3.6 × 130 = $468 (indicative)."
   - q: "What is a GTD and do I need one?"
-    a: "GTD is the cargo customs declaration. It is issued when a legal entity or sole trader imports officially and is the basis for selling goods in a shop or on a marketplace. Small personal parcels do not get a GTD."
+    a: "GTD is the cargo customs declaration. It is issued when a legal entity or sole trader imports officially and is the basis for selling goods in a shop or on a marketplace."
 sources:
   - title: "Customs Code of the Republic of Uzbekistan (lex.uz)"
     url: "https://lex.uz/docs/2876352"
@@ -21,12 +21,9 @@ sources:
   - title: "Incoterms 2020 — International Chamber of Commerce"
     url: "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
     date: "2020-01-01"
-  - title: "Cabinet of Ministers Resolution No. 244 — duty-free allowances for individuals"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
 ---
 
-This cargo glossary explains, in plain words, the 43 terms that managers, customs officers and suppliers use when shipping goods from China to Uzbekistan. Each term takes one or two sentences and, where useful, a worked number. Updated as of December 2026.
+This cargo glossary explains, in plain words, the 41 terms that managers, customs officers and suppliers use when shipping goods from China to Uzbekistan. Each term takes one or two sentences and, where useful, a worked number. Updated as of December 2026.
 
 ## Cargo types and services
 
@@ -108,12 +105,6 @@ Value-added tax — 12% on import, calculated on customs value plus duty.
 
 ### Customs fee
 A state fee for clearance, tied to the BRV (basic calculation unit): 1 BRV for a shipment worth up to $10,000.
-
-### Single customs payment
-The payment on the part of a personal parcel that exceeds the allowance: 30% in 2026 (minimum $3/kg); from January 1, 2027 planned at 20% (minimum $2/kg).
-
-### Personal allowance
-Up to $200 per month by courier ($100 by post) duty-free for personal use — cumulative across all orders per person (PINFL).
 
 ### Invoice
 The supplier’s bill: item, quantity, price. The customs value is based on it.

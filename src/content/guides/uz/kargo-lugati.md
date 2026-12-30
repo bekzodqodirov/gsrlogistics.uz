@@ -1,11 +1,11 @@
 ---
-title: "Kargo lugʻati: yigʻma yuk, hajmiy vazn, GTD, FCL — 43 ta atama oddiy tilda"
-description: "Xitoydan yuk olib kelishda uchraydigan 43 ta atama — kargo, yigʻma yuk, hajmiy vazn, zichlik, GS kod, konsolidatsiya, GTD, TN VED, FCL/LCL, CMR, Incoterms — qisqa va aniq taʼriflar bilan. 2026-yil dekabr holatiga."
+title: "Kargo lugʻati: yigʻma yuk, hajmiy vazn, GTD, FCL — 41 ta atama oddiy tilda"
+description: "Xitoydan yuk olib kelishda uchraydigan 41 ta atama — kargo, yigʻma yuk, hajmiy vazn, zichlik, GS kod, konsolidatsiya, GTD, TN VED, FCL/LCL, CMR, Incoterms — qisqa va aniq taʼriflar bilan. 2026-yil dekabr holatiga."
 lang: uz
 translationKey: glossary
 slug: kargo-lugati
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [lugat, truck, customs, warehouse]
 faq:
   - q: "Kargo va logistika bir narsami?"
@@ -13,7 +13,7 @@ faq:
   - q: "Hajmiy vazn haqiqiy vazndan katta boʻlsa nima boʻladi?"
     a: "Aviada toʻlov kattasi boʻyicha olinadi: 20 kg keladigan 80×60×50 sm quti 240 000 ÷ 5 000 = 48 kg hajmiy vazn beradi, yaʼni 48 kg uchun toʻlaysiz. Avtoda esa hajmiy vazn narxni belgilamaydi, zichlik belgilaydi. Bitta shunday quti (0,24 m³) avto bilan umuman olinmaydi — yigʻma yuk kamida 3 m³ dan qabul qilinadi. 15 ta shunday quti — 300 kg, 3,6 m³: zichligi 300 ÷ 3,6 ≈ 83 kg/m³, bu 130 $/m³ zinasi, 3,6 × 130 = 468 $ (taxminiy)."
   - q: "GTD nima va u menga kerakmi?"
-    a: "GTD — yuk bojxona deklaratsiyasi (ГТД). U yuridik shaxs yoki YaTT sifatida rasmiy import qilganda rasmiylashtiriladi va tovarni doʻkon yoki marketpleysda sotish uchun asos boʻladi. Shaxsiy foydalanish uchun kichik joʻnatmalarda GTD rasmiylashtirilmaydi."
+    a: "GTD — yuk bojxona deklaratsiyasi (ГТД). U yuridik shaxs yoki YaTT sifatida rasmiy import qilganda rasmiylashtiriladi va tovarni doʻkon yoki marketpleysda sotish uchun asos boʻladi."
 sources:
   - title: "Oʻzbekiston Respublikasi Bojxona kodeksi (lex.uz)"
     url: "https://lex.uz/docs/2876352"
@@ -21,12 +21,9 @@ sources:
   - title: "Incoterms 2020 — Xalqaro savdo palatasi"
     url: "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
     date: "2020-01-01"
-  - title: "Vazirlar Mahkamasining 244-son qarori — jismoniy shaxslar uchun bojsiz olib kirish normalari"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
 ---
 
-Kargo lugʻati — bu Xitoydan Oʻzbekistonga yuk olib kelishda menejer, bojxonachi va yetkazib beruvchi ishlatadigan 43 ta atamaning oddiy tildagi taʼrifi. Har bir atama bir-ikki jumlada tushuntirilgan va kerak joyda raqamli misol keltirilgan. Lugʻat 2026-yil dekabr holatiga yangilangan.
+Kargo lugʻati — bu Xitoydan Oʻzbekistonga yuk olib kelishda menejer, bojxonachi va yetkazib beruvchi ishlatadigan 41 ta atamaning oddiy tildagi taʼrifi. Har bir atama bir-ikki jumlada tushuntirilgan va kerak joyda raqamli misol keltirilgan. Lugʻat 2026-yil dekabr holatiga yangilangan.
 
 ## Yuk turlari va xizmatlar
 
@@ -108,12 +105,6 @@ Qoʻshilgan qiymat soligʻi — importda 12%, bojxona qiymati + boj ustidan hiso
 
 ### Bojxona yigʻimi
 Rasmiylashtiruv uchun davlat yigʻimi, BRV (bazaviy hisoblash miqdori) ga bogʻlangan: 10 000 $ gacha yuk uchun 1 BRV.
-
-### Yagona bojxona toʻlovi
-Jismoniy shaxs limitidan oshgan qismga olinadigan toʻlov: 2026-yilda 30% (kamida 3 $/kg); 2027-yil 1-yanvardan 20% (kamida 2 $/kg) rejalashtirilgan.
-
-### Jismoniy shaxs limiti
-Kuryer orqali oyiga 200 $ gacha (pochta orqali 100 $) shaxsiy foydalanish uchun bojsiz — bir kishining PINFL boʻyicha barcha buyurtmalar qoʻshib hisoblanadi.
 
 ### Invoys
 Yetkazib beruvchining hisob-fakturasi: tovar nomi, soni, narxi. Bojxona qiymati shu asosda aniqlanadi.
