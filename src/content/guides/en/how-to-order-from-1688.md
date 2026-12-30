@@ -5,7 +5,7 @@ lang: en
 translationKey: order-from-1688
 slug: how-to-order-from-1688
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [buying, sourcing, warehouse, "1688", wholesale]
 faq:
   - q: "Can I order from 1688 to Uzbekistan directly?"
@@ -23,15 +23,6 @@ sources:
   - title: "Central Bank of Uzbekistan — official CNY rate archive (1,756.72 UZS)"
     url: "https://cbu.uz/uz/arkhiv-kursov-valyut/json/CNY/"
     date: "2026-09-08"
-  - title: "Cabinet of Ministers Resolution No. 244 — duty-free import allowances for individuals (courier parcels $200/month)"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Spot.uz — Customs rules from May 1: limits and the 30% payment"
-    url: "https://www.spot.uz/ru/2025/04/23/customs-rules/"
-    date: "2025-04-23"
-  - title: "Gazeta.uz — Unified customs payment drops to 20% (minimum $2/kg) from January 1, 2027"
-    url: "https://www.gazeta.uz/ru/2026/09/02/customs-payment/"
-    date: "2026-09-02"
   - title: "Spot.uz — Delivery services from China: commissions and rates reviewed"
     url: "https://www.spot.uz/oz/2026/07/16/delivery"
     date: "2026-07-16"
@@ -107,7 +98,7 @@ One case costs about UZS 19,720 — before customs. *Estimate · Updated Decembe
 
 **Truck cargo is charged by volume.** The density of the shipment picks the rate: density = weight (kg) ÷ volume (m³). Light cargo starts at $130 per m³ (up to 100 kg/m³) and the rate climbs as the load gets denser — the top volumetric band starts at 701 kg/m³ and costs $340 per m³; at 1,000 kg/m³ and above the price switches to $0.55 per kg instead. That is why the same 600 kg costs $540 in 3 m³ but 7.5 × $130 = $975 in loosely packed cartons that take up 7.5 m³ (density 80 kg/m³) — tight packing saves money directly. Consolidated truck cargo is accepted from 3 m³ — we do not carry anything smaller. The 3 m³ counts across one shipment: pieces from different sellers are gathered at the Yiwu receiving point under one GS code.
 
-**Customs is separate.** 4,500 identical items are a commercial lot: it is cleared in the name of a legal entity or a sole proprietor, duty is paid by HS code plus 12% VAT, and a customs declaration (GTD) is issued — only then can the goods be sold legally on Uzum or in a shop. An order for personal use falls under the courier allowance of $200 per month; the excess is charged at 20% (minimum $2/kg, from January 1, 2027). Your manager calculates this in advance — see [Customs clearance](/en/services/customs/) and the guide [Uzbekistan customs duties 2026](/en/guides/uzbekistan-customs-duties-2026/).
+**Customs is separate.** 4,500 identical items are a commercial lot: it is cleared in the name of a legal entity or a sole proprietor, duty is paid by HS code plus 12% VAT, and a customs declaration (GTD) is issued — only then can the goods be sold legally on Uzum or in a shop. Your manager calculates this in advance — see [Customs clearance](/en/services/customs/) and the guide [Uzbekistan customs duties 2026](/en/guides/uzbekistan-customs-duties-2026/).
 
 ## Taobao: what is different?
 

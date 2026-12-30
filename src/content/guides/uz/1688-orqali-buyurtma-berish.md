@@ -5,7 +5,7 @@ lang: uz
 translationKey: order-from-1688
 slug: 1688-orqali-buyurtma-berish
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [buying, sourcing, warehouse, "1688", wholesale]
 faq:
   - q: "1688-dan Oʻzbekistonga toʻgʻridan-toʻgʻri buyurtma berib boʻladimi?"
@@ -23,15 +23,6 @@ sources:
   - title: "Oʻzbekiston Markaziy banki — CNY rasmiy kursi arxivi (1 756,72 soʻm)"
     url: "https://cbu.uz/uz/arkhiv-kursov-valyut/json/CNY/"
     date: "2026-09-08"
-  - title: "Vazirlar Mahkamasining 244-son qarori — jismoniy shaxslar uchun boj toʻlanmaydigan olib kirish normalari (kuryer joʻnatmalari 200 $/oy)"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Spot.uz — 1-maydan kuchga kirgan bojxona qoidalari: limitlar va 30% toʻlov"
-    url: "https://www.spot.uz/ru/2025/04/23/customs-rules/"
-    date: "2025-04-23"
-  - title: "Gazeta.uz — 2027-yil 1-yanvardan yagona bojxona toʻlovi 20% (kamida 2 $/kg)"
-    url: "https://www.gazeta.uz/oz/2026/09/02/customs-payment/"
-    date: "2026-09-02"
   - title: "Spot.uz — Xitoydan yetkazib berish xizmatlari: komissiya va tariflar sharhi"
     url: "https://www.spot.uz/oz/2026/07/16/delivery"
     date: "2026-07-16"
@@ -108,7 +99,7 @@ Bitta gʻilof taxminan 19 720 soʻmga tushadi — bojxonasiz. *Taxminiy narx · 
 
 **Avto kargo hajm boʻyicha hisoblanadi.** Tarifni yukning zichligi tanlaydi: zichlik = vazn (kg) ÷ hajm (m³). Yengil yuk uchun narx 130 $/m³ dan boshlanadi (100 kg/m³ gacha) va zichlashgani sari koʻtariladi — eng yuqori hajm pogʻonasi 701 kg/m³ dan boshlanadi va 340 $/m³ turadi; 1 000 kg/m³ va undan zich yuk esa 0,55 $/kg boʻyicha hisoblanadi. Shuning uchun oʻsha 600 kg yuk 3 m³ da 540 $, lekin havo bilan toʻlgan qutilarda 7,5 m³ boʻlsa (zichlik 80 kg/m³), 7,5 × 130 = 975 $ turadi — qadoqni zich qilish toʻgʻridan-toʻgʻri pulni tejaydi. Yigʻma yuk (avto kargo) kamida 3 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz. 3 m³ — bitta partiyaning umumiy hajmi: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi.
 
-**Bojxona alohida.** 4 500 dona bir xil tovar — tijorat partiyasi: u yuridik shaxs yoki YaTT nomiga rasmiylashtiriladi, boj TN VED kodi boʻyicha va QQS 12% toʻlanadi, GTD beriladi — shundagina tovarni Uzumda yoki doʻkonda rasman sotish mumkin. Shaxsiy foydalanish uchun buyurtmada kuryer limiti 200 $/oy; undan oshgan qismidan 20% (kamida 2 $/kg, 2027-yil 1-yanvardan). Hisobni menejer oldindan beradi — [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/) va [Bojxona toʻlovlari 2026](/qollanma/bojxona-tolovlari-2026/).
+**Bojxona alohida.** 4 500 dona bir xil tovar — tijorat partiyasi: u yuridik shaxs yoki YaTT nomiga rasmiylashtiriladi, boj TN VED kodi boʻyicha va QQS 12% toʻlanadi, GTD beriladi — shundagina tovarni Uzumda yoki doʻkonda rasman sotish mumkin. Hisobni menejer oldindan beradi — [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/) va [Bojxona toʻlovlari 2026](/qollanma/bojxona-tolovlari-2026/).
 
 ## Taobao: nimasi boshqacha?
 

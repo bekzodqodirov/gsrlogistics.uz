@@ -5,7 +5,7 @@ lang: uz
 translationKey: cargo-pricing
 slug: kargo-narxlari-qanday-hisoblanadi
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [truck, air, customs, warehouse]
 faq:
   - q: "Kargo narxi kg boʻyicha hisoblanadimi yoki m³ boʻyicha?"
@@ -31,12 +31,6 @@ sources:
   - title: "Oʻzbekiston Respublikasi Markaziy banki — AQSH dollarining rasmiy kursi"
     url: "https://cbu.uz/uz/arkhiv-kursov-valyut/json/USD/"
     date: "2026-09-08"
-  - title: "Vazirlar Mahkamasining 244-son qarori — jismoniy shaxslar uchun boj toʻlanmaydigan olib kirish normalari (lex.uz)"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Gazeta.uz — 2027-yil 1-yanvardan yagona bojxona toʻlovi 20% ga tushiriladi (PF-174)"
-    url: "https://www.gazeta.uz/oz/2026/09/02/customs-payment/"
-    date: "2026-09-02"
 ---
 
 Xitoydan kargo narxi uch narsadan kelib chiqadi: yoʻnalish (avto, avia, temir yoʻl), yukning hajmi yoki toʻlanadigan vazni va zichlik (kg/m³). 2026-yil dekabr holatiga avto kargo 130 $/m³ dan boshlanadi — aniq stavkani zichlik tanlaydi; avia 9–12 $/kg. Quyida formulalar, zichlik jadvali, 5 ta hisoblangan misol va narxga nima kirishi.
@@ -150,7 +144,6 @@ Oʻz yukingiz uchun raqamni [Kalkulyator](/kalkulyator/) shu qoidalar boʻyicha 
 Bojxona rasmiylashtiruvi — hujjatlar, TN VED kodi, GTD — bizning ishimiz va u narxga kiradi. Boj va QQS esa davlatga toʻlanadi va tovar kodiga bogʻliq, shuning uchun ular kargo tarifiga kirmaydi; biz ularni soʻrov bosqichida hisoblab beramiz.
 
 - **Yuridik shaxs yoki YaTT:** boj 0–30% (kiyim 20%, telefon 5%, mebel 15%, kompyuter 0%), QQS 12% (bojxona qiymati + boj), bojxona yigʻimi 10 000 $ gacha yuk uchun 1 BRV. Masalan, 5 000 $ lik kiyim partiyasi: boj 1 000 $, QQS (5 000 + 1 000) × 12% = 720 $ — jami taxminan 1 720 $ + 1 BRV.
-- **Jismoniy shaxs:** 2025-yil 1-maydan kuryer joʻnatmalari uchun oyiga 200 $ limit, oshgan qismiga 2027-yil 1-yanvardan 20%, kamida 2 $/kg (Vazirlar Mahkamasining 244-son qarori, PF-174). Har bir joʻnatma uchun 1 kg ga BRVning 1,6% miqdorida bojxona yigʻimi ham bor (55-son qaror; 2026-yil 1-noyabrgacha 2% edi, PQ-368).
 
 Doʻkon yoki marketpleys uchun tovar — tijorat yuki; uni boj toʻlamasdan olib kelish mumkin emas, va biz bunday vaʼda bermaymiz. Batafsil: [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/).
 

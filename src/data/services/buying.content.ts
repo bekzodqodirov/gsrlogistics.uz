@@ -120,10 +120,9 @@ const content: ServiceContentSource = {
         ],
       },
       {
-        heading: 'Bojxona: jismoniy shaxsmi yoki tijorat partiyasimi?',
+        heading: 'Bojxona rasmiylashtiruvi qanday oʻtadi?',
         body: [
           'Yigʻma yuk tarifiga bojxona rasmiylashtiruvi kompaniya hujjatlari bilan kiritilgan — «bojsiz» degan vaʼda bermaymiz, boj va QQS qonun boʻyicha toʻlanadi. Doʻkon yoki marketpleys uchun muntazam partiya olsangiz, tovarni oʻz firmangiz yoki YaTT nomiga rasmiy import qilishni tavsiya qilamiz: boj TN VED kodi boʻyicha (kiyim 20% + minimal stavka, telefon 5%, oʻyinchoq 10%), QQS 12%, bojxona yigʻimi BRV da — buni oldindan hisoblab beramiz.',
-          'Jismoniy shaxs sifatida xalqaro pochta yoki kuryer orqali oyiga 200 $ gacha tovar uchun boj olinmaydi; undan ortigʻiga 20%, lekin kilogrammiga kamida 2 $ (2027-yil 1-yanvardan). Bir xil tovardan koʻp miqdor bojxonada tijorat partiyasi deb baholanishi mumkin.',
         ],
         callout: {
           title: 'Menejer maslahati',
@@ -276,10 +275,9 @@ const content: ServiceContentSource = {
         ],
       },
       {
-        heading: 'Таможня: физлицо или коммерческая партия?',
+        heading: 'Как проходит таможенное оформление?',
         body: [
           'В тариф сборного груза входит таможенное оформление по документам компании — «без пошлин» мы не обещаем, пошлина и НДС платятся по закону. Если вы регулярно возите партии для магазина или маркетплейса, рекомендуем оформлять импорт на свою фирму или ИП: пошлина по коду ТН ВЭД (одежда 20% + минимальная ставка, телефоны 5%, игрушки 10%), НДС 12%, сбор за оформление в БРВ — всё это считаем заранее.',
-          'Как физлицо через международную почту или курьера вы получаете без пошлины товар на сумму до 200 $ в месяц; сверх этого — 20%, но не менее 2 $ за кг (с 1 января 2027 г.). Большое количество одинакового товара таможня может признать коммерческой партией.',
         ],
         callout: {
           title: 'Совет менеджера',
@@ -432,10 +430,9 @@ const content: ServiceContentSource = {
         ],
       },
       {
-        heading: 'Customs: private individual or commercial batch?',
+        heading: 'How does customs clearance work?',
         body: [
           'Customs clearance under the company’s documents is included in the consolidated-cargo rate — we never promise “no duty”; duty and VAT are paid as the law requires. If you regularly import batches for a shop or marketplace, we recommend importing in your own company’s or sole-trader’s name: duty by HS code (clothing 20% plus a minimum rate, phones 5%, toys 10%), VAT 12%, a clearance fee in BRV — all of which we calculate in advance.',
-          'As a private individual using international post or courier you can receive up to $200 of goods per month duty-free; above that, 20% but at least $2 per kg (from January 1, 2027). A large quantity of identical goods may be treated by customs as a commercial batch.',
         ],
         callout: {
           title: 'Manager’s tip',

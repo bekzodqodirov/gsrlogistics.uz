@@ -1,11 +1,11 @@
 ---
 title: "Xitoydan yuk olib kelish: 3 usul, narx va muddat (2026)"
-description: "Xitoydan Oʻzbekistonga yuk olib kelishning 3 yoʻli (avto 15–25 kun, avia 5–10, temir yoʻl 20–35), Ivu → Xorgos → Toshkent marshruti, buyurtmadan qabulgacha 7 qadam, hujjatlar, bojxona limitlari va 2026-yil dekabr holatiga taxminiy narxlar."
+description: "Xitoydan Oʻzbekistonga yuk olib kelishning 3 yoʻli (avto 15–25 kun, avia 5–10, temir yoʻl 20–35), Ivu → Xorgos → Toshkent marshruti, buyurtmadan qabulgacha 7 qadam, hujjatlar, bojxona toʻlovlari va 2026-yil dekabr holatiga taxminiy narxlar."
 lang: uz
 translationKey: shipping-from-china
 slug: xitoydan-yuk-olib-kelish
 publishDate: 2026-09-08
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 tags: [truck, air, rail, customs, warehouse]
 faq:
   - q: "Xitoydan Toshkentga yuk necha kunda keladi?"
@@ -15,16 +15,10 @@ faq:
   - q: "Kichik hajmdagi yukni ham olib kelasizmi?"
     a: "Yigʻma yuk (avto kargo) kamida 3 m³ dan qabul qilinadi — undan kichik yukni olib kelmaymiz. 3 m³ — bitta partiyaning umumiy hajmi: turli sotuvchilardan kelgan joylar Ivudagi qabul punktida bitta GS kodi ostida yigʻiladi. 3 m³ dan kichik yukni avia bilan joʻnatish mumkin — 0,5 kg dan. Biroq batareya, magnitli buyumlar, suyuqlik, kosmetika va atir samolyotga olinmaydi — bunday yuk 3 m³ dan kichik boʻlsa, uni joʻnatib boʻlmaydi. Yigʻma yukda siz butun konteyner uchun emas, faqat oʻz joyingiz uchun toʻlaysiz; 10 m³ dan katta partiyalar uchun alohida narx hisoblanadi."
   - q: "Bojxona toʻlovlarini kim toʻlaydi?"
-    a: "Tijorat yuki rasmiy rasmiylashtiriladi: yuridik shaxs yoki YaTT boj (TN VED kodi boʻyicha 0–30%), QQS 12% va bojxona yigʻimini qonun boʻyicha toʻlaydi. Biz hujjatlarni tayyorlaymiz, GTD rasmiylashtiramiz va toʻlovlarni oldindan hisoblab beramiz. Shaxsiy joʻnatmalar uchun 2025-yil 1-maydan oyiga 200 $ limit amal qiladi."
+    a: "Tijorat yuki rasmiy rasmiylashtiriladi: yuridik shaxs yoki YaTT boj (TN VED kodi boʻyicha 0–30%), QQS 12% va bojxona yigʻimini qonun boʻyicha toʻlaydi. Biz hujjatlarni tayyorlaymiz, GTD rasmiylashtiramiz va toʻlovlarni oldindan hisoblab beramiz."
   - q: "Yukim qayerdaligini qanday bilaman?"
     a: "Har bir yukka GS kod beriladi — yetkazib beruvchi uni joʻnatishdan oldin har bir qutiga yozadi. Ombor qabulida foto-hisobot Telegramga keladi, menejer yuklash, chegara va Toshkentga kelish haqida xabar beradi. Saytdagi Kuzatuv sahifasi orqali GS kodingizni yuborib, joriy holatni soʻrashingiz mumkin."
 sources:
-  - title: "Vazirlar Mahkamasining 244-son qarori — jismoniy shaxslar uchun boj toʻlanmaydigan olib kirish normalari (lex.uz)"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Prezidentning PF-174-son farmoni — «Yangi bojxona 2030»: 2027-yil 1-yanvardan yagona bojxona toʻlovi 20% (lex.uz)"
-    url: "https://lex.uz/docs/8444993"
-    date: "2026-08-27"
   - title: "Buxgalter.uz — bojxona yigʻimlarining yangi stavkalari tasdiqlandi (VM 55-son qarori)"
     url: "https://buxgalter.uz/publish/doc/text205996_utverjdeny_novye_stavki_tamojennyh_sborov"
     date: "2025-01-31"
@@ -87,10 +81,6 @@ Avia yuk Guanchjou yoki Urumchidan Toshkent aeroportiga uchadi, soʻng bojxona o
 
 ## Qanday hujjatlar kerak va bojxonada nima boʻladi?
 
-Bojxona ikki yoʻlni ajratadi, va ular aralashtirilmasligi kerak.
-
-**Jismoniy shaxs, shaxsiy foydalanish uchun.** Vazirlar Mahkamasining 2025-yil 19-apreldagi 244-son qarori boʻyicha 2025-yil 1-maydan xalqaro kuryer joʻnatmalari uchun limit — oyiga 200 $, barcha buyurtmalar boʻyicha jamlab, PINFL boʻyicha hisoblanadi. Oshgan qismiga yagona bojxona toʻlovi — 20%, kamida 2 $/kg: bu stavka 2026-yil 27-avgustdagi PF-174-son farmonga koʻra 2027-yil 1-yanvardan amal qiladi. Bir xil tovardan koʻp miqdor, takroriy buyurtmalar bojxona tijorat yuki deb baholashi mumkin.
-
 **Yuridik shaxs yoki YaTT, tijorat yuki.** Kerakli toʻplam: E-Contract tizimida roʻyxatdan oʻtgan shartnoma (2025-yil 19-maydan majburiy), invoys, qadoqlash roʻyxati, CMR (avto) yoki SMGS (temir yoʻl), kelib chiqish sertifikati, 10 xonali TN VED kodi, kerak boʻlsa muvofiqlik sertifikati va SES xulosasi. Toʻlovlar: boj — TN VED kodi boʻyicha 0–30% (kiyim 20%, telefon 5%, kompyuter 0%, mebel 15%), QQS 12%, bojxona yigʻimi — 10 000 $ gacha qiymat uchun 1 BRV (Vazirlar Mahkamasining 2025-yil 31-yanvardagi 55-son qarori). GTD — tovarni doʻkon yoki marketpleysda rasmiy sotish uchun asos.
 
 Biz hujjatlarni tayyorlaymiz, kodni aniqlaymiz va toʻlovlarni oldindan hisoblab beramiz; batafsil — [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/) sahifasida va [2026-yil bojxona toʻlovlari](/qollanma/bojxona-tolovlari-2026/) qoʻllanmasida.
@@ -122,7 +112,7 @@ Toʻliq hisob usuli — [Kargo narxi qanday hisoblanadi](/qollanma/kargo-narxlar
 
 ## Nimalarni olib kelib boʻlmaydi?
 
-Umuman qabul qilinmaydi: portlovchi va yonuvchi moddalar; oʻsimlik, hayvon va tez buziladigan mahsulot; pul, qimmatbaho metall va toshlar, zargarlik, antiqa buyumlar; toʻlov vositalari, qimmatli qogʻozlar, hujjatlar; dronlar (jismoniy shaxslarga taqiqlangan); qonun bilan taqiqlangan barcha narsalar.
+Umuman qabul qilinmaydi: portlovchi va yonuvchi moddalar; oʻsimlik, hayvon va tez buziladigan mahsulot; pul, qimmatbaho metall va toshlar, zargarlik, antiqa buyumlar; toʻlov vositalari, qimmatli qogʻozlar, hujjatlar; dronlar; qonun bilan taqiqlangan barcha narsalar.
 
 Faqat avto orqali: litiy batareya va power bank, suyuqlik, kosmetika va atir, magnitli buyumlar — samolyotga olinmaydi, shuning uchun bunday yuk 3 m³ dan kichik boʻlsa, uni umuman joʻnatib boʻlmaydi. Dori, ratsiya va radio uskunalar uchun ruxsatnoma kerak. Toʻliq roʻyxat — [Taqiqlangan tovarlar](/qollanma/taqiqlangan-tovarlar/) qoʻllanmasida.
 
@@ -138,7 +128,7 @@ Oddiy sharoitda avto 15–25 kun keladi; GSR tajribasida eng tez yetkazmalar 12�
 ## Qanday xatolardan saqlanish kerak?
 
 - **Toʻliq oldindan toʻlov talab qiladigan nomaʼlum «kargo»** — Toshkentda ofisi va shartnomasi boʻlmagan kanallarga pul oʻtkazmang. Toʻlov yuk Toshkentga kelganda soʻmda yopiladi.
-- **Tijorat yukini pasport orqali olib kelish** — 200 $ limit doʻkon uchun tovarga moʻljallanmagan; bojxona bunday yukni tijorat deb baholaydi va jarima qoʻllaydi.
+- **Tijorat yukini pasport orqali olib kelish** — bojxona bunday yukni tijorat deb baholaydi va jarima qoʻllaydi.
 - **Yukni faqat vazn boʻyicha oʻlchash** — avtoda toʻlov hajm uchun ketadi: 60×50×40 sm oʻlchamli 30 ta quti 3,6 m³ joy egallaydi, har birida 12 kg boʻlsa (jami 360 kg) zichlik 100 kg/m³ va narx 3,6 × 130 = 468 $. Shuning uchun menejerga vazn bilan birga oʻlchamlarni ham ayting.
 - **Sugʻurtasiz qimmat yuk** — 1% sugʻurta yoʻqotish yoki shikastlanishda toʻliq qiymatni qoplaydi.
 - **Yetkazib beruvchini tekshirmaslik** — ombor qabulidagi foto-hisobot va tekshiruv shu uchun kerak: nuqson yuk Xitoydan chiqmasdan aniqlanadi.

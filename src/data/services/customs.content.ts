@@ -2,13 +2,11 @@ import type { ServiceContentSource } from './types';
 
 /**
  * Bojxona rasmiylashtiruvi — long-form page content.
- * Legal facts verified 2026-09-08 (research wf/12): VMQ-244 (19.04.2025, in force 1 May 2025) — individuals
- * 200 $/month via courier per PINFL; PQ-4508 (07.11.2019) as amended by PF-174 (27.08.2026) —
- * 20% of the excess, min 2 $/kg from 2027-01-01 (30% / 3 $/kg before); VMQ-55 (31.01.2025) — clearance fee in BRV + courier fee
- * per kg: 2% BRV, cut by 20% from 2026-11-01 by PQ-368 (12.10.2026), so 1.6%;
+ * Legal facts verified 2026-09-08 (research wf/12): VMQ-55 (31.01.2025) — clearance fee in BRV;
  * PQ-3818 (29.06.2018) Annex 1 as amended by PQ-58 (11.02.2026) — duty rates; VAT 12%; PF-140 (15.08.2023) —
  * Uzbek Latin-script labelling from 2024-01-01; VMQ-554 (02.09.2025) — certification list; VMQ-283 (14.05.2020) —
  * 180-day rule; PF-250 (17.12.2025) — preliminary declaration −20% fee. Never print "bojsiz" / "hujjatsiz".
+ * Owner, 2026-12-30: GSR does not work with individuals — no $200 courier limit, no personal parcels on the site.
  */
 const content: ServiceContentSource = {
   uz: {
@@ -16,49 +14,40 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Xitoydan yuk uchun bojxona rasmiylashtiruvi — boj, QQS, hujjatlar 2026',
       description:
-        'Xitoydan olib kelingan yuk uchun bojxona rasmiylashtiruvi: jismoniy shaxslar uchun oyiga 200 $ limit va undan oshgan qismiga 20%, yuridik shaxslar uchun TN VED boʻyicha boj va 12% QQS. Hujjatlar, GTD, sertifikat — oldindan hisoblab beramiz.',
+        'Xitoydan olib kelingan yuk uchun bojxona rasmiylashtiruvi: firma va YaTT uchun TN VED boʻyicha boj, 12% QQS va rasmiylashtiruv yigʻimi. Hujjatlar, GTD, sertifikat — oldindan hisoblab beramiz.',
     },
     hero: {
       eyebrow: 'Xizmat 08 — Bojxona',
       h1: 'Xitoydan yuk uchun bojxona rasmiylashtiruvi',
       intro:
-        'Bojxona rasmiylashtiruvi — bu Xitoydan kelgan yukni Oʻzbekiston qonunlari boʻyicha deklaratsiya qilib, boj va QQSni toʻlab, erkin muomalaga chiqarish. Jismoniy shaxs kuryer orqali oyiga 200 $ gacha tovarni toʻlovsiz oladi, undan oshgan qismiga 20% (kamida 2 $/kg) toʻlaydi. Yuridik shaxs uchun boj TN VED kodi boʻyicha (0–30%) va 12% QQS hisoblanadi. Biz toʻlovlarni yuk joʻnatilishidan oldin hisoblab beramiz va GTD bilan rasmiylashtiramiz.',
+        'Bojxona rasmiylashtiruvi — bu Xitoydan kelgan yukni Oʻzbekiston qonunlari boʻyicha deklaratsiya qilib, boj va QQSni toʻlab, erkin muomalaga chiqarish. Firma va YaTT uchun boj TN VED kodi boʻyicha (0–30%) va 12% QQS hisoblanadi. Biz toʻlovlarni yuk joʻnatilishidan oldin hisoblab beramiz va GTD bilan rasmiylashtiramiz.',
       facts: [
-        { label: 'Jismoniy shaxs, kuryer orqali', value: '200 $/oy' },
-        { label: 'Limitdan oshgan qismiga', value: '20%' },
         { label: 'Import QQS', value: '12%' },
         { label: 'Boj, TN VED boʻyicha', value: '0–30%' },
+        { label: 'Rasmiylashtiruv yigʻimi', value: '1–25 BRV' },
+        { label: 'Yukni chiqarish', value: '1 ish kuni' },
       ],
     },
     sections: [
       {
-        heading: 'Uchta yoʻl: kim import qiluvchi boʻladi?',
+        heading: 'Ikki yoʻl: kim import qiluvchi boʻladi?',
         body: [
-          'Xitoydan yuk olib kelishda eng muhim savol — bojxona oldida kim import qiluvchi (deklarant) sifatida turadi. Shunga qarab toʻlovlar, hujjatlar va javobgarlik farq qiladi. Biz uchala variantda ham ishlaymiz va suhbat boshidayoq qaysi biri sizga mos kelishini aytamiz.',
+          'Xitoydan yuk olib kelishda eng muhim savol — bojxona oldida kim import qiluvchi (deklarant) sifatida turadi. Shunga qarab toʻlovlar, hujjatlar va javobgarlik farq qiladi. Biz ikkala variantda ham ishlaymiz va suhbat boshidayoq qaysi biri sizga mos kelishini aytamiz.',
         ],
         table: {
-          caption: 'Rasmiylashtiruvning uch modeli',
+          caption: 'Rasmiylashtiruvning ikki modeli',
           head: ['Model', 'Import qiluvchi', 'Toʻlovlar', 'Sizga qoladigan hujjat'],
           rows: [
-            ['1. Jismoniy shaxsga posilka', 'Siz — oluvchi (PINFL boʻyicha)', 'Oyiga 200 $ gacha — 0; oshgan qismiga 20%, kamida 2 $/kg; har kg uchun BRVning 1,6% yigʻimi', 'Kuryer operatorining kvitansiyasi'],
-            ['2. GSR import qiluvchi', 'GSR Logistics — oʻz shartnomasi bilan', 'Boj TN VED boʻyicha + 12% QQS + rasmiylashtiruv yigʻimi — narxga kiritiladi', 'Ichki sotuv: elektron hisob-faktura'],
-            ['3. Sizning shartnomangiz', 'Sizning firmangiz yoki YaTT', 'Boj + 12% QQS + yigʻim — oʻz nomingizdan toʻlaysiz', 'Toʻliq import paketi: GTD, kontrakt, invoys, sertifikat'],
+            ['1. GSR import qiluvchi', 'GSR Logistics — oʻz shartnomasi bilan', 'Boj TN VED boʻyicha + 12% QQS + rasmiylashtiruv yigʻimi — narxga kiritiladi', 'Ichki sotuv: elektron hisob-faktura'],
+            ['2. Sizning shartnomangiz', 'Sizning firmangiz yoki YaTT', 'Boj + 12% QQS + yigʻim — oʻz nomingizdan toʻlaysiz', 'Toʻliq import paketi: GTD, kontrakt, invoys, sertifikat'],
           ],
-          note: 'Stavkalar: VMQ-244 (2025-yil 19-aprel), PF-174 (2026-yil 27-avgust), VMQ-55 (2025-yil 31-yanvar), PQ-368 (2026-yil 12-oktabr). Tekshirilgan sana: 2027-yil 1-yanvar.',
+          note: 'Rasmiylashtiruv yigʻimi: VMQ-55 (2025-yil 31-yanvar). Tekshirilgan sana: 2026-yil 8-sentabr.',
         },
         callout: {
           title: 'Muhim',
-          text: 'Doʻkon yoki marketpleys uchun tovarni jismoniy shaxs posilkasi sifatida olib kelish mumkin emas: bojxona bir xil tovarning koʻpligi va takroriy buyurtmalarni tijorat deb hisoblaydi (VMQ-244 mezonlari). Bunday yuk 2- yoki 3-model boʻyicha rasmiylashtiriladi. Boshqa odamlarning PINFL maʼlumotlari bilan ishlamaymiz.',
+          text: 'GSR Logistics faqat yuridik shaxslar va YaTT bilan ishlaydi. Shaxsiy posilkalarni tashimaymiz va rasmiylashtirmaymiz, boshqa odamlarning PINFL maʼlumotlari bilan ishlamaymiz.',
           tone: 'warn',
         },
-      },
-      {
-        heading: 'Jismoniy shaxs uchun qoidalar qanday?',
-        body: [
-          '2025-yil 1-maydan boshlab xalqaro kuryer orqali keladigan tovarlar uchun shaxsiy limit — kalendar oyiga 200 $ (VMQ-244, 2025-yil 19-aprel). Limit har bir posilkaga emas, oy davomidagi barcha buyurtmalarga jamlab, oluvchining PINFL raqami boʻyicha hisoblanadi. Xalqaro pochta orqali limit — 100 $.',
-          'Limitdan oshgan qismiga yagona bojxona toʻlovi — 20%, lekin har kilogramm uchun kamida 2 $ (2027-yil 1-yanvardan, PF-174). Masalan, 250 $ lik, 3 kg posilka uchun toʻlov 50 $ dan, yaʼni 10 $ boʻladi. Bundan tashqari, har bir kuryer posilkasining har kilogrammi uchun BRVning 1,6% miqdorida yigʻim olinadi (VMQ-55; 2026-yil 1-noyabrgacha 2% edi, PQ-368) — uni kuryer operatori toʻlaydi va odatda oluvchiga qoʻshib qoʻyadi.',
-          'Qolgan limitni my.gov.uz portalidagi «Xalqaro kuryerlik joʻnatmalari» xizmati yoki E-Tijorat ilovasida koʻrish mumkin. 2026-yil oxirigacha stavka 30%, minimal summa 3 $/kg edi: uni «Yangi bojxona 2030» farmoni (PF-174, 2026-yil avgust) pasaytirdi.',
-        ],
       },
       {
         heading: 'Yuridik shaxs va YaTT uchun boj qancha?',
@@ -113,11 +102,11 @@ const content: ServiceContentSource = {
         heading: 'Jarayon qanday boʻladi?',
         body: ['Rasmiylashtiruv yuk Xitoydan chiqmasdan oldin boshlanadi — shunda chegarada kutish boʻlmaydi.'],
         steps: [
-          { title: 'Tovar roʻyxatini yuborasiz', text: 'Nomi, soni, narxi, materiali va foto. Biz TN VED kodini tanlaymiz, boj, QQS va yigʻimni hisoblab, uchta model boʻyicha taqqoslab beramiz.' },
-          { title: 'Modelni tanlaymiz', text: 'Shaxsiy foydalanish — posilka; doʻkon uchun — GSR shartnomasi yoki sizning shartnomangiz. Kerak boʻlsa, EEISVOda shartnoma roʻyxatdan oʻtishida yordam beramiz.' },
+          { title: 'Tovar roʻyxatini yuborasiz', text: 'Nomi, soni, narxi, materiali va foto. Biz TN VED kodini tanlaymiz, boj, QQS va yigʻimni hisoblab, ikki model boʻyicha taqqoslab beramiz.' },
+          { title: 'Modelni tanlaymiz', text: 'GSR shartnomasi yoki sizning shartnomangiz. Kerak boʻlsa, EEISVOda shartnoma roʻyxatdan oʻtishida yordam beramiz.' },
           { title: 'Hujjatlarni tayyorlaymiz', text: 'Yetkazib beruvchidan toʻgʻri invoys, qadoqlash roʻyxati va kelib chiqish sertifikatini olamiz; sertifikat va SES kerak boʻlsa, namunani oldindan yuboramiz.' },
           { title: 'Deklaratsiya topshiriladi', text: 'Yuk Xorgosdan oʻtib Yallamaga kelganda elektron GTD topshiriladi, toʻlovlar hisob-varaq boʻyicha toʻlanadi.' },
-          { title: 'Yuk chiqariladi', text: 'Bojxona yukni erkin muomalaga chiqaradi; siz GTD (3-model) yoki elektron hisob-faktura (2-model) olasiz. Yuk Toshkent omboriga keladi.' },
+          { title: 'Yuk chiqariladi', text: 'Bojxona yukni erkin muomalaga chiqaradi; siz GTD (2-model) yoki elektron hisob-faktura (1-model) olasiz. Yuk Toshkent omboriga keladi.' },
         ],
       },
       {
@@ -126,7 +115,7 @@ const content: ServiceContentSource = {
           'Baʼzi tovarlar uchun ruxsatnoma kerak yoki ular umuman taqiqlangan. Bunday yuklarni qabul qilmaymiz yoki faqat ruxsatnoma bilan ishlaymiz:',
         ],
         bullets: [
-          'Dronlar — jismoniy shaxslar uchun taqiqlangan, ruxsat faqat yuridik shaxslarga rasmiy vazifalar uchun beriladi',
+          'Dronlar — ruxsat faqat yuridik shaxslarga rasmiy vazifalar uchun beriladi',
           'Ratsiya, uzatgich va koʻp routerlar — Elektromagnit moslik markazi ruxsatnomasisiz (VMQ-801, 2020-yil 22-dekabr) olib kelib boʻlmaydi',
           'Dori vositalari tijorat maqsadida — davlat roʻyxati va Sogʻliqni saqlash vazirligi ruxsati kerak',
           'Oziq-ovqat, oʻsimlik va hayvon mahsulotlari — SES, fitosanitariya va veterinariya hujjatlarisiz',
@@ -140,23 +129,21 @@ const content: ServiceContentSource = {
       },
     ],
     faq: [
-      { q: 'Xitoydan oyiga qancha summagacha toʻlovsiz buyurtma qilsam boʻladi?', a: 'Kuryer orqali kalendar oyiga 200 $, xalqaro pochta orqali 100 $ — har bir jismoniy shaxs uchun, PINFL boʻyicha jamlab (VMQ-244, 2025-yil 1-maydan). Bu limit faqat shaxsiy foydalanish uchun; doʻkon tovariga amal qilmaydi.' },
-      { q: 'Limitdan oshsa qancha toʻlayman?', a: 'Oshgan qismidan 20%, lekin kamida 2 $/kg (2027-yil 1-yanvardan, PF-174). 2026-yilda 30% va 3 $/kg edi.' },
       { q: 'Doʻkonim uchun tovarni qanday rasmiy olib kelaman?', a: 'Ikki yoʻl bor: GSR oʻz shartnomasi bilan import qiladi va sizga elektron hisob-faktura bilan sotadi, yoki siz YaTT/MChJ sifatida EEISVOda shartnoma roʻyxatdan oʻtkazasiz va GTD sizning nomingizga chiqadi. Ikkala holatda boj TN VED boʻyicha va 12% QQS toʻlanadi.' },
       { q: 'Kiyim va poyabzalga boj necha foiz?', a: 'Kiyim — 20% va dona uchun minimal summa (0,5–4 $), poyabzal — 20%, kamida 3 $/juft, bolalar trikotaji — 10% (PQ-3818, PQ-58/2026 tahririda). Ustiga 12% QQS qoʻshiladi.' },
-      { q: 'Sertifikat har doim kerakmi?', a: 'Yoʻq, TN VED kodiga bogʻliq. VMQ-554 (2025-yil 2-sentabr) roʻyxatni qisqartirdi, lekin elektr buyumlar, bolalar tovarlari, kosmetika va oziq-ovqat uchun sertifikat yoki deklaratsiya kerak — u yuk chiqarilishidan oldin boʻlishi shart. Shaxsiy foydalanish tovarlariga talab qilinmaydi.' },
+      { q: 'Sertifikat har doim kerakmi?', a: 'Yoʻq, TN VED kodiga bogʻliq. VMQ-554 (2025-yil 2-sentabr) roʻyxatni qisqartirdi, lekin elektr buyumlar, bolalar tovarlari, kosmetika va oziq-ovqat uchun sertifikat yoki deklaratsiya kerak — u yuk chiqarilishidan oldin boʻlishi shart.' },
       { q: 'Bojxona rasmiylashtiruvi necha kun oladi?', a: 'Hujjatlar toʻliq boʻlsa, Bojxona kodeksi boʻyicha yuk 1 ish kuni ichida chiqariladi; amalda Yallamada 2–5 kun ketadi, chunki navbat va tekshiruv boʻlishi mumkin. Dastlabki deklaratsiya vaqtni qisqartiradi va yigʻimni 20% kamaytiradi.' },
-      { q: 'Bojxona toʻlovlarini kim va qachon toʻlaydi?', a: 'Import qiluvchi toʻlaydi: posilkada — siz, kuryer kvitansiyasi boʻyicha; GSR shartnomasida — biz, summa narxga kiradi; oʻz shartnomangizda — firmangiz, GTD boʻyicha yuk chiqarilishidan oldin. Summani har doim yuk joʻnatilishidan oldin hisoblab beramiz.' },
+      { q: 'Bojxona toʻlovlarini kim va qachon toʻlaydi?', a: 'Import qiluvchi toʻlaydi: GSR shartnomasida — biz, summa narxga kiradi; oʻz shartnomangizda — firmangiz, GTD boʻyicha yuk chiqarilishidan oldin. Summani har doim yuk joʻnatilishidan oldin hisoblab beramiz.' },
       { q: 'Yigʻma yuk narxiga bojxona kiradimi?', a: 'Ha, avto kargo tarifi kompaniya hujjatlari bilan rasmiylashtiruvni oʻz ichiga oladi. Oʻz shartnomangiz bilan import qilsangiz, boj va QQS alohida hisoblanadi — kalkulyator yoki menejer orqali oldindan bilib olasiz.' },
     ],
     related: ['truck', 'transit', 'equipment'],
     guideKeys: ['customs-2026', 'prohibited-goods', 'shipping-from-china', 'glossary'],
     cta: {
       title: 'Boj va QQSni oldindan hisoblab beramiz.',
-      text: 'Tovar nomi, soni va taxminiy narxini yuboring — TN VED kodini tanlab, uchta model boʻyicha toʻlovlarni taqqoslab beramiz.',
-      draft: 'Assalomu alaykum! Bojxona rasmiylashtiruvi boʻyicha savolim bor. Tovar: … Soni: … Taxminiy qiymati: … $. Import qiluvchi: jismoniy shaxs / GSR / oʻz firmam.',
+      text: 'Tovar nomi, soni va taxminiy narxini yuboring — TN VED kodini tanlab, ikki model boʻyicha toʻlovlarni taqqoslab beramiz.',
+      draft: 'Assalomu alaykum! Bojxona rasmiylashtiruvi boʻyicha savolim bor. Tovar: … Soni: … Taxminiy qiymati: … $. Import qiluvchi: GSR / oʻz firmam.',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-30',
   },
 
   ru: {
@@ -164,49 +151,40 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Таможенное оформление грузов из Китая — пошлины, НДС, документы 2026',
       description:
-        'Растаможка груза из Китая в Узбекистане: для физлиц лимит 200 $ в месяц и 20% с превышения, для юрлиц пошлина по ТН ВЭД и НДС 12%. Документы, ГТД, сертификаты — считаем платежи заранее.',
+        'Растаможка груза из Китая в Узбекистане: для юрлиц и ИП пошлина по ТН ВЭД, НДС 12% и сбор за оформление. Документы, ГТД, сертификаты — считаем платежи заранее.',
     },
     hero: {
       eyebrow: 'Услуга 08 — Таможня',
       h1: 'Таможенное оформление грузов из Китая',
       intro:
-        'Таможенное оформление — это декларирование груза из Китая по законам Узбекистана, уплата пошлины и НДС и выпуск товара в свободное обращение. Физическое лицо получает через курьера до 200 $ в месяц без платежей, с превышения платит 20% (минимум 2 $/кг). Для юридического лица пошлина считается по коду ТН ВЭД (0–30%) плюс НДС 12%. Мы рассчитываем платежи до отправки груза и оформляем его с ГТД.',
+        'Таможенное оформление — это декларирование груза из Китая по законам Узбекистана, уплата пошлины и НДС и выпуск товара в свободное обращение. Для компании и ИП пошлина считается по коду ТН ВЭД (0–30%) плюс НДС 12%. Мы рассчитываем платежи до отправки груза и оформляем его с ГТД.',
       facts: [
-        { label: 'Физлицо, через курьера', value: '200 $/мес' },
-        { label: 'С превышения лимита', value: '20%' },
         { label: 'НДС при импорте', value: '12%' },
         { label: 'Пошлина по ТН ВЭД', value: '0–30%' },
+        { label: 'Сбор за оформление', value: '1–25 БРВ' },
+        { label: 'Выпуск груза', value: '1 рабочий день' },
       ],
     },
     sections: [
       {
-        heading: 'Три схемы: кто выступает импортёром?',
+        heading: 'Две схемы: кто выступает импортёром?',
         body: [
-          'Главный вопрос при ввозе из Китая — кто стоит перед таможней в роли импортёра (декларанта). От этого зависят платежи, документы и ответственность. Мы работаем по всем трём схемам и в начале разговора говорим, какая подходит именно вам.',
+          'Главный вопрос при ввозе из Китая — кто стоит перед таможней в роли импортёра (декларанта). От этого зависят платежи, документы и ответственность. Мы работаем по обеим схемам и в начале разговора говорим, какая подходит именно вам.',
         ],
         table: {
-          caption: 'Три модели оформления',
+          caption: 'Две модели оформления',
           head: ['Модель', 'Импортёр', 'Платежи', 'Документ на руках'],
           rows: [
-            ['1. Посылка физлицу', 'Вы — получатель (по ПИНФЛ)', 'До 200 $ в месяц — 0; с превышения 20%, минимум 2 $/кг; сбор 1,6% БРВ за каждый кг', 'Квитанция курьерского оператора'],
-            ['2. GSR — импортёр', 'GSR Logistics по своему контракту', 'Пошлина по ТН ВЭД + НДС 12% + сбор за оформление — входят в цену', 'Внутренняя продажа: электронный счёт-фактура'],
-            ['3. Ваш контракт', 'Ваша компания или ИП', 'Пошлина + НДС 12% + сбор — платите от своего имени', 'Полный импортный пакет: ГТД, контракт, инвойс, сертификат'],
+            ['1. GSR — импортёр', 'GSR Logistics по своему контракту', 'Пошлина по ТН ВЭД + НДС 12% + сбор за оформление — входят в цену', 'Внутренняя продажа: электронный счёт-фактура'],
+            ['2. Ваш контракт', 'Ваша компания или ИП', 'Пошлина + НДС 12% + сбор — платите от своего имени', 'Полный импортный пакет: ГТД, контракт, инвойс, сертификат'],
           ],
-          note: 'Ставки: ПКМ-244 (19 апреля 2025 г.), УП-174 (27 августа 2026 г.), ПКМ-55 (31 января 2025 г.), ПП-368 (12 октября 2026 г.). Дата проверки: 1 января 2027 г.',
+          note: 'Сбор за оформление: ПКМ-55 (31 января 2025 г.). Дата проверки: 8 сентября 2026 г.',
         },
         callout: {
           title: 'Важно',
-          text: 'Товар для магазина или маркетплейса нельзя ввозить как посылку физлицу: таможня считает большое количество одинаковых товаров и повторные заказы коммерческой партией (критерии ПКМ-244). Такой груз оформляется по схеме 2 или 3. С чужими данными ПИНФЛ мы не работаем.',
+          text: 'GSR Logistics работает только с юридическими лицами и ИП. Личные посылки мы не возим и не оформляем, с чужими данными ПИНФЛ не работаем.',
           tone: 'warn',
         },
-      },
-      {
-        heading: 'Какие правила действуют для физлиц?',
-        body: [
-          'С 1 мая 2025 года личный лимит для товаров, поступающих через международного курьера, — 200 $ в календарный месяц (ПКМ-244 от 19 апреля 2025 г.). Лимит считается не на каждую посылку, а суммарно на все заказы за месяц по ПИНФЛ получателя. Для международной почты лимит — 100 $.',
-          'С превышения взимается единый таможенный платёж — 20%, но не менее 2 $ за килограмм (с 1 января 2027 г., УП-174). Например, за посылку стоимостью 250 $ весом 3 кг платёж считается с 50 $ и составит 10 $. Кроме того, с каждого килограмма курьерской посылки удерживается сбор 1,6% от БРВ (ПКМ-55; до 1 ноября 2026 г. было 2%, ПП-368) — его платит курьерский оператор и, как правило, включает в счёт получателю.',
-          'Остаток лимита виден в сервисе «Международные курьерские отправления» на my.gov.uz и в приложении E-Tijorat. До конца 2026 года ставка была 30%, минимум — 3 $/кг: их снизил указ «Новая таможня 2030» (УП-174, август 2026 г.).',
-        ],
       },
       {
         heading: 'Сколько платит юрлицо или ИП?',
@@ -261,11 +239,11 @@ const content: ServiceContentSource = {
         heading: 'Как проходит оформление?',
         body: ['Оформление начинается ещё до того, как груз покинул Китай, — тогда на границе не будет простоя.'],
         steps: [
-          { title: 'Вы присылаете список товаров', text: 'Наименование, количество, цена, материал и фото. Мы подбираем код ТН ВЭД, считаем пошлину, НДС и сбор и сравниваем три схемы.' },
-          { title: 'Выбираем схему', text: 'Для личного пользования — посылка; для магазина — контракт GSR или ваш собственный. При необходимости помогаем зарегистрировать контракт в ЕЭИСВО.' },
+          { title: 'Вы присылаете список товаров', text: 'Наименование, количество, цена, материал и фото. Мы подбираем код ТН ВЭД, считаем пошлину, НДС и сбор и сравниваем две схемы.' },
+          { title: 'Выбираем схему', text: 'Контракт GSR или ваш собственный. При необходимости помогаем зарегистрировать контракт в ЕЭИСВО.' },
           { title: 'Готовим документы', text: 'Получаем от поставщика правильный инвойс, упаковочный лист и сертификат происхождения; если нужны сертификат и СЭС, заранее отправляем образец.' },
           { title: 'Подаём декларацию', text: 'Когда груз прошёл Хоргос и прибыл на Ялламу, подаётся электронная ГТД, платежи вносятся по счёту.' },
-          { title: 'Груз выпущен', text: 'Таможня выпускает товар в свободное обращение; вы получаете ГТД (схема 3) или электронный счёт-фактуру (схема 2). Груз приходит на склад в Ташкенте.' },
+          { title: 'Груз выпущен', text: 'Таможня выпускает товар в свободное обращение; вы получаете ГТД (схема 2) или электронный счёт-фактуру (схема 1). Груз приходит на склад в Ташкенте.' },
         ],
       },
       {
@@ -274,7 +252,7 @@ const content: ServiceContentSource = {
           'Для некоторых товаров нужно разрешение, а некоторые запрещены полностью. Такие грузы мы не принимаем или работаем с ними только при наличии разрешения:',
         ],
         bullets: [
-          'Дроны — для физлиц запрещены, разрешение выдаётся только юрлицам для служебных задач',
+          'Дроны — разрешение выдаётся только юрлицам для служебных задач',
           'Рации, передатчики и многие роутеры — без разрешения Центра электромагнитной совместимости (ПКМ-801 от 22 декабря 2020 г.) ввоз невозможен',
           'Лекарства в коммерческих целях — нужны госрегистрация и разрешение Минздрава',
           'Продукты, растения и продукция животного происхождения — без СЭС, фитосанитарных и ветеринарных документов',
@@ -288,23 +266,21 @@ const content: ServiceContentSource = {
       },
     ],
     faq: [
-      { q: 'На какую сумму в месяц можно заказывать из Китая без платежей?', a: 'Через курьера — 200 $ в календарный месяц, через международную почту — 100 $, на каждое физлицо суммарно по ПИНФЛ (ПКМ-244, с 1 мая 2025 г.). Лимит действует только для личного пользования и не распространяется на товар для магазина.' },
-      { q: 'Сколько я заплачу при превышении лимита?', a: '20% с суммы превышения, но не менее 2 $/кг (с 1 января 2027 года, УП-174). В 2026 году было 30% и 3 $/кг.' },
       { q: 'Как легально ввезти товар для магазина?', a: 'Два пути: GSR ввозит по своему контракту и продаёт вам с электронным счётом-фактурой, либо вы как ИП/ООО регистрируете контракт в ЕЭИСВО, и ГТД оформляется на ваше имя. В обоих случаях платятся пошлина по ТН ВЭД и НДС 12%.' },
       { q: 'Какая пошлина на одежду и обувь?', a: 'Одежда — 20% плюс минимум за штуку (0,5–4 $), обувь — 20%, не менее 3 $/пара, детский трикотаж — 10% (ПП-3818 в редакции ПП-58/2026). Сверху добавляется НДС 12%.' },
-      { q: 'Сертификат нужен всегда?', a: 'Нет, это зависит от кода ТН ВЭД. ПКМ-554 (2 сентября 2025 г.) сократил перечень, но для электротоваров, детских товаров, косметики и продуктов сертификат или декларация нужны — и должны быть получены до выпуска груза. Товары для личного пользования освобождены.' },
+      { q: 'Сертификат нужен всегда?', a: 'Нет, это зависит от кода ТН ВЭД. ПКМ-554 (2 сентября 2025 г.) сократил перечень, но для электротоваров, детских товаров, косметики и продуктов сертификат или декларация нужны — и должны быть получены до выпуска груза.' },
       { q: 'Сколько дней занимает растаможка?', a: 'При полном пакете документов по Таможенному кодексу груз выпускается в течение 1 рабочего дня; на практике на посту Яллама уходит 2–5 дней из-за очереди и досмотра. Предварительная декларация сокращает срок и снижает сбор на 20%.' },
-      { q: 'Кто и когда платит таможенные платежи?', a: 'Платит импортёр: при посылке — вы по квитанции курьера; по контракту GSR — мы, сумма входит в цену; по вашему контракту — ваша компания до выпуска груза по ГТД. Сумму мы всегда считаем до отправки груза.' },
+      { q: 'Кто и когда платит таможенные платежи?', a: 'Платит импортёр: по контракту GSR — мы, сумма входит в цену; по вашему контракту — ваша компания до выпуска груза по ГТД. Сумму мы всегда считаем до отправки груза.' },
       { q: 'Входит ли таможня в цену сборного груза?', a: 'Да, тариф авто карго включает оформление по документам компании. Если вы импортируете по собственному контракту, пошлина и НДС считаются отдельно — узнать их заранее можно в калькуляторе или у менеджера.' },
     ],
     related: ['truck', 'transit', 'equipment'],
     guideKeys: ['customs-2026', 'prohibited-goods', 'shipping-from-china', 'glossary'],
     cta: {
       title: 'Посчитаем пошлину и НДС заранее.',
-      text: 'Пришлите наименование, количество и примерную цену товара — подберём код ТН ВЭД и сравним платежи по трём схемам.',
-      draft: 'Здравствуйте! У меня вопрос по таможенному оформлению. Товар: … Количество: … Примерная стоимость: … $. Импортёр: физлицо / GSR / моя компания.',
+      text: 'Пришлите наименование, количество и примерную цену товара — подберём код ТН ВЭД и сравним платежи по двум схемам.',
+      draft: 'Здравствуйте! У меня вопрос по таможенному оформлению. Товар: … Количество: … Примерная стоимость: … $. Импортёр: GSR / моя компания.',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-30',
   },
 
   en: {
@@ -312,49 +288,40 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Customs clearance for cargo from China to Uzbekistan — duties, VAT, documents 2026',
       description:
-        'Customs clearance in Uzbekistan for goods from China: individuals get $200 per month duty-free by courier and pay 20% on the excess; companies pay duty by HS code plus 12% VAT. Documents, customs declaration, certificates — we calculate the payments in advance.',
+        'Customs clearance in Uzbekistan for goods from China: companies and sole traders pay duty by HS code, 12% VAT and a clearance fee. Documents, customs declaration, certificates — we calculate the payments in advance.',
     },
     hero: {
       eyebrow: 'Service 08 — Customs',
       h1: 'Customs clearance for cargo from China',
       intro:
-        'Customs clearance means declaring goods from China under Uzbek law, paying duty and VAT, and releasing the cargo for free circulation. An individual receives up to $200 per month by courier without payments and pays 20% (minimum $2/kg) on anything above. A company pays duty by HS code (0–30%) plus 12% VAT. We calculate the payments before the cargo ships and clear it with a customs declaration (GTD).',
+        'Customs clearance means declaring goods from China under Uzbek law, paying duty and VAT, and releasing the cargo for free circulation. A company or sole trader pays duty by HS code (0–30%) plus 12% VAT. We calculate the payments before the cargo ships and clear it with a customs declaration (GTD).',
       facts: [
-        { label: 'Individuals, by courier', value: '$200/month' },
-        { label: 'On the excess', value: '20%' },
         { label: 'Import VAT', value: '12%' },
         { label: 'Duty, by HS code', value: '0–30%' },
+        { label: 'Clearance fee', value: '1–25 BRV' },
+        { label: 'Cargo release', value: '1 working day' },
       ],
     },
     sections: [
       {
         heading: 'Three models: who is the importer of record?',
         body: [
-          'The key question when importing from China is who faces customs as the importer of record (the declarant). It determines the payments, the paperwork and the liability. We work under all three models and tell you at the start of the conversation which one fits your case.',
+          'The key question when importing from China is who faces customs as the importer of record (the declarant). It determines the payments, the paperwork and the liability. We work under both models and tell you at the start of the conversation which one fits your case.',
         ],
         table: {
           caption: 'The three clearance models',
           head: ['Model', 'Importer of record', 'Payments', 'What you receive'],
           rows: [
-            ['1. Parcel to an individual', 'You, the recipient (by PINFL)', 'Up to $200/month — none; 20% on the excess, min $2/kg; a fee of 1.6% of BRV per kg', 'The courier operator’s receipt'],
             ['2. GSR as importer', 'GSR Logistics under its own contract', 'Duty by HS code + 12% VAT + clearance fee — built into the price', 'A domestic sale with an electronic invoice'],
             ['3. Your own contract', 'Your company or sole trader', 'Duty + 12% VAT + fee, paid in your own name', 'The full import file: GTD, contract, invoice, certificate'],
           ],
-          note: 'Rates: Cabinet Resolution PKM-244 (April 19, 2025), Presidential Decree UP-174 (August 27, 2026), PKM-55 (January 31, 2025), PP-368 (October 12, 2026). Verified January 1, 2027.',
+          note: 'Clearance fee: Cabinet Resolution PKM-55 (January 31, 2025). Verified September 8, 2026.',
         },
         callout: {
           title: 'Important',
-          text: 'Stock for a shop or marketplace cannot be imported as a personal parcel: customs treats large quantities of identical goods and repeated orders as commercial (PKM-244 criteria). Such cargo is cleared under model 2 or 3. We never use other people’s PINFL data.',
+          text: 'GSR Logistics works only with companies and sole traders. We do not carry or clear personal parcels, and we never use other people’s PINFL data.',
           tone: 'warn',
         },
-      },
-      {
-        heading: 'What are the rules for individuals?',
-        body: [
-          'Since May 1, 2025 the personal allowance for goods arriving by international courier is $200 per calendar month (PKM-244 of April 19, 2025). The allowance applies not per parcel but to all orders in the month combined, tracked by the recipient’s PINFL. For international post the allowance is $100.',
-          'Anything above the allowance is charged a single customs payment of 20%, but no less than $2 per kilogram (UP-174, from January 1, 2027). For a $250 parcel weighing 3 kg, for example, the payment is calculated on $50 and comes to $10. On top of that, every kilogram of a courier parcel carries a fee of 1.6% of the base calculation value (BRV) under PKM-55 (2% until November 1, 2026, PP-368) — the courier operator pays it and usually passes it on to the recipient.',
-          'The remaining allowance is shown in the “International courier shipments” service on my.gov.uz and in the E-Tijorat app. Until the end of 2026 the rate was 30% with a $3/kg minimum; the “New Customs 2030” decree (UP-174, August 2026) lowered both.',
-        ],
       },
       {
         heading: 'How much does a company pay?',
@@ -409,11 +376,11 @@ const content: ServiceContentSource = {
         heading: 'How does the process work?',
         body: ['Clearance starts before the cargo leaves China — that way nothing waits at the border.'],
         steps: [
-          { title: 'You send the product list', text: 'Name, quantity, price, material and photos. We pick the HS code, calculate duty, VAT and the fee, and compare the three models.' },
-          { title: 'We choose the model', text: 'Personal use — a parcel; shop stock — GSR’s contract or your own. If needed, we help register the contract in EEISVO.' },
+          { title: 'You send the product list', text: 'Name, quantity, price, material and photos. We pick the HS code, calculate duty, VAT and the fee, and compare the two models.' },
+          { title: 'We choose the model', text: 'GSR’s contract or your own. If needed, we help register the contract in EEISVO.' },
           { title: 'We prepare the documents', text: 'We obtain a correct invoice, packing list and certificate of origin from the supplier; if a certificate and SES are required, a sample is sent ahead.' },
           { title: 'The declaration is filed', text: 'Once the cargo has passed Khorgos and reached the Yallama post, the electronic GTD is filed and payments are made against the invoice.' },
-          { title: 'The cargo is released', text: 'Customs releases the goods for free circulation; you receive the GTD (model 3) or an electronic invoice (model 2). The cargo arrives at the Tashkent warehouse.' },
+          { title: 'The cargo is released', text: 'Customs releases the goods for free circulation; you receive the GTD (model 2) or an electronic invoice (model 1). The cargo arrives at the Tashkent warehouse.' },
         ],
       },
       {
@@ -422,7 +389,7 @@ const content: ServiceContentSource = {
           'Some goods need a permit and some are banned outright. We do not accept such cargo, or handle it only with the permit in hand:',
         ],
         bullets: [
-          'Drones — banned for individuals; permits are issued only to legal entities for official tasks',
+          'Drones — permits are issued only to legal entities for official tasks',
           'Radios, transmitters and many routers — no entry without a permit from the Electromagnetic Compatibility Centre (PKM-801 of December 22, 2020)',
           'Medicines for commercial purposes — state registration and a Ministry of Health permit are required',
           'Food, plants and animal products — not without SES, phytosanitary and veterinary documents',
@@ -436,23 +403,21 @@ const content: ServiceContentSource = {
       },
     ],
     faq: [
-      { q: 'How much can I order from China per month without customs payments?', a: '$200 per calendar month by courier and $100 by international post, per individual, combined across all parcels by PINFL (PKM-244, since May 1, 2025). The allowance is for personal use only and does not cover shop stock.' },
-      { q: 'How much do I pay above the allowance?', a: '20% of the excess, but no less than $2/kg (UP-174, from January 1, 2027). In 2026 it was 30% and $3/kg.' },
       { q: 'How do I import goods for my shop legally?', a: 'Two ways: GSR imports under its own contract and sells to you with an electronic invoice, or you register a contract in EEISVO as a sole trader or LLC and the GTD is issued in your name. In both cases duty by HS code and 12% VAT are paid.' },
       { q: 'What is the duty on clothing and footwear?', a: 'Clothing — 20% plus a per-piece minimum ($0.50–4); footwear — 20%, at least $3 per pair; children’s knitwear — 10% (PP-3818 as amended by PP-58/2026). VAT of 12% is added on top.' },
-      { q: 'Is a certificate always required?', a: 'No, it depends on the HS code. PKM-554 (September 2, 2025) shortened the list, but electrical goods, children’s products, cosmetics and food still need a certificate or declaration, and it must exist before release. Goods for personal use are exempt.' },
+      { q: 'Is a certificate always required?', a: 'No, it depends on the HS code. PKM-554 (September 2, 2025) shortened the list, but electrical goods, children’s products, cosmetics and food still need a certificate or declaration, and it must exist before release.' },
       { q: 'How many days does clearance take?', a: 'With a complete file the Customs Code requires release within 1 working day; in practice the Yallama post takes 2–5 days because of queues and inspection. A preliminary declaration shortens the wait and cuts the fee by 20%.' },
-      { q: 'Who pays the customs payments, and when?', a: 'The importer of record: for a parcel — you, against the courier’s receipt; under GSR’s contract — we do, and the amount is built into the price; under your own contract — your company, before release against the GTD. We always calculate the amount before the cargo ships.' },
+      { q: 'Who pays the customs payments, and when?', a: 'The importer of record: under GSR’s contract — we do, and the amount is built into the price; under your own contract — your company, before release against the GTD. We always calculate the amount before the cargo ships.' },
       { q: 'Is customs included in the consolidated-cargo price?', a: 'Yes, the truck-cargo rate includes clearance under the company’s documents. If you import under your own contract, duty and VAT are calculated separately — you can find them out in advance in the calculator or from your manager.' },
     ],
     related: ['truck', 'transit', 'equipment'],
     guideKeys: ['customs-2026', 'prohibited-goods', 'shipping-from-china', 'glossary'],
     cta: {
       title: 'We calculate duty and VAT before you ship.',
-      text: 'Send the product name, quantity and approximate price — we will classify the goods and compare the payments under the three models.',
-      draft: 'Hello! I have a question about customs clearance. Product: … Quantity: … Approximate value: $… Importer: individual / GSR / my own company.',
+      text: 'Send the product name, quantity and approximate price — we will classify the goods and compare the payments under the two models.',
+      draft: 'Hello! I have a question about customs clearance. Product: … Quantity: … Approximate value: $… Importer: GSR / my own company.',
     },
-    updated: '2026-09-08',
+    updated: '2026-12-30',
   },
 };
 

@@ -1,45 +1,28 @@
 ---
-title: "Xitoydan tovar olib kelishda bojxona toʻlovlari 2026: jismoniy shaxs va yuridik shaxs qancha toʻlaydi?"
-description: "Xitoydan kelgan yukka bojxona toʻlovi ikki yoʻl bilan hisoblanadi: jismoniy shaxs kuryer posilkasi uchun oyiga 200 $ gacha toʻlamaydi, oshgan qismiga 20% (kamida 2 $/kg); yuridik shaxs va YaTT TN VED boʻyicha boj + 12% QQS + BRVdagi yigʻim toʻlaydi. Stavkalar jadvali, ikkita misol, hujjatlar roʻyxati."
+title: "Xitoydan tovar olib kelishda bojxona toʻlovlari 2026: firma va YaTT qancha toʻlaydi?"
+description: "Xitoydan kelgan tijorat yukiga firma va YaTT TN VED kodi boʻyicha boj, 12% QQS va BRVda hisoblanadigan rasmiylashtiruv yigʻimini toʻlaydi. Stavkalar jadvali, ikkita hisoblangan misol, hujjatlar roʻyxati va lex.uz havolalari."
 lang: uz
 translationKey: customs-2026
 slug: bojxona-tolovlari-2026
 publishDate: 2026-09-08
-updatedDate: 2027-01-01
+updatedDate: 2026-12-30
 tags: [customs, truck, buying, import]
 faq:
-  - q: "Xitoydan oyiga qancha summagacha bojxona toʻlovisiz buyurtma qilsam boʻladi?"
-    a: "Jismoniy shaxs uchun xalqaro kuryer joʻnatmalari boʻyicha bir kalendar oyda 200 $ gacha, pochta orqali 100 $ gacha (VMQ-244, 2025-yil 1-maydan). Limit barcha posilkalar boʻyicha jamlab, oluvchining PINFL raqami boʻyicha hisoblanadi. Bu faqat shaxsiy foydalanish uchun — doʻkon tovariga taalluqli emas."
-  - q: "200 $ limitidan oshsa qancha toʻlayman?"
-    a: "Oshgan qismidan yagona bojxona toʻlovi — 20%, lekin kamida 2 $/kg (2027-yil 1-yanvardan, PF-174). Masalan, 250 $ lik, 3 kg posilka uchun 50 $ dan 20% = 10 $. Bundan tashqari, har bir kuryer posilkasining har kilogrammi uchun BRVning 1,6% miqdorida yigʻim olinadi (VMQ-55, PQ-368). 2026-yilda stavka 30% va kamida 3 $/kg edi."
-  - q: "Qolgan limitimni qayerdan koʻraman?"
-    a: "my.gov.uz portalidagi «Xalqaro kuryerlik joʻnatmalari toʻgʻrisida maʼlumot» xizmati yoki Bojxona qoʻmitasining «E-Tijorat» ilovasida: joriy oyda qolgan summa, har bir posilkaning qiymati, vazni va kuryer operatori koʻrinadi. Sizga tegishli boʻlmagan posilkani shu yerda rad etish mumkin."
+  - q: "Bojxona rasmiylashtiruvi yigʻimi qancha?"
+    a: "Yigʻim partiya qiymatiga qarab BRVda olinadi: 10 000 $ gacha — 1 BRV, 1 mln $ dan yuqori — 25 BRV (VMQ-55, 2025-yil 31-yanvar). 2026-yil 1-martdan dastlabki deklaratsiya topshirilsa, yigʻim 20% kamayadi (PF-250)."
+  - q: "Bojxona yukni necha kunda chiqaradi?"
+    a: "Hujjatlar toʻliq boʻlsa, Bojxona kodeksi boʻyicha 1 ish kuni ichida — boshqa idoralar kelishuvlari bundan mustasno. Sertifikat va SES xulosasi kerak boʻlsa, ular deklaratsiyadan oldin tayyor boʻlishi lozim."
   - q: "Doʻkon uchun tovarni rasmiy olib kelishda qancha toʻlanadi?"
     a: "Yuridik shaxs yoki YaTT bojxona qiymatidan TN VED kodi boʻyicha boj (kiyim 20%, telefon 5%, kompyuter 0%, mebel 15%), keyin bojxona qiymati + boj summasidan 12% QQS va rasmiylashtiruv yigʻimi (10 000 $ gacha partiya uchun 1 BRV) toʻlaydi. Kelib chiqish sertifikati boʻlmasa, boj ikki barobar oshadi."
   - q: "Xitoydan kelgan tovarga sertifikat va oʻzbekcha yorliq shartmi?"
     a: "TN VED kodiga bogʻliq. VMQ-554 (2025-yil 2-sentabr) majburiy sertifikatlash roʻyxatini qisqartirdi, lekin elektr buyumlar, bolalar tovarlari, oʻyinchoq, kosmetika va oziq-ovqat muvofiqlikni tasdiqlashni talab qiladi. Sertifikat yoki SES xulosasi kerak boʻlgan isteʼmol tovarlarida oʻzbek tilida lotin yozuvidagi yorliq boʻlishi shart (PF-140, 2024-yil 1-yanvardan)."
 sources:
-  - title: "Vazirlar Mahkamasining 244-son qarori — jismoniy shaxslar uchun boj toʻlanmaydigan olib kirish normalari (kuryer 200 $/oy, pochta 100 $)"
-    url: "https://lex.uz/docs/7484114"
-    date: "2025-04-19"
-  - title: "Prezidentning PQ-4508-son qarori — yagona bojxona toʻlovi (2026-yil oxirigacha 30%, kamida 3 $/kg)"
-    url: "https://lex.uz/docs/4585744"
-    date: "2019-11-07"
-  - title: "Prezidentning PF-174-son farmoni «Yangi bojxona 2030» — 2027-yil 1-yanvardan 20% va kamida 2 $/kg"
-    url: "https://lex.uz/docs/8444993"
-    date: "2026-08-27"
   - title: "Prezidentning PQ-3818-son qarori, 1-ilova — import boj stavkalari (PQ-58, 2026-yil 11-fevral tahririda)"
     url: "https://lex.uz/docs/3802366"
     date: "2026-02-11"
-  - title: "Gazeta.uz — VMQ-55: bojxona rasmiylashtiruv yigʻimi BRVda va kuryer posilkasi uchun har kg dan BRVning 2%"
+  - title: "Gazeta.uz — VMQ-55: bojxona rasmiylashtiruv yigʻimi BRVda"
     url: "https://www.gazeta.uz/ru/2025/02/03/customs-duties/"
     date: "2025-02-03"
-  - title: "Gazeta.uz — Bojxona qoʻmitasi: 30% toʻlov faqat limitdan oshgan qismidan olinadi"
-    url: "https://www.gazeta.uz/uz/2025/07/29/kuryerlik/"
-    date: "2025-07-29"
-  - title: "Gazeta.uz — my.gov.uz orqali kuryer joʻnatmalari va qolgan limitni tekshirish"
-    url: "https://www.gazeta.uz/uz/2025/12/30/courier-shipments/"
-    date: "2025-12-30"
   - title: "Prezidentning PF-250-son farmoni — dastlabki deklaratsiyada yigʻim −20%, 120 kungacha kechiktirish"
     url: "https://lex.uz/ru/docs/7934918"
     date: "2025-12-17"
@@ -60,45 +43,11 @@ sources:
     date: "2026-01-16"
 ---
 
-Xitoydan kelgan yuk uchun bojxona toʻlovi ikki xil hisoblanadi. Jismoniy shaxs kuryer posilkasi uchun oyiga 200 $ gacha hech narsa toʻlamaydi, oshgan qismiga 20% (kamida 2 $/kg) toʻlaydi. Yuridik shaxs va YaTT esa TN VED kodi boʻyicha boj (kiyim 20%, telefon 5%, kompyuter 0%), 12% QQS va BRVda hisoblanadigan rasmiylashtiruv yigʻimini toʻlaydi. Quyida stavkalar jadvali, ikkita hisoblangan misol va hujjatlar roʻyxati.
+Xitoydan kelgan tijorat yuki uchun firma va YaTT uch xil toʻlov toʻlaydi: TN VED kodi boʻyicha boj (kiyim 20%, telefon 5%, kompyuter 0%), 12% QQS va BRVda hisoblanadigan rasmiylashtiruv yigʻimi. Quyida stavkalar jadvali, ikkita hisoblangan misol va hujjatlar roʻyxati.
 
-## Ikki yoʻl: posilka yoki tijorat importi?
+## Qaysi yuk tijorat importi hisoblanadi?
 
-Bojxona oldida eng muhim savol — tovar kimning nomiga va qanday maqsadda kiritilayotgani. Shunga qarab qoida, toʻlov va hujjat tubdan farq qiladi.
-
-| Mezon | Jismoniy shaxs (posilka) | Yuridik shaxs yoki YaTT (import) |
-|---|---|---|
-| Maqsad | Shaxsiy foydalanish | Sotish, ishlab chiqarish, xizmat |
-| Toʻlovsiz limit | Kuryer 200 $/oy, pochta 100 $ | Yoʻq |
-| Limitdan oshsa | 20%, kamida 2 $/kg (oshgan qismidan) | — |
-| Asosiy toʻlovlar | Yagona bojxona toʻlovi + BRVning 1,6% × kg | Boj (TN VED) + QQS 12% + yigʻim BRVda |
-| Hujjat | Kuryer operatorining kvitansiyasi | GTD, shartnoma, invoys, sertifikat |
-| Kim deklaratsiya qiladi | Kuryer operatori | Import qiluvchi yoki bojxona brokeri |
-| Tovar sotish huquqi | Yoʻq | Ha, elektron hisob-faktura bilan |
-
-Doʻkon, Uzum yoki Abu Sahiy rastasi uchun keltirilgan tovar — har doim tijorat importi. Bojxona bir xil tovarning koʻpligi, bir oyda takroriy buyurtmalar, oluvchining yoshi yoki manzili nomuvofiqligi kabi belgilar boʻyicha posilkani tijorat deb topadi (VMQ-244 mezonlari) va toʻliq rasmiylashtiruvni talab qiladi.
-
-## Jismoniy shaxs: 200 $ limiti qanday ishlaydi?
-
-2025-yil 1-maydan Vazirlar Mahkamasining 244-son qarori (2025-yil 19-aprel) yangi normalarni kiritdi. Limit transport turiga qarab farq qiladi:
-
-| Kirish usuli | Toʻlovsiz limit | Davri |
-|---|---|---|
-| Xalqaro kuryer (kargo, ekspress) | 200 $ | Bir kalendar oy |
-| Xalqaro pochta | 100 $ | Bir joʻnatma |
-| Havo transporti (oʻzi bilan) | 1 000 $ | Bir kirish |
-| Temir yoʻl, daryo | 500 $ | Bir kirish |
-| Avtomobil yoʻli, piyoda | 300 $ | Bir kirish |
-
-Uchta muhim nuqta:
-
-1. **Limit jamlab hisoblanadi.** 200 $ — bitta posilka uchun emas, oy davomida sizning PINFL raqamingizga kelgan barcha posilkalar uchun, sotuvchi va kuryer soni qancha boʻlishidan qatʼi nazar.
-2. **Qolgan limitni tekshirish mumkin.** my.gov.uz portalidagi «Xalqaro kuryerlik joʻnatmalari toʻgʻrisida maʼlumot» xizmati va «E-Tijorat» ilovasida joriy oyda qolgan summa, har bir posilkaning qiymati, vazni va kuryer operatorining STIRi koʻrinadi. Sizga tegishli boʻlmagan posilkani rad etsangiz, bojxona uni chiqarmaydi. Boshqa odamning PINFL maʼlumotidan roziligisiz foydalangan kuryerlar javobgarlikka tortiladi.
-3. **Oshgan qismiga 20%.** Yagona bojxona toʻlovi (PQ-4508) boj, QQS va aksiz oʻrnini bosadi: 20%, lekin kamida 2 $/kg. Bojxona qoʻmitasining 2025-yil 29-iyuldagi tushuntirishiga koʻra, toʻlov faqat limitdan oshgan summadan olinadi.
-
-Hisoblangan misol: posilka qiymati 250 $, vazni 3 kg, oy boshida limit toʻliq. Oshgan qism — 50 $; 20% = 10 $; kilogramm boʻyicha minimum 3 × 2 = 6 $; kattasi olinadi — 10 $. Unga kuryer yigʻimi qoʻshiladi: har kg uchun BRVning 1,6% (VMQ-55; 2026-yil 1-noyabrgacha 2% edi, PQ-368), yaʼni 3 kg uchun BRVning 4,8%. Yigʻimni kuryer operatori toʻlaydi va odatda oluvchi hisobiga qoʻshadi.
-
-**2027-yilda nima oʻzgardi.** Prezidentning PF-174-son farmoni («Yangi bojxona 2030», 2026-yil 27-avgust) 2027-yil 1-yanvardan yagona toʻlovni 20% ga, minimumni 2 $/kg ga tushirdi. 2026-yilda 30% va 3 $/kg edi.
+Doʻkon, Uzum yoki Abu Sahiy rastasi uchun keltirilgan tovar — har doim tijorat importi. Ishlab chiqarish uchun xomashyo va uskuna ham shunday. Import qiluvchi firma yoki YaTT boʻladi, yuk GTD, shartnoma, invoys va sertifikat bilan rasmiylashtiriladi, tovar esa elektron hisob-faktura bilan sotiladi. GSR Logistics faqat yuridik shaxslar va YaTT bilan ishlaydi.
 
 ## Yuridik shaxs va YaTT: boj, QQS va yigʻim qanday hisoblanadi?
 
@@ -165,7 +114,7 @@ Tovar narxi 1 200 $, Ivudan chegaragacha tashish 300 $ — bojxona qiymati 1 500
 | Rasmiylashtiruv yigʻimi | 10 000 $ gacha partiya | 1 BRV |
 | **Jami bojxona toʻlovlari** | | **516 $ + 1 BRV** |
 
-Sertifikatsiz boj 600 $ boʻlardi, QQS esa 252 $ — jami 852 $. Bunday partiya jismoniy shaxs posilkasi sifatida oʻtmaydi: 400 dona bir xil tovar bojxona mezonlari boʻyicha tijorat yuki.
+Sertifikatsiz boj 600 $ boʻlardi, QQS esa 252 $ — jami 852 $.
 
 ### 50 ta smartfon
 
@@ -178,7 +127,7 @@ Tovar narxi 150 $ dan, jami 7 500 $, tashish 100 $ — bojxona qiymati 7 600 $.
 | Rasmiylashtiruv yigʻimi | 10 000 $ gacha partiya | 1 BRV |
 | **Jami bojxona toʻlovlari** | | **1 338 $ + 1 BRV** |
 
-Qoʻshimcha: har bir telefon UzIMEI bazasida roʻyxatdan oʻtadi, partiya uchun muvofiqlik deklaratsiyasi kerak. Jismoniy shaxsga chegarada 2 dona telefon normasi bor — 50 ta telefon faqat tijorat importi.
+Qoʻshimcha: har bir telefon UzIMEI bazasida roʻyxatdan oʻtadi, partiya uchun muvofiqlik deklaratsiyasi kerak.
 
 ## Qaysi hujjatlar kerak?
 
@@ -199,17 +148,16 @@ Oldindan toʻlov majburiy emas — shartlar shartnomada kelishiladi. Lekin toʻl
 
 VMQ-554 (2025-yil 2-sentabr) majburiy sertifikatlash roʻyxatini qisqartirdi va koʻp guruhlarni muvofiqlik deklaratsiyasiga oʻtkazdi. Elektr buyumlar, bolalar tovarlari va oʻyinchoq, kosmetika, oziq-ovqat hali ham muvofiqlikni tasdiqlashni talab qiladi — aniq roʻyxatni TN VED kodi boʻyicha Oʻzstandart bilan tekshiramiz. Oziq-ovqat, kosmetika, bolalar tovarlari, polimer va kimyoviy mahsulotga SES xulosasi kerak — u deklaratsiyadan oldin onlayn olinadi.
 
-Sertifikat yoki SES kerak boʻlgan isteʼmol tovarlarida yorliq oʻzbek tilida, lotin yozuvida boʻlishi shart (PF-140, 2023-yil 15-avgust, 2024-yil 1-yanvardan amalda); yorliqda import qiluvchining nomi va manzili koʻrsatiladi. Shaxsiy foydalanish uchun tovar va isteʼmol qadogʻisiz tovar bundan mustasno.
+Sertifikat yoki SES kerak boʻlgan isteʼmol tovarlarida yorliq oʻzbek tilida, lotin yozuvida boʻlishi shart (PF-140, 2023-yil 15-avgust, 2024-yil 1-yanvardan amalda); yorliqda import qiluvchining nomi va manzili koʻrsatiladi. Isteʼmol qadogʻisiz tovar bundan mustasno.
 
 ## GSR Logistics nima qiladi?
 
 Biz yuk tashish, konsolidatsiya va bojxona rasmiylashtiruvi xizmatlarini koʻrsatamiz va suhbat boshidayoq import qiluvchi kim boʻlishini aniqlaymiz:
 
-- **Shaxsiy posilka** — kuryer operatori orqali sizning nomingizga; 200 $ limiti va oshgan qismiga 20% hisobini oldindan aytamiz. Boshqa odamlarning PINFL maʼlumotlari bilan ishlamaymiz.
 - **GSR import qiluvchi** — oʻz shartnomamiz bilan rasmiylashtiramiz, boj, QQS va yigʻim narxga kiradi, siz elektron hisob-faktura bilan ichki sotuv olasiz.
 - **Sizning shartnomangiz** — biz ekspeditor va broker: TN VED kodini tanlaymiz, hujjat paketini yetkazib beruvchi bilan xitoy tilida tayyorlaymiz, EEISVOda roʻyxatdan oʻtishga yordam beramiz, GTD sizning nomingizga chiqadi.
 
-Har uchala holatda ham boj va QQS qonun boʻyicha toʻlanadi — biz uni yuk joʻnatilishidan oldin hisoblab beramiz. Batafsil: [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/), [1688 orqali buyurtma berish](/qollanma/1688-orqali-buyurtma-berish/) va [Xitoydan yuk olib kelish](/qollanma/xitoydan-yuk-olib-kelish/).
+Ikkala holatda ham boj va QQS qonun boʻyicha toʻlanadi — biz uni yuk joʻnatilishidan oldin hisoblab beramiz. Batafsil: [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/), [1688 orqali buyurtma berish](/qollanma/1688-orqali-buyurtma-berish/) va [Xitoydan yuk olib kelish](/qollanma/xitoydan-yuk-olib-kelish/).
 
 > **Menejer maslahati.** Tovar roʻyxatini yuborishdan oldin har bir pozitsiyaning materiali va foto surati boʻlsin: TN VED kodi aynan shu maʼlumotga qarab tanlanadi, «trikotaj» va «toʻqima» futbolka har xil kodga tushadi. Va yetkazib beruvchidan kelib chiqish sertifikatini oldindan soʻrang — u bojni ikki barobar tejaydi.
 
