@@ -150,7 +150,7 @@ Oʻz yukingiz uchun raqamni [Kalkulyator](/kalkulyator/) shu qoidalar boʻyicha 
 Bojxona rasmiylashtiruvi — hujjatlar, TN VED kodi, GTD — bizning ishimiz va u narxga kiradi. Boj va QQS esa davlatga toʻlanadi va tovar kodiga bogʻliq, shuning uchun ular kargo tarifiga kirmaydi; biz ularni soʻrov bosqichida hisoblab beramiz.
 
 - **Yuridik shaxs yoki YaTT:** boj 0–30% (kiyim 20%, telefon 5%, mebel 15%, kompyuter 0%), QQS 12% (bojxona qiymati + boj), bojxona yigʻimi 10 000 $ gacha yuk uchun 1 BRV. Masalan, 5 000 $ lik kiyim partiyasi: boj 1 000 $, QQS (5 000 + 1 000) × 12% = 720 $ — jami taxminan 1 720 $ + 1 BRV.
-- **Jismoniy shaxs:** 2025-yil 1-maydan kuryer joʻnatmalari uchun oyiga 200 $ limit, oshgan qismiga 30%, kamida 3 $/kg (Vazirlar Mahkamasining 244-son qarori). Har bir joʻnatma uchun 1 kg ga BRVning 2% miqdorida bojxona yigʻimi ham bor (55-son qaror, 2025-yil 4-maydan). Gazeta.uz 2026-yil 2-sentabrda yozganidek, 2027-yil 1-yanvardan stavka 20% va 2 $/kg boʻladi.
+- **Jismoniy shaxs:** 2025-yil 1-maydan kuryer joʻnatmalari uchun oyiga 200 $ limit, oshgan qismiga 2027-yil 1-yanvardan 20%, kamida 2 $/kg (Vazirlar Mahkamasining 244-son qarori, PF-174). Har bir joʻnatma uchun 1 kg ga BRVning 1,6% miqdorida bojxona yigʻimi ham bor (55-son qaror; 2026-yil 1-noyabrgacha 2% edi, PQ-368).
 
 Doʻkon yoki marketpleys uchun tovar — tijorat yuki; uni boj toʻlamasdan olib kelish mumkin emas, va biz bunday vaʼda bermaymiz. Batafsil: [Bojxona rasmiylashtiruvi](/xizmatlar/bojxona/).
 

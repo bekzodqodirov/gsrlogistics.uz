@@ -3,8 +3,9 @@ import type { ServiceContentSource } from './types';
 /**
  * Bojxona rasmiylashtiruvi — long-form page content.
  * Legal facts verified 2026-09-08 (research wf/12): VMQ-244 (19.04.2025, in force 1 May 2025) — individuals
- * 200 $/month via courier per PINFL; PQ-4508 (07.11.2019) — 30% of the excess, min 3 $/kg; PF-174 (2026) —
- * 20% / 2 $/kg planned from 2027-01-01; VMQ-55 (31.01.2025) — clearance fee in BRV + 2% BRV/kg courier fee;
+ * 200 $/month via courier per PINFL; PQ-4508 (07.11.2019) as amended by PF-174 (27.08.2026) —
+ * 20% of the excess, min 2 $/kg from 2027-01-01 (30% / 3 $/kg before); VMQ-55 (31.01.2025) — clearance fee in BRV + courier fee
+ * per kg: 2% BRV, cut by 20% from 2026-11-01 by PQ-368 (12.10.2026), so 1.6%;
  * PQ-3818 (29.06.2018) Annex 1 as amended by PQ-58 (11.02.2026) — duty rates; VAT 12%; PF-140 (15.08.2023) —
  * Uzbek Latin-script labelling from 2024-01-01; VMQ-554 (02.09.2025) — certification list; VMQ-283 (14.05.2020) —
  * 180-day rule; PF-250 (17.12.2025) — preliminary declaration −20% fee. Never print "bojsiz" / "hujjatsiz".
@@ -15,16 +16,16 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Xitoydan yuk uchun bojxona rasmiylashtiruvi — boj, QQS, hujjatlar 2026',
       description:
-        'Xitoydan olib kelingan yuk uchun bojxona rasmiylashtiruvi: jismoniy shaxslar uchun oyiga 200 $ limit va undan oshgan qismiga 30%, yuridik shaxslar uchun TN VED boʻyicha boj va 12% QQS. Hujjatlar, GTD, sertifikat — oldindan hisoblab beramiz.',
+        'Xitoydan olib kelingan yuk uchun bojxona rasmiylashtiruvi: jismoniy shaxslar uchun oyiga 200 $ limit va undan oshgan qismiga 20%, yuridik shaxslar uchun TN VED boʻyicha boj va 12% QQS. Hujjatlar, GTD, sertifikat — oldindan hisoblab beramiz.',
     },
     hero: {
       eyebrow: 'Xizmat 08 — Bojxona',
       h1: 'Xitoydan yuk uchun bojxona rasmiylashtiruvi',
       intro:
-        'Bojxona rasmiylashtiruvi — bu Xitoydan kelgan yukni Oʻzbekiston qonunlari boʻyicha deklaratsiya qilib, boj va QQSni toʻlab, erkin muomalaga chiqarish. Jismoniy shaxs kuryer orqali oyiga 200 $ gacha tovarni toʻlovsiz oladi, undan oshgan qismiga 30% (kamida 3 $/kg) toʻlaydi. Yuridik shaxs uchun boj TN VED kodi boʻyicha (0–30%) va 12% QQS hisoblanadi. Biz toʻlovlarni yuk joʻnatilishidan oldin hisoblab beramiz va GTD bilan rasmiylashtiramiz.',
+        'Bojxona rasmiylashtiruvi — bu Xitoydan kelgan yukni Oʻzbekiston qonunlari boʻyicha deklaratsiya qilib, boj va QQSni toʻlab, erkin muomalaga chiqarish. Jismoniy shaxs kuryer orqali oyiga 200 $ gacha tovarni toʻlovsiz oladi, undan oshgan qismiga 20% (kamida 2 $/kg) toʻlaydi. Yuridik shaxs uchun boj TN VED kodi boʻyicha (0–30%) va 12% QQS hisoblanadi. Biz toʻlovlarni yuk joʻnatilishidan oldin hisoblab beramiz va GTD bilan rasmiylashtiramiz.',
       facts: [
         { label: 'Jismoniy shaxs, kuryer orqali', value: '200 $/oy' },
-        { label: 'Limitdan oshgan qismiga', value: '30%' },
+        { label: 'Limitdan oshgan qismiga', value: '20%' },
         { label: 'Import QQS', value: '12%' },
         { label: 'Boj, TN VED boʻyicha', value: '0–30%' },
       ],
@@ -39,11 +40,11 @@ const content: ServiceContentSource = {
           caption: 'Rasmiylashtiruvning uch modeli',
           head: ['Model', 'Import qiluvchi', 'Toʻlovlar', 'Sizga qoladigan hujjat'],
           rows: [
-            ['1. Jismoniy shaxsga posilka', 'Siz — oluvchi (PINFL boʻyicha)', 'Oyiga 200 $ gacha — 0; oshgan qismiga 30%, kamida 3 $/kg; har kg uchun BRVning 2% yigʻimi', 'Kuryer operatorining kvitansiyasi'],
+            ['1. Jismoniy shaxsga posilka', 'Siz — oluvchi (PINFL boʻyicha)', 'Oyiga 200 $ gacha — 0; oshgan qismiga 20%, kamida 2 $/kg; har kg uchun BRVning 1,6% yigʻimi', 'Kuryer operatorining kvitansiyasi'],
             ['2. GSR import qiluvchi', 'GSR Logistics — oʻz shartnomasi bilan', 'Boj TN VED boʻyicha + 12% QQS + rasmiylashtiruv yigʻimi — narxga kiritiladi', 'Ichki sotuv: elektron hisob-faktura'],
             ['3. Sizning shartnomangiz', 'Sizning firmangiz yoki YaTT', 'Boj + 12% QQS + yigʻim — oʻz nomingizdan toʻlaysiz', 'Toʻliq import paketi: GTD, kontrakt, invoys, sertifikat'],
           ],
-          note: 'Stavkalar: VMQ-244 (2025-yil 19-aprel), PQ-4508 (2019-yil 7-noyabr), VMQ-55 (2025-yil 31-yanvar). Tekshirilgan sana: 2026-yil 8-sentabr.',
+          note: 'Stavkalar: VMQ-244 (2025-yil 19-aprel), PF-174 (2026-yil 27-avgust), VMQ-55 (2025-yil 31-yanvar), PQ-368 (2026-yil 12-oktabr). Tekshirilgan sana: 2027-yil 1-yanvar.',
         },
         callout: {
           title: 'Muhim',
@@ -55,8 +56,8 @@ const content: ServiceContentSource = {
         heading: 'Jismoniy shaxs uchun qoidalar qanday?',
         body: [
           '2025-yil 1-maydan boshlab xalqaro kuryer orqali keladigan tovarlar uchun shaxsiy limit — kalendar oyiga 200 $ (VMQ-244, 2025-yil 19-aprel). Limit har bir posilkaga emas, oy davomidagi barcha buyurtmalarga jamlab, oluvchining PINFL raqami boʻyicha hisoblanadi. Xalqaro pochta orqali limit — 100 $.',
-          'Limitdan oshgan qismiga yagona bojxona toʻlovi — 30%, lekin har kilogramm uchun kamida 3 $ (PQ-4508). Masalan, 250 $ lik posilka uchun toʻlov 50 $ dan, yaʼni 15 $ boʻladi. Bundan tashqari, har bir kuryer posilkasining har kilogrammi uchun BRVning 2% miqdorida yigʻim olinadi (VMQ-55, 2025-yil 4-maydan) — uni kuryer operatori toʻlaydi va odatda oluvchiga qoʻshib qoʻyadi.',
-          'Qolgan limitni my.gov.uz portalidagi «Xalqaro kuryerlik joʻnatmalari» xizmati yoki E-Tijorat ilovasida koʻrish mumkin. Rejalashtirilgan oʻzgarish: «Yangi bojxona 2030» farmoniga (PF-174, 2026-yil avgust) koʻra 2027-yil 1-yanvardan stavka 20%, minimal summa 2 $/kg boʻladi — bu hozircha amalda emas.',
+          'Limitdan oshgan qismiga yagona bojxona toʻlovi — 20%, lekin har kilogramm uchun kamida 2 $ (2027-yil 1-yanvardan, PF-174). Masalan, 250 $ lik, 3 kg posilka uchun toʻlov 50 $ dan, yaʼni 10 $ boʻladi. Bundan tashqari, har bir kuryer posilkasining har kilogrammi uchun BRVning 1,6% miqdorida yigʻim olinadi (VMQ-55; 2026-yil 1-noyabrgacha 2% edi, PQ-368) — uni kuryer operatori toʻlaydi va odatda oluvchiga qoʻshib qoʻyadi.',
+          'Qolgan limitni my.gov.uz portalidagi «Xalqaro kuryerlik joʻnatmalari» xizmati yoki E-Tijorat ilovasida koʻrish mumkin. 2026-yil oxirigacha stavka 30%, minimal summa 3 $/kg edi: uni «Yangi bojxona 2030» farmoni (PF-174, 2026-yil avgust) pasaytirdi.',
         ],
       },
       {
@@ -140,7 +141,7 @@ const content: ServiceContentSource = {
     ],
     faq: [
       { q: 'Xitoydan oyiga qancha summagacha toʻlovsiz buyurtma qilsam boʻladi?', a: 'Kuryer orqali kalendar oyiga 200 $, xalqaro pochta orqali 100 $ — har bir jismoniy shaxs uchun, PINFL boʻyicha jamlab (VMQ-244, 2025-yil 1-maydan). Bu limit faqat shaxsiy foydalanish uchun; doʻkon tovariga amal qilmaydi.' },
-      { q: 'Limitdan oshsa qancha toʻlayman?', a: 'Oshgan qismidan 30%, lekin kamida 3 $/kg (PQ-4508). 2027-yil 1-yanvardan 20% va 2 $/kg boʻlishi rejalashtirilgan (PF-174) — hozircha eski stavka amalda.' },
+      { q: 'Limitdan oshsa qancha toʻlayman?', a: 'Oshgan qismidan 20%, lekin kamida 2 $/kg (2027-yil 1-yanvardan, PF-174). 2026-yilda 30% va 3 $/kg edi.' },
       { q: 'Doʻkonim uchun tovarni qanday rasmiy olib kelaman?', a: 'Ikki yoʻl bor: GSR oʻz shartnomasi bilan import qiladi va sizga elektron hisob-faktura bilan sotadi, yoki siz YaTT/MChJ sifatida EEISVOda shartnoma roʻyxatdan oʻtkazasiz va GTD sizning nomingizga chiqadi. Ikkala holatda boj TN VED boʻyicha va 12% QQS toʻlanadi.' },
       { q: 'Kiyim va poyabzalga boj necha foiz?', a: 'Kiyim — 20% va dona uchun minimal summa (0,5–4 $), poyabzal — 20%, kamida 3 $/juft, bolalar trikotaji — 10% (PQ-3818, PQ-58/2026 tahririda). Ustiga 12% QQS qoʻshiladi.' },
       { q: 'Sertifikat har doim kerakmi?', a: 'Yoʻq, TN VED kodiga bogʻliq. VMQ-554 (2025-yil 2-sentabr) roʻyxatni qisqartirdi, lekin elektr buyumlar, bolalar tovarlari, kosmetika va oziq-ovqat uchun sertifikat yoki deklaratsiya kerak — u yuk chiqarilishidan oldin boʻlishi shart. Shaxsiy foydalanish tovarlariga talab qilinmaydi.' },
@@ -163,16 +164,16 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Таможенное оформление грузов из Китая — пошлины, НДС, документы 2026',
       description:
-        'Растаможка груза из Китая в Узбекистане: для физлиц лимит 200 $ в месяц и 30% с превышения, для юрлиц пошлина по ТН ВЭД и НДС 12%. Документы, ГТД, сертификаты — считаем платежи заранее.',
+        'Растаможка груза из Китая в Узбекистане: для физлиц лимит 200 $ в месяц и 20% с превышения, для юрлиц пошлина по ТН ВЭД и НДС 12%. Документы, ГТД, сертификаты — считаем платежи заранее.',
     },
     hero: {
       eyebrow: 'Услуга 08 — Таможня',
       h1: 'Таможенное оформление грузов из Китая',
       intro:
-        'Таможенное оформление — это декларирование груза из Китая по законам Узбекистана, уплата пошлины и НДС и выпуск товара в свободное обращение. Физическое лицо получает через курьера до 200 $ в месяц без платежей, с превышения платит 30% (минимум 3 $/кг). Для юридического лица пошлина считается по коду ТН ВЭД (0–30%) плюс НДС 12%. Мы рассчитываем платежи до отправки груза и оформляем его с ГТД.',
+        'Таможенное оформление — это декларирование груза из Китая по законам Узбекистана, уплата пошлины и НДС и выпуск товара в свободное обращение. Физическое лицо получает через курьера до 200 $ в месяц без платежей, с превышения платит 20% (минимум 2 $/кг). Для юридического лица пошлина считается по коду ТН ВЭД (0–30%) плюс НДС 12%. Мы рассчитываем платежи до отправки груза и оформляем его с ГТД.',
       facts: [
         { label: 'Физлицо, через курьера', value: '200 $/мес' },
-        { label: 'С превышения лимита', value: '30%' },
+        { label: 'С превышения лимита', value: '20%' },
         { label: 'НДС при импорте', value: '12%' },
         { label: 'Пошлина по ТН ВЭД', value: '0–30%' },
       ],
@@ -187,11 +188,11 @@ const content: ServiceContentSource = {
           caption: 'Три модели оформления',
           head: ['Модель', 'Импортёр', 'Платежи', 'Документ на руках'],
           rows: [
-            ['1. Посылка физлицу', 'Вы — получатель (по ПИНФЛ)', 'До 200 $ в месяц — 0; с превышения 30%, минимум 3 $/кг; сбор 2% БРВ за каждый кг', 'Квитанция курьерского оператора'],
+            ['1. Посылка физлицу', 'Вы — получатель (по ПИНФЛ)', 'До 200 $ в месяц — 0; с превышения 20%, минимум 2 $/кг; сбор 1,6% БРВ за каждый кг', 'Квитанция курьерского оператора'],
             ['2. GSR — импортёр', 'GSR Logistics по своему контракту', 'Пошлина по ТН ВЭД + НДС 12% + сбор за оформление — входят в цену', 'Внутренняя продажа: электронный счёт-фактура'],
             ['3. Ваш контракт', 'Ваша компания или ИП', 'Пошлина + НДС 12% + сбор — платите от своего имени', 'Полный импортный пакет: ГТД, контракт, инвойс, сертификат'],
           ],
-          note: 'Ставки: ПКМ-244 (19 апреля 2025 г.), ПП-4508 (7 ноября 2019 г.), ПКМ-55 (31 января 2025 г.). Дата проверки: 8 сентября 2026 г.',
+          note: 'Ставки: ПКМ-244 (19 апреля 2025 г.), УП-174 (27 августа 2026 г.), ПКМ-55 (31 января 2025 г.), ПП-368 (12 октября 2026 г.). Дата проверки: 1 января 2027 г.',
         },
         callout: {
           title: 'Важно',
@@ -203,8 +204,8 @@ const content: ServiceContentSource = {
         heading: 'Какие правила действуют для физлиц?',
         body: [
           'С 1 мая 2025 года личный лимит для товаров, поступающих через международного курьера, — 200 $ в календарный месяц (ПКМ-244 от 19 апреля 2025 г.). Лимит считается не на каждую посылку, а суммарно на все заказы за месяц по ПИНФЛ получателя. Для международной почты лимит — 100 $.',
-          'С превышения взимается единый таможенный платёж — 30%, но не менее 3 $ за килограмм (ПП-4508). Например, за посылку стоимостью 250 $ платёж считается с 50 $ и составит 15 $. Кроме того, с каждого килограмма курьерской посылки удерживается сбор 2% от БРВ (ПКМ-55, с 4 мая 2025 г.) — его платит курьерский оператор и, как правило, включает в счёт получателю.',
-          'Остаток лимита виден в сервисе «Международные курьерские отправления» на my.gov.uz и в приложении E-Tijorat. Планируемое изменение: по указу «Новая таможня 2030» (УП-174, август 2026 г.) с 1 января 2027 года ставка снизится до 20%, минимум — до 2 $/кг. Пока действует прежняя ставка.',
+          'С превышения взимается единый таможенный платёж — 20%, но не менее 2 $ за килограмм (с 1 января 2027 г., УП-174). Например, за посылку стоимостью 250 $ весом 3 кг платёж считается с 50 $ и составит 10 $. Кроме того, с каждого килограмма курьерской посылки удерживается сбор 1,6% от БРВ (ПКМ-55; до 1 ноября 2026 г. было 2%, ПП-368) — его платит курьерский оператор и, как правило, включает в счёт получателю.',
+          'Остаток лимита виден в сервисе «Международные курьерские отправления» на my.gov.uz и в приложении E-Tijorat. До конца 2026 года ставка была 30%, минимум — 3 $/кг: их снизил указ «Новая таможня 2030» (УП-174, август 2026 г.).',
         ],
       },
       {
@@ -288,7 +289,7 @@ const content: ServiceContentSource = {
     ],
     faq: [
       { q: 'На какую сумму в месяц можно заказывать из Китая без платежей?', a: 'Через курьера — 200 $ в календарный месяц, через международную почту — 100 $, на каждое физлицо суммарно по ПИНФЛ (ПКМ-244, с 1 мая 2025 г.). Лимит действует только для личного пользования и не распространяется на товар для магазина.' },
-      { q: 'Сколько я заплачу при превышении лимита?', a: '30% с суммы превышения, но не менее 3 $/кг (ПП-4508). С 1 января 2027 года планируется 20% и 2 $/кг (УП-174) — пока действует прежняя ставка.' },
+      { q: 'Сколько я заплачу при превышении лимита?', a: '20% с суммы превышения, но не менее 2 $/кг (с 1 января 2027 года, УП-174). В 2026 году было 30% и 3 $/кг.' },
       { q: 'Как легально ввезти товар для магазина?', a: 'Два пути: GSR ввозит по своему контракту и продаёт вам с электронным счётом-фактурой, либо вы как ИП/ООО регистрируете контракт в ЕЭИСВО, и ГТД оформляется на ваше имя. В обоих случаях платятся пошлина по ТН ВЭД и НДС 12%.' },
       { q: 'Какая пошлина на одежду и обувь?', a: 'Одежда — 20% плюс минимум за штуку (0,5–4 $), обувь — 20%, не менее 3 $/пара, детский трикотаж — 10% (ПП-3818 в редакции ПП-58/2026). Сверху добавляется НДС 12%.' },
       { q: 'Сертификат нужен всегда?', a: 'Нет, это зависит от кода ТН ВЭД. ПКМ-554 (2 сентября 2025 г.) сократил перечень, но для электротоваров, детских товаров, косметики и продуктов сертификат или декларация нужны — и должны быть получены до выпуска груза. Товары для личного пользования освобождены.' },
@@ -311,16 +312,16 @@ const content: ServiceContentSource = {
     seo: {
       title: 'Customs clearance for cargo from China to Uzbekistan — duties, VAT, documents 2026',
       description:
-        'Customs clearance in Uzbekistan for goods from China: individuals get $200 per month duty-free by courier and pay 30% on the excess; companies pay duty by HS code plus 12% VAT. Documents, customs declaration, certificates — we calculate the payments in advance.',
+        'Customs clearance in Uzbekistan for goods from China: individuals get $200 per month duty-free by courier and pay 20% on the excess; companies pay duty by HS code plus 12% VAT. Documents, customs declaration, certificates — we calculate the payments in advance.',
     },
     hero: {
       eyebrow: 'Service 08 — Customs',
       h1: 'Customs clearance for cargo from China',
       intro:
-        'Customs clearance means declaring goods from China under Uzbek law, paying duty and VAT, and releasing the cargo for free circulation. An individual receives up to $200 per month by courier without payments and pays 30% (minimum $3/kg) on anything above. A company pays duty by HS code (0–30%) plus 12% VAT. We calculate the payments before the cargo ships and clear it with a customs declaration (GTD).',
+        'Customs clearance means declaring goods from China under Uzbek law, paying duty and VAT, and releasing the cargo for free circulation. An individual receives up to $200 per month by courier without payments and pays 20% (minimum $2/kg) on anything above. A company pays duty by HS code (0–30%) plus 12% VAT. We calculate the payments before the cargo ships and clear it with a customs declaration (GTD).',
       facts: [
         { label: 'Individuals, by courier', value: '$200/month' },
-        { label: 'On the excess', value: '30%' },
+        { label: 'On the excess', value: '20%' },
         { label: 'Import VAT', value: '12%' },
         { label: 'Duty, by HS code', value: '0–30%' },
       ],
@@ -335,11 +336,11 @@ const content: ServiceContentSource = {
           caption: 'The three clearance models',
           head: ['Model', 'Importer of record', 'Payments', 'What you receive'],
           rows: [
-            ['1. Parcel to an individual', 'You, the recipient (by PINFL)', 'Up to $200/month — none; 30% on the excess, min $3/kg; a fee of 2% of BRV per kg', 'The courier operator’s receipt'],
+            ['1. Parcel to an individual', 'You, the recipient (by PINFL)', 'Up to $200/month — none; 20% on the excess, min $2/kg; a fee of 1.6% of BRV per kg', 'The courier operator’s receipt'],
             ['2. GSR as importer', 'GSR Logistics under its own contract', 'Duty by HS code + 12% VAT + clearance fee — built into the price', 'A domestic sale with an electronic invoice'],
             ['3. Your own contract', 'Your company or sole trader', 'Duty + 12% VAT + fee, paid in your own name', 'The full import file: GTD, contract, invoice, certificate'],
           ],
-          note: 'Rates: Cabinet Resolution PKM-244 (April 19, 2025), Presidential Resolution PP-4508 (November 7, 2019), PKM-55 (January 31, 2025). Verified September 8, 2026.',
+          note: 'Rates: Cabinet Resolution PKM-244 (April 19, 2025), Presidential Decree UP-174 (August 27, 2026), PKM-55 (January 31, 2025), PP-368 (October 12, 2026). Verified January 1, 2027.',
         },
         callout: {
           title: 'Important',
@@ -351,8 +352,8 @@ const content: ServiceContentSource = {
         heading: 'What are the rules for individuals?',
         body: [
           'Since May 1, 2025 the personal allowance for goods arriving by international courier is $200 per calendar month (PKM-244 of April 19, 2025). The allowance applies not per parcel but to all orders in the month combined, tracked by the recipient’s PINFL. For international post the allowance is $100.',
-          'Anything above the allowance is charged a single customs payment of 30%, but no less than $3 per kilogram (PP-4508). For a $250 parcel, for example, the payment is calculated on $50 and comes to $15. On top of that, every kilogram of a courier parcel carries a fee of 2% of the base calculation value (BRV) under PKM-55, in force since May 4, 2025 — the courier operator pays it and usually passes it on to the recipient.',
-          'The remaining allowance is shown in the “International courier shipments” service on my.gov.uz and in the E-Tijorat app. A planned change: under the “New Customs 2030” decree (UP-174, August 2026), from January 1, 2027 the rate drops to 20% and the minimum to $2/kg. Until then the current rate applies.',
+          'Anything above the allowance is charged a single customs payment of 20%, but no less than $2 per kilogram (UP-174, from January 1, 2027). For a $250 parcel weighing 3 kg, for example, the payment is calculated on $50 and comes to $10. On top of that, every kilogram of a courier parcel carries a fee of 1.6% of the base calculation value (BRV) under PKM-55 (2% until November 1, 2026, PP-368) — the courier operator pays it and usually passes it on to the recipient.',
+          'The remaining allowance is shown in the “International courier shipments” service on my.gov.uz and in the E-Tijorat app. Until the end of 2026 the rate was 30% with a $3/kg minimum; the “New Customs 2030” decree (UP-174, August 2026) lowered both.',
         ],
       },
       {
@@ -436,7 +437,7 @@ const content: ServiceContentSource = {
     ],
     faq: [
       { q: 'How much can I order from China per month without customs payments?', a: '$200 per calendar month by courier and $100 by international post, per individual, combined across all parcels by PINFL (PKM-244, since May 1, 2025). The allowance is for personal use only and does not cover shop stock.' },
-      { q: 'How much do I pay above the allowance?', a: '30% of the excess, but no less than $3/kg (PP-4508). From January 1, 2027 the rate is planned to fall to 20% and $2/kg (UP-174) — until then the current rate applies.' },
+      { q: 'How much do I pay above the allowance?', a: '20% of the excess, but no less than $2/kg (UP-174, from January 1, 2027). In 2026 it was 30% and $3/kg.' },
       { q: 'How do I import goods for my shop legally?', a: 'Two ways: GSR imports under its own contract and sells to you with an electronic invoice, or you register a contract in EEISVO as a sole trader or LLC and the GTD is issued in your name. In both cases duty by HS code and 12% VAT are paid.' },
       { q: 'What is the duty on clothing and footwear?', a: 'Clothing — 20% plus a per-piece minimum ($0.50–4); footwear — 20%, at least $3 per pair; children’s knitwear — 10% (PP-3818 as amended by PP-58/2026). VAT of 12% is added on top.' },
       { q: 'Is a certificate always required?', a: 'No, it depends on the HS code. PKM-554 (September 2, 2025) shortened the list, but electrical goods, children’s products, cosmetics and food still need a certificate or declaration, and it must exist before release. Goods for personal use are exempt.' },

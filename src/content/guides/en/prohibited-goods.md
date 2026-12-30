@@ -112,7 +112,7 @@ The Uzbek-language labelling requirement came into force on January 1, 2024 unde
 
 Even when a lot is not commercial, allowances apply to individuals (Cabinet Resolution 244, from May 1, 2025):
 
-- International courier shipments — up to $200 per month duty-free, all orders summed per PINFL; on the excess 30% (minimum $3/kg), from January 1, 2027 — 20% (minimum $2/kg).
+- International courier shipments — up to $200 per month duty-free, all orders summed per PINFL; on the excess 20% (minimum $2/kg, from January 1, 2027).
 - Household appliances (fridge, air conditioner, washing machine, TV, laptop, tablet, phone) — 1 unit per month; phones — 2 units, red-channel declaration and IMEI registration.
 - Medicines — up to 10 items, 5 packs each; quantity caps on supplements, tobacco and perfume since July 20, 2025.
 - Large quantities of the same item or repeated orders — customs treats them as a commercial lot and requires full clearance.

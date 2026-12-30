@@ -110,7 +110,7 @@ Qoʻshilgan qiymat soligʻi — importda 12%, bojxona qiymati + boj ustidan hiso
 Rasmiylashtiruv uchun davlat yigʻimi, BRV (bazaviy hisoblash miqdori) ga bogʻlangan: 10 000 $ gacha yuk uchun 1 BRV.
 
 ### Yagona bojxona toʻlovi
-Jismoniy shaxs limitidan oshgan qismga olinadigan toʻlov: 2026-yilda 30% (kamida 3 $/kg); 2027-yil 1-yanvardan 20% (kamida 2 $/kg) rejalashtirilgan.
+Jismoniy shaxs limitidan oshgan qismga olinadigan toʻlov: 2027-yil 1-yanvardan 20% (kamida 2 $/kg); 2026-yilda 30% (kamida 3 $/kg) edi.
 
 ### Jismoniy shaxs limiti
 Kuryer orqali oyiga 200 $ gacha (pochta orqali 100 $) shaxsiy foydalanish uchun bojsiz — bir kishining PINFL boʻyicha barcha buyurtmalar qoʻshib hisoblanadi.

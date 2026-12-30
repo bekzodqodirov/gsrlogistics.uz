@@ -110,7 +110,7 @@ Value-added tax — 12% on import, calculated on customs value plus duty.
 A state fee for clearance, tied to the BRV (basic calculation unit): 1 BRV for a shipment worth up to $10,000.
 
 ### Single customs payment
-The payment on the part of a personal parcel that exceeds the allowance: 30% in 2026 (minimum $3/kg); from January 1, 2027 planned at 20% (minimum $2/kg).
+The payment on the part of a personal parcel that exceeds the allowance: 20% from January 1, 2027 (minimum $2/kg); in 2026 it was 30% (minimum $3/kg).
 
 ### Personal allowance
 Up to $200 per month by courier ($100 by post) duty-free for personal use — cumulative across all orders per person (PINFL).

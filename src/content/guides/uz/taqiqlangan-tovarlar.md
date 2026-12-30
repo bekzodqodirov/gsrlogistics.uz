@@ -112,7 +112,7 @@ Oʻzbek tilidagi yorliq talabi Prezidentning PF-140-son farmoni bilan 2024-yil 1
 
 Tijorat partiyasi boʻlmasa ham, jismoniy shaxsga meʼyorlar amal qiladi (VM 244-son qarori, 2025-yil 1-maydan):
 
-- Xalqaro kuryerlik joʻnatmalari — oyiga 200 $ gacha boj olinmaydi, bitta PINFL boʻyicha barcha buyurtmalar jamlanadi; ortigʻiga 30% (kamida 3 $/kg), 2027-yil 1-yanvardan 20% (kamida 2 $/kg).
+- Xalqaro kuryerlik joʻnatmalari — oyiga 200 $ gacha boj olinmaydi, bitta PINFL boʻyicha barcha buyurtmalar jamlanadi; ortigʻiga 20% (kamida 2 $/kg, 2027-yil 1-yanvardan).
 - Maishiy texnika (muzlatgich, konditsioner, kir yuvish mashinasi, televizor, noutbuk, planshet, telefon) — oyiga 1 dona; telefon — 2 dona, «qizil yoʻlak» deklaratsiyasi va IMEI roʻyxati.
 - Dori — 10 nomgacha, har biridan 5 qadoq; BAD, tamaki va atirga 2025-yil 20-iyuldan miqdor cheklovlari.
 - Bir xil tovardan koʻp miqdorda yoki takroriy buyurtma — bojxona uni tijorat partiyasi deb hisoblaydi va toʻliq rasmiylashtiruv talab qiladi.

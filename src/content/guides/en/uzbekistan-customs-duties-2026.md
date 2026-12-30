@@ -1,17 +1,17 @@
 ---
 title: "Uzbekistan customs duties on goods from China in 2026: what do individuals and companies pay?"
-description: "In 2026 customs charges on cargo from China follow two paths: an individual pays nothing on courier parcels up to $200 a month and 30% (min $3/kg) on the excess; a company or sole trader pays duty by HS code + 12% VAT + a clearance fee in BRV. Duty table, two worked examples, document checklist and lex.uz references."
+description: "Customs charges on cargo from China follow two paths: an individual pays nothing on courier parcels up to $200 a month and 20% (min $2/kg) on the excess; a company or sole trader pays duty by HS code + 12% VAT + a clearance fee in BRV. Duty table, two worked examples, document checklist and lex.uz references."
 lang: en
 translationKey: customs-2026
 slug: uzbekistan-customs-duties-2026
 publishDate: 2026-09-08
-updatedDate: 2026-09-08
+updatedDate: 2027-01-01
 tags: [customs, truck, buying, import]
 faq:
   - q: "How much can I order from China per month without paying customs?"
     a: "An individual can receive international courier shipments worth up to $200 per calendar month and postal items up to $100 free of the customs payment (Cabinet Resolution 244, in force since May 1, 2025). The allowance is cumulative across all parcels addressed to your PINFL. It covers personal use only — stock for a shop never qualifies."
   - q: "What do I pay if I exceed the $200 allowance?"
-    a: "A single customs payment of 30% on the excess, but no less than $3 per kilogram (Presidential Resolution PP-4508). For a $250 parcel weighing 3 kg that is 30% of $50 = $15. On top of that, every kilogram of a courier parcel carries a fee of 2% of the base calculation value (BRV) under PKM-55. From January 1, 2027 the rate is planned to drop to 20% and $2/kg (Decree UP-174)."
+    a: "A single customs payment of 20% on the excess, but no less than $2 per kilogram (Decree UP-174, from January 1, 2027). For a $250 parcel weighing 3 kg that is 20% of $50 = $10. On top of that, every kilogram of a courier parcel carries a fee of 1.6% of the base calculation value (BRV) under PKM-55 and PP-368. In 2026 the rate was 30% with a $3/kg minimum."
   - q: "Where can I check my remaining allowance?"
     a: "In the 'Information on international courier shipments' service on my.gov.uz or in the Customs Committee’s E-Tijorat app: it shows the balance for the current month, the value and weight of each parcel and the courier operator. A parcel that is not yours can be rejected there, and customs will not release it."
   - q: "What does it cost to import goods for a shop legally?"
@@ -22,7 +22,7 @@ sources:
   - title: "Cabinet of Ministers Resolution No. 244 — duty-free import allowances for individuals (courier $200/month, post $100)"
     url: "https://lex.uz/docs/7484114"
     date: "2025-04-19"
-  - title: "Presidential Resolution PP-4508 — single customs payment of 30%, minimum $3/kg"
+  - title: "Presidential Resolution PP-4508 — single customs payment (30%, minimum $3/kg until the end of 2026)"
     url: "https://lex.uz/docs/4585744"
     date: "2019-11-07"
   - title: "Presidential Decree UP-174 'New Customs 2030' — 20% and minimum $2/kg from January 1, 2027"
@@ -60,7 +60,7 @@ sources:
     date: "2026-01-16"
 ---
 
-Customs charges on cargo from China are calculated in two different ways in 2026. An individual pays nothing on courier parcels up to $200 a month and 30% (at least $3/kg) on the excess. A company or sole trader pays duty by HS code (clothing 20%, phones 5%, computers 0%), 12% VAT and a clearance fee set in BRV. Below: the duty table, two worked examples and the document checklist.
+Customs charges on cargo from China are calculated in two different ways. An individual pays nothing on courier parcels up to $200 a month and 20% (at least $2/kg) on the excess. A company or sole trader pays duty by HS code (clothing 20%, phones 5%, computers 0%), 12% VAT and a clearance fee set in BRV. Below: the duty table, two worked examples and the document checklist.
 
 ## Two paths: a parcel or a commercial import?
 
@@ -70,8 +70,8 @@ The question customs asks first is in whose name and for what purpose the goods 
 |---|---|---|
 | Purpose | Personal use | Resale, production, services |
 | Free allowance | Courier $200/month, post $100 | None |
-| Above the allowance | 30%, min $3/kg (on the excess) | — |
-| Main charges | Single customs payment + 2% of BRV × kg | Duty (HS code) + 12% VAT + fee in BRV |
+| Above the allowance | 20%, min $2/kg (on the excess) | — |
+| Main charges | Single customs payment + 1.6% of BRV × kg | Duty (HS code) + 12% VAT + fee in BRV |
 | Document | Courier operator’s receipt | Customs declaration (GTD), contract, invoice, certificate |
 | Who declares | The courier operator | The importer or a customs broker |
 | Right to sell the goods | No | Yes, with an electronic invoice |
@@ -94,11 +94,11 @@ Three points matter:
 
 1. **The allowance is cumulative.** $200 is not per parcel but for every parcel delivered to your PINFL during the month, whatever the number of sellers or couriers.
 2. **You can check the balance.** The "Information on international courier shipments" service on my.gov.uz and the E-Tijorat app show the remaining amount for the current month, the value and weight of each parcel and the courier operator’s tax ID. If you reject a parcel that is not yours, customs will not release it. Couriers using someone’s PINFL without consent face liability.
-3. **The excess is charged at 30%.** The single customs payment (PP-4508) replaces duty, VAT and excise: 30%, but no less than $3/kg. According to the Customs Committee’s explanation of July 29, 2025, it applies only to the amount above the allowance.
+3. **The excess is charged at 20%.** The single customs payment (PP-4508) replaces duty, VAT and excise: 20%, but no less than $2/kg. According to the Customs Committee’s explanation of July 29, 2025, it applies only to the amount above the allowance.
 
-Worked example: a $250 parcel weighing 3 kg, allowance untouched this month. The excess is $50; 30% = $15; the weight minimum is 3 × $3 = $9; the higher figure applies — $15. Add the courier fee of 2% of BRV per kilogram (PKM-55, in force since May 4, 2025), i.e. 6% of BRV for 3 kg. The courier operator pays that fee and usually adds it to the recipient’s bill.
+Worked example: a $250 parcel weighing 3 kg, allowance untouched this month. The excess is $50; 20% = $10; the weight minimum is 3 × $2 = $6; the higher figure applies — $10. Add the courier fee of 1.6% of BRV per kilogram (PKM-55; 2% until November 1, 2026, PP-368), i.e. 4.8% of BRV for 3 kg. The courier operator pays that fee and usually adds it to the recipient’s bill.
 
-**Planned change.** Presidential Decree UP-174 ("New Customs 2030", August 27, 2026) lowers the single payment to 20% and the minimum to $2/kg from January 1, 2027. In 2026 the rate is still 30% and $3/kg.
+**What changed in 2027.** Presidential Decree UP-174 ("New Customs 2030", August 27, 2026) lowered the single payment to 20% and the minimum to $2/kg from January 1, 2027. In 2026 the rate was 30% and $3/kg.
 
 ## Companies and sole traders: how are duty, VAT and the fee calculated?
 
@@ -205,7 +205,7 @@ Consumer goods that need a certificate or SES must carry a label in Uzbek in Lat
 
 We provide freight, consolidation and customs clearance services, and we settle at the start of the conversation who the importer of record will be:
 
-- **Personal parcel** — through a courier operator in your name; we tell you in advance how the $200 allowance and the 30% on the excess work out. We never use other people’s PINFL data.
+- **Personal parcel** — through a courier operator in your name; we tell you in advance how the $200 allowance and the 20% on the excess work out. We never use other people’s PINFL data.
 - **GSR as importer** — we clear the goods under our own contract, duty, VAT and the fee are built into the price, and you receive a domestic sale with an electronic invoice.
 - **Your own contract** — we act as forwarder and broker: we pick the HS code, prepare the document file with the supplier in Chinese, help register the contract in EEISVO, and the GTD is issued in your name.
 

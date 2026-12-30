@@ -89,7 +89,7 @@ Avia yuk Guanchjou yoki Urumchidan Toshkent aeroportiga uchadi, soʻng bojxona o
 
 Bojxona ikki yoʻlni ajratadi, va ular aralashtirilmasligi kerak.
 
-**Jismoniy shaxs, shaxsiy foydalanish uchun.** Vazirlar Mahkamasining 2025-yil 19-apreldagi 244-son qarori boʻyicha 2025-yil 1-maydan xalqaro kuryer joʻnatmalari uchun limit — oyiga 200 $, barcha buyurtmalar boʻyicha jamlab, PINFL boʻyicha hisoblanadi. Oshgan qismiga yagona bojxona toʻlovi — 30%, kamida 3 $/kg. 2026-yil 27-avgustdagi PF-174-son farmonga koʻra 2027-yil 1-yanvardan bu stavka 20% va kamida 2 $/kg boʻladi — hozircha reja. Bir xil tovardan koʻp miqdor, takroriy buyurtmalar bojxona tijorat yuki deb baholashi mumkin.
+**Jismoniy shaxs, shaxsiy foydalanish uchun.** Vazirlar Mahkamasining 2025-yil 19-apreldagi 244-son qarori boʻyicha 2025-yil 1-maydan xalqaro kuryer joʻnatmalari uchun limit — oyiga 200 $, barcha buyurtmalar boʻyicha jamlab, PINFL boʻyicha hisoblanadi. Oshgan qismiga yagona bojxona toʻlovi — 20%, kamida 2 $/kg: bu stavka 2026-yil 27-avgustdagi PF-174-son farmonga koʻra 2027-yil 1-yanvardan amal qiladi. Bir xil tovardan koʻp miqdor, takroriy buyurtmalar bojxona tijorat yuki deb baholashi mumkin.
 
 **Yuridik shaxs yoki YaTT, tijorat yuki.** Kerakli toʻplam: E-Contract tizimida roʻyxatdan oʻtgan shartnoma (2025-yil 19-maydan majburiy), invoys, qadoqlash roʻyxati, CMR (avto) yoki SMGS (temir yoʻl), kelib chiqish sertifikati, 10 xonali TN VED kodi, kerak boʻlsa muvofiqlik sertifikati va SES xulosasi. Toʻlovlar: boj — TN VED kodi boʻyicha 0–30% (kiyim 20%, telefon 5%, kompyuter 0%, mebel 15%), QQS 12%, bojxona yigʻimi — 10 000 $ gacha qiymat uchun 1 BRV (Vazirlar Mahkamasining 2025-yil 31-yanvardagi 55-son qarori). GTD — tovarni doʻkon yoki marketpleysda rasmiy sotish uchun asos.
 

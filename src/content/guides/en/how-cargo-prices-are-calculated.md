@@ -150,7 +150,7 @@ The [Calculator](/en/calculator/) applies the same rules to your own cargo and s
 Customs clearance — documents, HS code, GTD — is our job and is included. Duty and VAT are paid to the state and depend on the goods code, so they are not part of the cargo tariff; we calculate them at the quote stage.
 
 - **Legal entities and sole traders:** duty 0–30% (clothing 20%, phones 5%, furniture 15%, computers 0%), VAT 12% on customs value plus duty, and a customs fee of 1 BRV for lots up to $10,000. For example, a $5,000 clothing lot: duty $1,000, VAT (5,000 + 1,000) × 12% = $720 — about $1,720 in total plus 1 BRV.
-- **Individuals:** since May 1, 2025 the courier-shipment limit is $200 per month, with 30% on the excess and a minimum of $3/kg (Cabinet of Ministers Resolution No. 244). Every shipment also carries a fee of 2% of BRV per kilogram (Resolution No. 55, from May 4, 2025). As Gazeta.uz reported on September 2, 2026, the rate becomes 20% and $2/kg from January 1, 2027.
+- **Individuals:** since May 1, 2025 the courier-shipment limit is $200 per month, with 20% on the excess and a minimum of $2/kg from January 1, 2027 (Cabinet of Ministers Resolution No. 244, Decree UP-174). Every shipment also carries a fee of 1.6% of BRV per kilogram (Resolution No. 55; 2% until November 1, 2026, PP-368).
 
 Goods for a shop or a marketplace are commercial cargo; they cannot be brought in "duty-free", and we make no such promise. Details: [Customs clearance](/en/services/customs/).
 
