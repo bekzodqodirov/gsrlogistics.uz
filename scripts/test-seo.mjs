@@ -30,6 +30,7 @@
  *
  * Checked here, over every built page and not a sample:
  *   1. one non-empty <title>, one <meta name="description">, exactly one <h1>
+ *   1b. exactly one page node (WebPage or a subtype) in the JSON-LD; no title or description cut short
  *   2. no truncation MID-WORD — where the page also carries the untruncated string in its JSON-LD,
  *      the ellipsis is proved to sit on a word boundary. Han characters count as word characters,
  *      so a cut between two ideographs is mid-word too: a Chinese title is cut at punctuation.
@@ -180,6 +181,7 @@ for (const file of walk(dist)) {
     htmlDir: htmlAttr(html, 'dir'),
     ogLocale: one(/<meta property="og:locale" content="([^"]*)"/),
     ogLocaleAlts: metaAll(html, 'og:locale:alternate'),
+    pageTypes: (html.match(/"@type":"(?:WebPage|AboutPage|ContactPage|CollectionPage)"/g) || []).length,
     images: [...new Set([...metaAll(html, 'og:image'), ...metaAll(html, 'twitter:image')])],
     titles: [...html.matchAll(/<title>([\s\S]*?)<\/title>/g)].map((m) => unesc(m[1])),
     descs: [...html.matchAll(/<meta name="description" content="([^"]*)"/g)].map((m) => unesc(m[1])),
@@ -214,11 +216,15 @@ for (const pg of pages) {
     if (!imageFiles.get(u)) err(pg.file, `og:image / twitter:image ${u} is not a file in ${dist}`);
   }
 
+  if (pg.pageTypes !== 1) err(pg.file, `${pg.pageTypes} page nodes in the JSON-LD, expected 1`);
   if (pg.titles.length !== 1) err(pg.file, `${pg.titles.length} <title> tags, expected 1`);
   if (pg.descs.length !== 1) err(pg.file, `${pg.descs.length} meta descriptions, expected 1`);
   if (pg.h1s !== 1) err(pg.file, `${pg.h1s} <h1>, expected 1`);
   const title = pg.titles[0] ?? '';
   const desc = pg.descs[0] ?? '';
+  // A description cut by Seo.astro stops before it has answered the query. Write the page a snippet instead.
+  if (/[…⋯]$/.test(title) || /[…⋯]$/.test(desc)) err(pg.file, `the title or the meta description is cut short — add the page to src/data/snippets.ts: ${title} | ${desc}`);
+  if (!/[.!?。？！؟)）]$/.test(desc.trim())) err(pg.file, `the meta description does not end a sentence: …${desc.slice(-50)}`);
   if (!title.trim()) err(pg.file, 'empty <title>');
   if (!desc.trim()) err(pg.file, 'empty meta description');
   if (!pg.noindex) widths[pg.locale].push({ file: pg.file, t: serpPx(title, 20), d: serpPx(desc, 14), title });

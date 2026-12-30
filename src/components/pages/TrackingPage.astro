@@ -29,7 +29,7 @@ const c = pick(lang, common);
 const label = c.nav.find((n) => n.key === 'tracking')?.label ?? t.eyebrow;
 const breadcrumbs = [{ name: c.breadcrumbHome, key: 'home' as const }, { name: label, key: 'tracking' as const }];
 ---
-<Base lang={lang} title={t.seoTitle} description={t.seoDescription} pageKey="tracking" breadcrumbs={breadcrumbs} jsonLd={[faqNode(t.faq.items)]}>
+<Base lang={lang} title={t.seoTitle} description={t.seoDescription} pageKey="tracking" breadcrumbs={breadcrumbs} jsonLd={[faqNode(t.faq.items)]} dateModified="2026-11-11">
   <article class="page">
     <header class="hero">
       <div class="container">

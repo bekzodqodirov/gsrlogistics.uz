@@ -16,8 +16,9 @@ import { CATEGORIES, ORIGINS } from '@/lib/pricing';
 import tariffs from '@/data/tariffs.json';
 import Icon from '@/components/ui/Icon.astro';
 
-interface Props { lang: Locale; id?: string; compact?: boolean }
-const { lang, id = 'calc', compact = false } = Astro.props;
+interface Props { lang: Locale; id?: string; compact?: boolean; /** Heading level of the form's title: 2 right under a page's h1, 3 inside a section. */ level?: 2 | 3 }
+const { lang, id = 'calc', compact = false, level = 3 } = Astro.props;
+const Title = `h${level}` as 'h2' | 'h3';
 const t = pick(lang, pricingStrings);
 const c = pick(lang, common);
 const b = t.breakdown;
@@ -67,7 +68,7 @@ const uid = (s: string) => `${id}-${s}`;
 <div class="calc-wrap-cq">
 <form class:list={['calc', compact && 'is-compact']} data-calc data-lang={lang} data-i18n={i18n} data-tg={site.telegramDirect} data-mode="truck" action={`${pricingUrl}#tariflar`} method="get" aria-labelledby={uid('title')} id={id}>
   <div class="calc-form">
-    <h3 id={uid('title')} class="calc-title">{t.calc.title}</h3>
+    <Title id={uid('title')} class="calc-title">{t.calc.title}</Title>
     <p class="calc-lead">{t.calc.lead}</p>
 
     <fieldset class="group">

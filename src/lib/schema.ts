@@ -142,7 +142,9 @@ export function websiteNode(lang: Locale) {
   };
 }
 
-export function webPageNode(lang: Locale, opts: { url: string; name: string; description: string; datePublished?: string; dateModified?: string; type?: string }) {
+export type PageType = 'WebPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage';
+
+export function webPageNode(lang: Locale, opts: { url: string; name: string; description: string; datePublished?: string; dateModified?: string; type?: PageType; breadcrumb?: boolean }) {
   return {
     '@type': opts.type ?? 'WebPage',
     '@id': `${opts.url}#webpage`,
@@ -152,6 +154,9 @@ export function webPageNode(lang: Locale, opts: { url: string; name: string; des
     inLanguage: langMeta[lang].htmlLang,
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORG_ID },
+    // The About and Contact pages are the company's own: the company is their main entity, not only their subject.
+    ...(opts.type === 'AboutPage' || opts.type === 'ContactPage' ? { mainEntity: { '@id': ORG_ID } } : {}),
+    ...(opts.breadcrumb ? { breadcrumb: { '@id': `${opts.url}#breadcrumb` } } : {}),
     ...(opts.datePublished ? { datePublished: opts.datePublished } : {}),
     ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
   };
@@ -159,9 +164,10 @@ export function webPageNode(lang: Locale, opts: { url: string; name: string; des
 
 export interface Crumb { name: string; key?: PageKey; sub?: string; url?: string }
 
-export function breadcrumbNode(lang: Locale, crumbs: Crumb[]) {
+export function breadcrumbNode(lang: Locale, crumbs: Crumb[], pageUrlAbs: string) {
   return {
     '@type': 'BreadcrumbList',
+    '@id': `${pageUrlAbs}#breadcrumb`,
     itemListElement: crumbs.map((c, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -223,7 +229,8 @@ export function serviceNode(lang: Locale, opts: { name: string; description: str
     serviceType: opts.serviceType,
     provider: { '@id': ORG_ID },
     areaServed: area.map((a) => ({ '@type': 'Country', name: COUNTRY[a] })),
-    availableLanguage: ['uz', 'ru', 'en'],
+    // `availableLanguage` is a property of a channel, not of a Service; the list is the company's own (knowsLanguage above).
+    availableChannel: { '@type': 'ServiceChannel', serviceUrl: opts.url, availableLanguage: ['uz', 'ru', 'en', 'zh'] },
     ...(opts.offers?.length
       ? {
           offers: opts.offers.map((o) => ({

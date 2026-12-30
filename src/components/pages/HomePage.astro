@@ -79,11 +79,11 @@ const serviceGraph = services.slice(0, 3).map((s) =>
     name: pick(lang, s.name),
     description: pick(lang, s.short),
     url: itemUrl(siteUrl, lang, 'services', s.slug),
-    serviceType: s.key === 'air' ? 'Air freight' : s.key === 'rail' ? 'Rail freight' : 'Consolidated truck freight',
+    serviceType: s.name.en, // as on the service's own page: one @id, one type
     offers: s.key === 'truck'
-      ? [{ price: tariffs.truck.lclPerM3ByDensity[0].rate, unitCode: 'MTQ', minM3: tariffs.truck.minM3, validThrough: tariffs.validThrough, description: `Consolidated truck cargo China → Tashkent, per m³ by density, from ${tariffs.truck.minM3} m³ per shipment (estimate)` }]
+      ? [{ minPrice: tariffs.truck.lclPerM3ByDensity[0].rate, unitCode: 'MTQ', minM3: tariffs.truck.minM3, validThrough: tariffs.validThrough, description: `Consolidated truck cargo China → Tashkent, per m³ by density, from ${tariffs.truck.minM3} m³ per shipment (estimate)` }]
       : s.key === 'air'
-        ? [{ price: tariffs.air.perKg.standard, unitCode: 'KGM', validThrough: tariffs.validThrough, description: 'Air cargo China → Tashkent, per kg (estimate)' }]
+        ? [{ minPrice: tariffs.air.perKg.standard, unitCode: 'KGM', validThrough: tariffs.validThrough, description: 'Air cargo China → Tashkent, per kg (estimate)' }]
         : undefined,
   }),
 );
