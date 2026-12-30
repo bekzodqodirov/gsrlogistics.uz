@@ -43,7 +43,7 @@ export const zh: ServicesStrings = {
     yuanPayment: '人民币付款',
     containers: '20 英尺 / 40 英尺',
     turnkey: '交钥匙服务',
-    customs: '报关单（GTD）· 关税和增值税计算',
+    customs: '自有报关行 · 报关单（GTD）· 关税和增值税计算',
     photoEveryReceipt: '每次收货均有照片报告',
     insurance: '保险 {n}%',
     toOrder: '按需订购',
